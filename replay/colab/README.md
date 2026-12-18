@@ -4,6 +4,8 @@
 
 On 17 December Ko asked for the study to be rebased and its checks run again. The build of 16 December (`../replay.sh`, on gembox, under a 12 GB cap) had left three things undone for want of memory and time: a second kernel on the whole project, anything that touches the proof of GRH, and any test of Mathlib's cache of compiled files. Four Colab machines did those, and repeated the 16 December replay from a fresh download first.
 
+These scripts are kept as the record of how the runs were made. They were run from one machine with the `colab` command-line tool signed in, and were not tested again after being moved into this package (two paths in `launch.sh` were changed for it).
+
 **The results are in `../../REVIEW.md`, section 4**, written for a reader who was not here. Memory sizes here and there are in units of 2³⁰ bytes, as the tools report them. This file is about how the run was made: the machines, the fence around other people's code, the tools, what went wrong, and how to repeat it.
 
 | machine | shape | what it did | REVIEW |

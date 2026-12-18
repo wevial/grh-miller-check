@@ -2,7 +2,7 @@
 
 Order:
   1. /work is made for nobody (uid 65534).  The kit, at /content/k, is root's and nobody cannot write it.
-  2. The proof of the fence, as in runner/colab/vm_driver.py: as nobody under the seccomp filter of
+  2. The proof of the fence: as nobody under the seccomp filter of
      nonet.py, pypi.org must be out of reach.  If it is not, nothing third-party is compiled.
   3. Root installs what is trusted here, with the network: the Lean toolchain (through elan) and
      lean4export at its pinned commit, with MainFile.lean added.  nanoda_bin came with the kit.

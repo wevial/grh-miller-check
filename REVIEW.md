@@ -1,6 +1,6 @@
 # Review packet: Miller's primality test under GRH, and what the Lean results add
 
-**Where this stands (2026-12-18).** A study, not a new result. This file is for someone who wants to check it: every claim with its exact statement, what each one assumes, who has checked it and how, and links to the papers and sources. The long account is `STUDY.md`; the sources, with how far each was read, are in `SOURCES.md`. On 17 December the study was rebased onto the current `main` and every check was run again, the Python ones on gembox (the 27 GB shared Linux machine the study was written on) and the Lean ones from a fresh download on rented machines, with wider checks added. Nothing changed in the Python results, and the Lean build of 16 December came out byte for byte the same. The two things the earlier versions took wholly from others were checked here: that the published proof of GRH passes an independent checker (section 4.6), and that the test's Lean theorems follow from it with no hypothesis (section 4.7). The second was checked for two projects, each by Lean itself with the whole proof loaded and by an independent checker on all of the proof under the test's theorems. What was stopped or did not finish is in section 4.8.
+**Where this stands (2026-12-18).** A study, not a new result. This file is for someone who wants to check it: every claim with its exact statement, what each one assumes, who has checked it and how, and links to the papers and sources. The long account is `STUDY.md`; the sources, with how far each was read, are in `SOURCES.md`. On 17 December the study was rebased onto the current `main` of the private repository it was written in and every check was run again, the Python ones on gembox (the 27 GB shared Linux machine the study was written on) and the Lean ones from a fresh download on rented machines, with wider checks added. Nothing changed in the Python results, and the Lean build of 16 December came out byte for byte the same. The two things the earlier versions took wholly from others were checked here: that the published proof of GRH passes an independent checker (section 4.6), and that the test's Lean theorems follow from it with no hypothesis (section 4.7). The second was checked for two projects, each by Lean itself with the whole proof loaded and by an independent checker on all of the proof under the test's theorems. What was stopped or did not finish is in section 4.8.
 
 `ln` and `log` are the natural logarithm. "GRH" below means: every zero of the Riemann zeta function and of every Dirichlet L-function with `0 < Re s < 1` has `Re s = 1/2`.
 
@@ -131,7 +131,7 @@ DetPrimality.millerDetBest_correct_of_GRH : DirichletLZerosOnLine →
 
 ### 2.6 The unconditional theorems, C4
 
-`grh-bridge/GRHBridge.lean` of the same project, verbatim (sha256 of the file `bd4a6730…9b6d7cac`; in full in `replay/colab/out/uncond/stub_bridge.out`):
+`grh-bridge/GRHBridge.lean` of the same project, verbatim (sha256 of the file `bd4a6730…9b6d7cac`; its hash and Lean's twelve axiom reports are in `replay/colab/out/uncond/stub_bridge.out`):
 
 ```lean
 import Main

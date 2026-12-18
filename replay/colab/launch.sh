@@ -1,15 +1,16 @@
 #!/bin/bash
 # launch.sh ROLE [flags for `colab new`]: start Colab machine grh-ROLE, send the kit, start the driver detached.
-# ROLE is cond, src, uncond, export or smoke.  Run on gembox, where `colab --auth adc` acts as Ko.
+# ROLE is cond, src, uncond, export or smoke.  Run where the google-colab-cli tool `colab --auth adc` is signed in.
+# NANODA below is the nanoda_bin shipped with the Lean v4.35.0 toolchain; set it to your copy.
 set -u
 ROLE=$1; shift; S=grh-$ROLE
-HERE=$(cd "$(dirname "$0")" && pwd); REPLAY=$(dirname "$HERE"); REPO=$(cd "$HERE/../../../.." && pwd)
+HERE=$(cd "$(dirname "$0")" && pwd); REPLAY=$(dirname "$HERE"); 
 D=$HOME/.local/state/garden-grh-colab; mkdir -p "$D/$ROLE"
 C="$HOME/.local/bin/colab --auth adc"
-NANODA=/srv/dev/claude-garden-run/cache/elan/toolchains/leanprover--lean4---v4.35.0/bin/nanoda_bin
-# the kit: this directory's files, the fence from runner/colab, the 16 December scripts, the checker
+NANODA=${NANODA:-$HOME/.elan/toolchains/leanprover--lean4---v4.35.0/bin/nanoda_bin}
+# the kit: this directory's files, the fence (nonet.py), the 16 December scripts, the checker
 T=$D/$ROLE/kit; mkdir -p "$T/study/nanoda" "$T/bin"
-cp "$HERE"/vm/*.py "$HERE"/vm/*.sh "$HERE"/*.lean "$HERE/export_fingerprint.py" "$HERE/export_show.py" "$REPO/runner/colab/nonet.py" "$T/"
+cp "$HERE"/vm/*.py "$HERE"/vm/*.sh "$HERE"/*.lean "$HERE/export_fingerprint.py" "$HERE/export_show.py" "$HERE/nonet.py" "$T/"
 cp "$HERE/vm/bin/elan" "$T/bin/"
 cp "$REPLAY"/Check.lean "$REPLAY"/CtlBad.lean "$REPLAY"/CtlGood.lean "$T/study/"
 cp "$REPLAY"/nanoda/{ctl.sh,export.sh,export2.sh,Origins.lean,export_count.py,names.txt,names_audit.txt,names_sorry.txt,main.cfg.json,audit.cfg.json,sorry.cfg.json} "$T/study/nanoda/"
