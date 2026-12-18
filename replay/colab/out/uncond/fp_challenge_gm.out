@@ -1,0 +1,6 @@
+== fp_challenge_gm: start 2026-12-18T02:57:47Z: python3 -I /content/k/export_fingerprint.py table /work/home/x/b2/challenge_gm.ndjson /work/out/fp_challenge_gm.tsv
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6", "version": "4.33.1"}}
+names 711885, universe levels 5994, terms 19501331, constants 111140
+by kind: axiom 4, ctor 1571, def 19062, induct 1448, opaque 54, quot 4, rec 1450, thm 87547
+constants 111140; order of the file e2be6f56753b86f7c640c571; all fields, sorted by name 9b285e5456d9d7e4d357865c; without bound-variable names c16161c77fffae228f61348e; kinds, names, universe parameters and types only 38d662f5723a6f8c900ece5b
+== fp_challenge_gm: exit 0, 183 s, largest process 0.9 GB

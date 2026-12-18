@@ -1,0 +1,5 @@
+== probe: start 2026-12-18T00:24:28Z: lake build GardenProbe
+ℹ [2/3] Built GardenProbe (15s)
+info: src/GardenProbe.lean:7:0: GARDEN-PROBE maxSynthPendingDepth=1 (Lean's default 1) maxHeartbeats=400000 (default 200000) autoImplicit=false; set explicitly: [(Elab.async, true), (internal.cmdlineSnapshots, true), (maxSynthPendingDepth, 1), (relaxedAutoImplicit, false), (maxHeartbeats, 400000), (pp.unicode.fun, true), (autoImplicit, false)]
+Build completed successfully (3 jobs).
+== probe: exit 0, 19 s, largest process 1.5 GB

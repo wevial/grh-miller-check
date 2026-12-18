@@ -1,0 +1,4 @@
+== stub_main: start 2026-12-18T01:34:32Z: sh -c cd /work/home/x/stub && LEAN_PATH='/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib/lean:/work/rh/.lake/packages/LeanSearchClient/
+-rw-r--r-- 1 nobody nogroup 4360 Dec 18 01:34 Main.olean
+25988a2897c9a02bdc45c2cd9b1b45fdf68581fa5fd376c2148e4ca9540e4d6f  Main.lean
+== stub_main: exit 0, 18 s, largest process 3.5 GB

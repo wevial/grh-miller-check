@@ -1,0 +1,9 @@
+start 2026-12-16T06:59:47Z build lean4export 15f6055 (tag v4.33.0) with the v4.33.1 toolchain, in the sandbox, network off
+✔ [4/6] Built Main:c.o (123ms)
+✔ [5/6] Built Export:c.o (1.5s)
+✔ [6/6] Built lean4export:exe (645ms)
+Build completed successfully (6 jobs).
+-rw-rw-r-- 1 user user       775 Dec 16 06:59 lean4export.rsp
+-rw-rw-r-- 1 user user       861 Dec 16 06:59 lean4export.trace
+exit 0
+end 2026-12-16T06:59:56Z

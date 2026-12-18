@@ -1,0 +1,4 @@
+== fp_sha: start 2026-12-18T00:54:37Z: sh -c cd /work/home/x && sha256sum main.export && stat -c '%n %s bytes' main.export
+56912ea9a0dc3ad25c03c06e38583a198440c926c629833797ce694cfbcfd47f  main.export
+main.export 814019659 bytes
+== fp_sha: exit 0, 1 s, largest process 0.0 GB

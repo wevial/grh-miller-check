@@ -1,0 +1,28 @@
+== export_head: start 2026-12-18T01:27:41Z: sh -c head -c 300 solution.ndjson; echo; head -c 300 challenge.ndjson; echo; cat comparator.json
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"819816b2e0a3bf405af45ae5c7af2491d8f5bee6","version":"4.33.1"}}}
+{"in":1,"str":{"pre":0,"str":"Eq"}}
+{"in":2,"str":{"pre":0,"str":"u_1"}}
+{"il":1,"param":2}
+{"in":3,"str":{"pre":0,"str":"α"}}
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"819816b2e0a3bf405af45ae5c7af2491d8f5bee6","version":"4.33.1"}}}
+{"in":1,"str":{"pre":0,"str":"Eq"}}
+{"in":2,"str":{"pre":0,"str":"u_1"}}
+{"il":1,"param":2}
+{"in":3,"str":{"pre":0,"str":"α"}}
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Main",
+  "theorem_names": [
+    "riemannHypothesis",
+    "riemannZeta_eq_zero_re",
+    "LFunction_ne_zero_of_half_lt_re",
+    "LFunction_eq_zero_re",
+    "LFunction_eq_zero_re_of_isPrimitive"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "external_kernels": {
+    "Lean paranoid": ["leanchecker-paranoid", "--silent", "--from-export"],
+    "nanoda": ["nanoda_bin"]
+  }
+}
+== export_head: exit 0, 0 s, largest process 0.0 GB

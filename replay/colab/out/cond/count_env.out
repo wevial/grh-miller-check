@@ -1,0 +1,3 @@
+== count_env: start 2026-12-18T02:56:22Z: python3 -I /content/k/study/nanoda/export_count.py /work/home/x/env.export
+env.export: 777877 constants: thm 543240, def 208326, opaque 3044, axiom 3, quot 4, inductive type 6790, constructor 9568, recursor 6902 (6757 inductive blocks); axioms: Classical.choice, Quot.sound, propext
+== count_env: exit 0, 211 s, largest process 0.8 GB

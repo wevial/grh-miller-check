@@ -1,0 +1,13 @@
+every n from -3 to 30000: 60008 comparisons, 0 disagreements (206 perfect powers (Astra stops before the loop))
+published primes up to 256 bits: 18 comparisons, 0 disagreements
+Carmichael numbers, psi_1..psi_13, Arnault: 88 comparisons, 0 disagreements
+built composites up to 5120 bits: 18 comparisons, 0 disagreements (6 perfect powers (Astra stops before the loop))
+prime powers p^k (k = 2, 3, 5; odd p < 4000, which takes in 1093 and 3511; and (2^61 - 1)^2): 3296 comparisons, 0 disagreements (3296 perfect powers (Astra stops before the loop))
+random odd 40-bit numbers: 600 comparisons, 0 disagreements
+random odd 64-bit numbers: 600 comparisons, 0 disagreements
+random odd 128-bit numbers: 600 comparisons, 0 disagreements
+random odd 256-bit numbers: 600 comparisons, 0 disagreements
+random 64-bit primes (picked with this folder's test): 80 comparisons, 0 disagreements
+
+no disagreement
+Neon's helper as written: given an empty primes_cache it calls [9, 15, 25, 49, 2047] prime (bases tried: [0]); given no cache it calls [9, 15, 25, 49, 2047] composite. No comparison above passes a cache.

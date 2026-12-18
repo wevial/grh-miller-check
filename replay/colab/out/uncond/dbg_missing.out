@@ -1,0 +1,165 @@
+== dbg_missing: start 2026-12-18T01:21:11Z: sh -c 
+f=Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix
+echo "--- the file lean could not read:"; ls -la src/$f.lean .lake/build/lib/lean/$f.* 2>&1 | head
+echo "--- by name anywhere under /work:"; find /work -name "BaseFrameIntegralGramMatrix*" 2>/dev/null | head
+echo "--- counts: .lean under src: $(find src -name "*.lean" | wc -l); .olean under the build: $(find
+--- the file lean could not read:
+-rw------- 1 nobody nogroup  27733 Dec 17 23:36 .lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.ilean
+-rw-r--r-- 1 nobody nogroup     16 Dec 17 23:45 .lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.ilean.hash
+-rw------- 1 nobody nogroup 775072 Dec 17 23:36 .lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.olean
+-rw-r--r-- 1 nobody nogroup     16 Dec 17 23:45 .lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.olean.hash
+-rw------- 1 nobody nogroup    166 Dec 17 23:36 .lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.trace
+-rw-r--r-- 1 nobody nogroup   8300 Dec 17 23:21 src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.lean
+--- by name anywhere under /work:
+/work/rh/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.lean
+/work/rh/.lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.trace
+/work/rh/.lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.ilean
+/work/rh/.lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.olean.hash
+/work/rh/.lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.ilean.hash
+/work/rh/.lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.olean
+/work/rh/.lake/build/ir/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.c
+/work/rh/.lake/build/ir/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.c.hash
+--- counts: .lean under src: 164646; .olean under the build: 164640; .trace: 164640
+--- who imports it (source):
+src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/LatSelfDualOfUnimod.lean
+src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/CrdLatEqLatFrame.lean
+src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/SelfDualFrameConjIntegralSmulOfIntegral.lean
+src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ParabolicCharacterEqProdSuperdiagonalSum.lean
+--- .lake:
+total 24
+drwxr-xr-x  6 nobody nogroup 4096 Dec 17 23:41 .
+drwxr-xr-x  8 nobody nogroup 4096 Dec 17 23:21 ..
+drwxr-xr-x  5 nobody nogroup 4096 Dec 17 23:22 build
+drwxr-xr-x  4 nobody nogroup 4096 Dec 17 23:29 cache
+drwxr-xr-x  4 nobody nogroup 4096 Dec 17 23:22 config
+drwxr-xr-x 11 nobody nogroup 4096 Dec 17 23:22 packages
+total 20
+drwxr-xr-x  5 nobody nogroup 4096 Dec 17 23:22 .
+drwxr-xr-x  6 nobody nogroup 4096 Dec 17 23:41 ..
+drwxr-xr-x  2 nobody nogroup 4096 Dec 17 23:22 bin
+drwxr-xr-x 13 nobody nogroup 4096 Dec 18 01:05 ir
+drwxr-xr-x  3 nobody nogroup 4096 Dec 17 23:22 lib
+total 12
+drwxr-xr-x  3 nobody nogroup 4096 Dec 17 23:22 .
+drwxr-xr-x  5 nobody nogroup 4096 Dec 17 23:22 ..
+drwxr-xr-x 13 nobody nogroup 4096 Dec 18 01:05 lean
+--- home:
+total 16
+drwxr-xr-x 4 nobody nogroup 4096 Dec 18 00:24 .
+drwxr-xr-x 9 nobody nogroup 4096 Dec 17 23:21 ..
+drwxr-xr-x 3 nobody nogroup 4096 Dec 17 23:23 .cache
+-rw-r--r-- 1 nobody nogroup    0 Dec 18 00:24 marker
+drwxr-xr-x 2 nobody nogroup 4096 Dec 18 01:05 x
+total 428
+drwxr-xr-x 3 nobody nogroup   4096 Dec 17 23:23 .
+drwxr-xr-x 4 nobody nogroup   4096 Dec 18 00:24 ..
+drwxr-xr-x 2 nobody nogroup 425984 Dec 17 23:23 mathlib
+441M	/work/home/.cache/mathlib
+--- lakefile:
+# Cache infrastructure; the original submission starts below this block.
+platformIndependent = true
+
+name = "tree"
+srcDir = "src"
+defaultTargets = ["BuildAid", "CompanionTheory", "Development", "Formalism", "GroundTheory", "GroundTheoryFields", "Lemmata", "PositivityTheory", "ReciprocityTheory", "Supplements", "Main"]
+moreLeanArgs = ["--tstack=400000"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+pp.unicode.fun = true
+maxHeartbeats = 4000000
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "BuildAid"
+globs = ["BuildAid.+"]
+
+[[lean_lib]]
+name = "CompanionTheory"
+globs = ["CompanionTheory.+"]
+
+[[lean_lib]]
+name = "Development"
+globs = ["Development.+"]
+
+[[lean_lib]]
+name = "Formalism"
+globs = ["Formalism.+"]
+
+[[lean_lib]]
+name = "GroundTheory"
+globs = ["GroundTheory.ArithmeticGeometry.+", "GroundTheory.AutomorphicForms.+", "GroundTheory.Brauer.+", "GroundTheory.FunctionField.+", "GroundTheory.HeightsAndTheta.+", "GroundTheory.IdeleRoots.+", "GroundTheory.PAdicHodge.+", "GroundTheory.PowerSubgroups.+", "GroundTheory.ProfiniteCohomology.+", "GroundTheory.TateCohomology.+"]
+
+[[lean_lib]]
+name = "GroundTheoryFields"
+globs = ["GroundTheory.LocalFields.+", "GroundTheory.GlobalFields.+"]
+leanOptions = {synthInstance.maxHeartbeats = 400000}
+
+[[lean_lib]]
+name = "Lemmata"
+globs = ["Lemmata.+"]
+
+[[lean_lib]]
+name = "PositivityTheory"
+globs = ["PositivityTheory.+"]
+
+[[lean_lib]]
+name = "ReciprocityTheory"
+globs = ["ReciprocityTheory.+"]
+
+[[lean_lib]]
+name = "Supplements"
+globs = ["Supplements.+"]
+--- a setup file:
+{"plugins": [],
+ "package": "tree",
+ "options":
+ {"relaxedAutoImplicit": false,
+  "pp.unicode.fun": true,
+  "maxSynthPendingDepth": 1,
+  "maxHeartbeats": 400000,
+  "autoImplicit": false},
+ "name": "DetPrimality.EndToEnd",
+ "isModule": false,
+ "importArts":
+ {"Statements": [["/work/rh/.lake/build/lib/lean/Statements.olean"]],
+  "Qq.Typ":
+  [["/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/Typ.olean",
+    "/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/Typ.olean.server",
+    "/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/Typ.olean.private"],
+   ["/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/Typ.ir.sig",
+    "/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/Typ.ir"]],
+  "Qq.SortLocalDecls":
+  [["/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/SortLocalDecls.olean",
+    "/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/SortLocalDecls.olean.server",
+    "/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/SortLocalDecls.olean.private"],
+   ["/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/SortLocalDecls.ir.sig",
+    "/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/SortLocalDecls.ir"]],
+  "Qq.Simp":
+  [["/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/Simp.olean",
+    "/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/Simp.olean.server",
+    "/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/Simp.olean.private"],
+   ["/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/Simp.ir.sig",
+    "/work/rh/.lake/packages/Qq/.lake/build/lib/lean/Qq/Simp.ir"]
+--- Main:
+-rw------- 1 nobody nogroup 1510 Dec 17 23:38 .lake/build/ir/Main.c
+-rw-r--r-- 1 nobody nogroup   16 Dec 17 23:57 .lake/build/ir/Main.c.hash
+-rw------- 1 nobody nogroup 2500 Dec 17 23:38 .lake/build/lib/lean/Main.ilean
+-rw-r--r-- 1 nobody nogroup   16 Dec 17 23:57 .lake/build/lib/lean/Main.ilean.hash
+-rw------- 1 nobody nogroup 7872 Dec 17 23:38 .lake/build/lib/lean/Main.olean
+-rw-r--r-- 1 nobody nogroup   16 Dec 17 23:57 .lake/build/lib/lean/Main.olean.hash
+-rw------- 1 nobody nogroup  166 Dec 17 23:38 .lake/build/lib/lean/Main.trace
+head: cannot open '.lake/build/ir/Main.setup.json' for reading: No such file or directory
+
+--- only in the list of hashes, first 3, on disk?
+ls: cannot access 'src/Development/AbelianVarietyTheory/BlockTheory/AbelianSchemeLaw/PolarizedAbelianVarieties.lean': No such file or directory
+ls: cannot access '.lake/build/lib/lean/Development/AbelianVarietyTheory/BlockTheory/AbelianSchemeLaw/PolarizedAbelianVarieties.olean': No such file or directory
+ls: cannot access 'src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/HermitianInterpolation.lean': No such file or directory
+ls: cannot access '.lake/build/lib/lean/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/HermitianInterpolation.olean': No such file or directory
+== dbg_missing: exit 0, 69 s, largest process 0.0 GB

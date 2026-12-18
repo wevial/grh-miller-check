@@ -1,0 +1,7 @@
+== export: start 2026-12-17T23:52:25Z: bash /work/home/x/export.sh
+== lean -o Check.olean Check.lean (against the build)
+exit 0 (86 lines of output)
+== lean4export Check -- 19 names
+exit 0
+export: 814019659 bytes, 15050935 lines
+== export: exit 0, 151 s, largest process 7.1 GB

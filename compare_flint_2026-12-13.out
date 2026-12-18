@@ -1,0 +1,6 @@
+python-flint 0.9.0, FLINT 3.6.0, Python 3.14.4; one core
+ bits    is_prime (a proof)   is_probable_prime (Baillie-PSW)
+   64              0.0000 s                          0.001 ms
+  256              0.0175 s                          0.030 ms
+ 1024              1.2569 s                          0.805 ms
+ 4096            269.7045 s                         42.794 ms

@@ -1,0 +1,4 @@
+== packages_untouched: start 2026-12-18T02:59:53Z: sh -c echo 'files under .lake/packages newer than the start of the work:'; find .lake/packages -type f -newer /work/home/marker | wc -l
+files under .lake/packages newer than the start of the work:
+0
+== packages_untouched: exit 0, 5 s, largest process 0.0 GB

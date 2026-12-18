@@ -1,0 +1,3 @@
+== s_probe: start 2026-12-17T23:16:32Z: lean /content/k/Probe.lean
+GARDEN-PROBE maxSynthPendingDepth=1 (Lean's default 1) maxHeartbeats=200000 (default 200000) autoImplicit=true; set explicitly: [(Elab.async, true), (internal.cmdlineSnapshots, true)]
+== s_probe: exit 0, 1 s, largest process 1.5 GB

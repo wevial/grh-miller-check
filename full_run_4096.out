@@ -1,0 +1,13 @@
+4096-bit prime from vectors.py; 1,038,400 prime bases <= 16,121,327 (bach), of which 543,589 are <= 8,060,663 (lls)
+8 workers at nice 19; backend GMP 6.3.0; Python 3.14.4; started 2026-12-13 22:00:29 UTC
+    143,000 bases done,    301 s wall, 0.65 CPU-hours
+    298,000 bases done,    607 s wall, 1.33 CPU-hours
+    458,000 bases done,    914 s wall, 2.01 CPU-hours
+    618,000 bases done,   1219 s wall, 2.69 CPU-hours
+    778,000 bases done,   1523 s wall, 3.36 CPU-hours
+    938,000 bases done,   1828 s wall, 4.04 CPU-hours
+finished 2026-12-13 22:34:04 UTC
+bases that failed: none
+verdict: PRIME (if GRH holds)
+bach: 1,038,400 bases, 16,078 CPU-seconds (4.47 CPU-hours), 15.483 ms per base; wall 2,014 s on 8 workers
+lls:  543,589 bases, about 8,540 CPU-seconds (2.37 CPU-hours)

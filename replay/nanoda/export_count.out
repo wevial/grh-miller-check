@@ -1,0 +1,3 @@
+main.export: 77070 constants: thm 59444, def 13808, opaque 51, axiom 3, quot 4, inductive type 1215, constructor 1328, recursor 1217 (1215 inductive blocks); axioms: Classical.choice, Quot.sound, propext
+audit.export: 81945 constants: thm 63638, def 14470, opaque 51, axiom 3, quot 4, inductive type 1221, constructor 1335, recursor 1223 (1221 inductive blocks); axioms: Classical.choice, Quot.sound, propext
+sorry.export: 68273 constants: thm 51686, def 12889, opaque 48, axiom 4, quot 4, inductive type 1177, constructor 1286, recursor 1179 (1177 inductive blocks); axioms: Classical.choice, Quot.sound, propext, sorryAx

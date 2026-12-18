@@ -1,0 +1,4 @@
+== unpack_gm: start 2026-12-18T03:21:00Z: sh -c xz -dc /content/k/challenge_gm.ndjson.xz > challenge_gm.ndjson && sha256sum challenge_gm.ndjson && stat -c '%s bytes' challenge_gm.ndjson
+b0097f2fb212959a210ddaa4eecb82a787d80cb993e55ace7d30db2e04e08dd8  challenge_gm.ndjson
+1102007443 bytes
+== unpack_gm: exit 0, 15 s, largest process 0.0 GB

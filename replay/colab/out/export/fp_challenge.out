@@ -1,0 +1,9 @@
+== fp_challenge: start 2026-12-18T01:27:41Z: python3 -I /content/k/export_fingerprint.py table challenge.ndjson /work/out/fp_challenge.tsv
+python3: can't open file '/content/k/export_fingerprint.py': [Errno 2] No such file or directory
+== fp_challenge: exit 2, 0 s, largest process 0.0 GB
+== fp_challenge: start 2026-12-18T01:39:06Z: python3 -I /content/k/export_fingerprint.py table challenge.ndjson /work/out/fp_challenge.tsv
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6", "version": "4.33.1"}}
+names 329321, universe levels 2457, terms 6112241, constants 53722
+by kind: axiom 4, ctor 1059, def 10238, induct 969, opaque 46, quot 4, rec 971, thm 40431
+constants 53722; order of the file 8d541cdd537d92ee7b0e0591; all fields, sorted by name d1d8084544b42cb4cb6d8ac6; without bound-variable names c526315a467dd7c2d5ba5e88; kinds, names, universe parameters and types only 21f4e7fb859c44ea41858177
+== fp_challenge: exit 0, 61 s, largest process 0.3 GB

@@ -1,0 +1,37 @@
+== cl_real: start 2026-12-18T03:12:20Z: /work/cl/master/.lake/build/bin/con-leche --jobs=8 --progress=10% --olean --search-path=/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib
+con-leche: reading GRHBridge UCheck
+con-leche: read: tracing the import closure t=0.0s RSS=0.01G
+con-leche: read: loading 175653 modules t=308.5s RSS=0.10G
+con-leche: read: loaded 17566 modules (10%), 1017442 constants t=404.4s RSS=4.01G
+con-leche: read: loaded 35131 modules (20%), 1296074 constants t=494.1s RSS=6.13G
+con-leche: read: loaded 52696 modules (30%), 1558504 constants t=580.5s RSS=8.50G
+con-leche: read: loaded 70262 modules (40%), 1689778 constants t=665.7s RSS=10.20G
+con-leche: read: loaded 87827 modules (50%), 1872339 constants t=737.7s RSS=12.03G
+con-leche: read: loaded 105392 modules (60%), 2054737 constants t=819.3s RSS=14.44G
+con-leche: read: loaded 122958 modules (70%), 2218371 constants t=904.9s RSS=16.52G
+con-leche: read: loaded 140523 modules (80%), 2357317 constants t=989.0s RSS=18.47G
+con-leche: read: loaded 158088 modules (90%), 2516608 constants t=1069.7s RSS=20.43G
+con-leche: read: loaded 175653 modules (100%), 2692507 constants t=1140.6s RSS=22.29G
+con-leche: read: merging the constants of 175653 modules t=1154.2s RSS=22.08G
+con-leche: read: checking the blocks of 2654137 constants t=1158.6s RSS=22.19G
+con-leche: read: emitting records from 6 constants t=1160.1s RSS=22.25G
+con-leche: parse done: 1470270 fold records — the file's 1470270, 0 built-in prelude records synthesised t=1227.6s (parse 1227.6s)
+con-leche: checking: 1470270 declarations on 8 workers t=1259.2s
+con-leche: check 147027 (10%) t=1390.2s busy=7/8
+con-leche: check 294054 (20%) t=1794.8s busy=7/8
+con-leche: check 441081 (30%) t=2293.9s busy=7/8
+con-leche: check 588108 (40%) t=3049.0s busy=7/8, oldest theorem PI.PC.loop_run._proof_1_1 (#571907) 76.074s
+con-leche: check 735135 (50%) t=3616.2s busy=7/8
+con-leche: check 882162 (60%) t=4328.8s busy=7/8
+con-leche: check 1029189 (70%) t=4861.8s busy=7/8
+con-leche: check 1176216 (80%) t=5395.7s busy=7/8
+con-leche: check 1323243 (90%) t=6113.6s busy=7/8
+con-leche: check 1470270 (100%) t=6747.5s busy=0/8
+con-leche: check done: 1470270 declarations t=6748.0s (check 5520.3s)
+con-leche: done: parse 1227.6s, check 5520.3s, 8 workers t=6748.0s
+con-leche: stats: phases: parse 1227.6s (index 17.7s), check 5520.3s
+con-leche: stats: check pool: 5488.795s wall, 8 workers, 1470270 records, busy 43525.138s (99.1%); tail 52.721s after the last start, 8 busy then, 54.598s worker-time in it (12.9%)
+con-leche: stats: slowest checks: 102.627s theorem PI.PC.loop_run._proof_1_1 (#571907); 69.663s theorem Formalism.IrreducibleCountingLemmas.GaloisIrreducibility.PrimeCountingLemmas.factorial_ladder_one_forty_one._proof_1_1 (#228223); 62.194s theorem DetPrimality.Bach.szs_cert_Q32._proof_1_1 (#1469198); 55.727s theorem GlobalTheory.Poinc.TestAtPt.exists_uTest_isBC (#1210509); 54.587s theorem GlobalTheory.HeightCounting.SideCopy.LamCopy.lam_copy (#830169)
+con-leche: stats: peak RSS 26.92 GiB
+con-leche: accepted 1470270 declarations (--verified)
+== cl_real: exit 0, 6750 s, largest process 26.9 GB

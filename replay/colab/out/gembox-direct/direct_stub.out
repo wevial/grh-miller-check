@@ -1,0 +1,17 @@
+== direct_stub: start 2026-12-18T04:22:55Z, THREADS=1 MEM=16G: sh -c cd /work/home/x/stub && LEAN_PATH='/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib/lean:/work/rh/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/rh/.lake/packages/plausible/.lake/build/lib/lean:/work/rh/.lake/packages/mathlib/.lake/build/lib/lean:/work/rh/.lake/build/lib/lean:/opt/lean/lib/lean' lean -o Main.olean Main.lean && cd /work/home/x && LEAN_PATH='/work/home/x/stub:/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib/lean:/work/rh/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/rh/.lake/packages/plausible/.lake/build/lib/lean:/work/rh/.lake/packages/mathlib/.lake/build/lib/lean:/work/rh/.lake/build/lib/lean:/opt/lean/lib/lean' lean -o stub/Direct.olean Direct.lean
+LFunction_eq_zero_re : DirichletLZerosOnLine
+Direct.lean:118:0: warning: Definition `garden_direct_bundle` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'garden_direct_bundle' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+modules loaded: 10675; constants: 782373
+modules under Mathlib: 8312
+modules under DetPrimality: 175
+modules under Init: 631
+modules under Lean: 693
+modules under Std: 483
+modules under Batteries: 192
+modules under Aesop: 132
+LFunction_eq_zero_re is an axiom, declared in module Main
+riemannHypothesis is an axiom, declared in module Main
+== direct_stub: exit 0, 21 s

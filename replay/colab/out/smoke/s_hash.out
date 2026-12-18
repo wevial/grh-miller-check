@@ -1,0 +1,4 @@
+== s_hash: start 2026-12-17T23:16:32Z: python3 -I /content/k/hashtree.py /opt/lean/lib/lean/Init/Data/Nat /work/home/x/h.sha256
+180 files, 15405082 bytes; by extension: {'.ilean': 30, '.ir': 30, '.ir.sig': 30, '.olean': 30, '.olean.private': 30, '.olean.server': 30}
+sha256 of the list: 9cd8a0a327e0b105ddc540f2660eda613fa0e006791dc696e4a8aa91983ed7a1
+== s_hash: exit 0, 0 s, largest process 0.0 GB

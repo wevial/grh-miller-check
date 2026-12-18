@@ -1,0 +1,17 @@
+== cache_only: start 2026-12-18T00:19:17Z: sh -c ( cd /work/ref/mathlib/lib/lean && find . -name '*.olean' | sort ) > /work/home/x/ref_list.txt; ( cd .lake/packages/mathlib/.lake/build/lib/lean && find . -name '*.olean' | sort ) > /work/home/x/new_list.txt; wc -l /work/home/x/ref_list.txt /work/home/x/new_list.txt; echo 'compiled files in the cache with no counterpart compiled here:'; comm -23 /work/home/x/ref_list.txt /work/home/x/new_lis
+  8322 /work/home/x/ref_list.txt
+  8312 /work/home/x/new_list.txt
+ 16634 total
+compiled files in the cache with no counterpart compiled here:
+./Cache/Cli.olean
+./Cache/Hashing.olean
+./Cache/IO.olean
+./Cache/Infra.olean
+./Cache/Lean.olean
+./Cache/Main.olean
+./Cache/Marker.olean
+./Cache/Query.olean
+./Cache/Requests.olean
+./Cache/Warning.olean
+compiled here with no counterpart in the cache:
+== cache_only: exit 0, 0 s, largest process 0.0 GB

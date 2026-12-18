@@ -1,0 +1,35 @@
+{
+ "use_stdin": false,
+ "export_file_path": "/work/home/x/main.export",
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ],
+ "unpermitted_axiom_hard_error": true,
+ "nat_extension": true,
+ "string_extension": true,
+ "pp_declars": [
+  "replay_miller_one",
+  "replay_miller_70",
+  "replay_miller_65",
+  "replay_bound",
+  "replay_bound_ge",
+  "replay_bases",
+  "replay_sprp",
+  "replay_decomp",
+  "DetPrimality.millerDet_correct_of_GRH",
+  "DetPrimality.millerDet_correct_of_GRH_70",
+  "DetPrimality.millerDet_correct_of_GRH_66",
+  "DetPrimality.millerDet_correct_of_GRH_65",
+  "DetPrimality.millerDetBest_correct_of_GRH",
+  "DetPrimality.charBound_table_of_GRH",
+  "DetPrimality.charBound_eventually_of_GRH",
+  "DetPrimality.charBound_record_tight_of_GRH",
+  "DetPrimality.subgroupBound_table_of_GRH",
+  "DetPrimality.subgroupBound_eventually_of_GRH",
+  "DetPrimality.bachBoundComposite_one_ge_3000_of_GRH"
+ ],
+ "pp_to_stdout": true,
+ "print_success_message": true
+}

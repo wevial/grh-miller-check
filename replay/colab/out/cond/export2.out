@@ -1,0 +1,8 @@
+== export2: start 2026-12-17T23:59:01Z: bash /work/home/x/export2.sh
+== lean4export DetPrimality Check -- 130 names (audit)
+exit 0
+export: 997525343 bytes, 18486196 lines
+== lean4export DetPrimality Check -- 5 names (sorry)
+exit 0
+export: 487629746 bytes, 9051345 lines
+== export2: exit 0, 132 s, largest process 7.4 GB

@@ -1,0 +1,17 @@
+== dbg_maps: start 2026-12-18T01:28:05Z: sh -c 
+LP=$(lake env printenv LEAN_PATH)
+mkdir -p /work/home/x/dbg && cd /work/home/x/dbg && printf "import Main\n" > OnlyMain.lean
+echo "limit: $(cat /proc/sys/vm/max_map_count)"
+LEAN_PATH="$LP" lean OnlyMain.lean > lean.out 2>&1 &
+pid=$!
+max=0
+while kill -0 $pid 2>/dev/null; do n=$(wc -l < /proc/$pid/maps 2>/dev/null || echo 0); [ "$n" -gt "$max" ] && max=$n; sleep 0.2; done
+wait $pid; echo "lea
+limit: 65530
+lean exit 1; most mappings seen: 65532
+OnlyMain.lean:1:0: error: failed to read file '/work/rh/.lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.olean'
+modules in the import closure of Main, by Lake: 
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+    d=json.load(open("/work/rh/.lake/build/ir/Main.setup.json"))
+== dbg_maps: exit 0, 10 s, largest process 2.6 GB

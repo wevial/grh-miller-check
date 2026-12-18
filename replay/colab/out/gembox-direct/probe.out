@@ -1,0 +1,10 @@
+== probe: start 2026-12-18T02:59:32Z, THREADS=2 MEM=10G: lake build GardenProbe
+ℹ [2/3] Built GardenProbe (4.1s)
+info: src/GardenProbe.lean:7:0: GARDEN-PROBE maxSynthPendingDepth=1 (Lean's default 1) maxHeartbeats=400000 (default 200000) autoImplicit=false; set explicitly: [(Elab.async, true), (internal.cmdlineSnapshots, true), (maxSynthPendingDepth, 1), (relaxedAutoImplicit, false), (maxHeartbeats, 400000), (pp.unicode.fun, true), (autoImplicit, false)]
+Build completed successfully (3 jobs).
+== probe: exit 0, 5 s
+== probe: start 2026-12-18T03:13:36Z, THREADS=4 MEM=12G: lake build GardenProbe
+ℹ [2/3] Replayed GardenProbe
+info: src/GardenProbe.lean:7:0: GARDEN-PROBE maxSynthPendingDepth=1 (Lean's default 1) maxHeartbeats=400000 (default 200000) autoImplicit=false; set explicitly: [(Elab.async, true), (internal.cmdlineSnapshots, true), (maxSynthPendingDepth, 1), (relaxedAutoImplicit, false), (maxHeartbeats, 400000), (pp.unicode.fun, true), (autoImplicit, false)]
+Build completed successfully (3 jobs).
+== probe: exit 0, 1 s

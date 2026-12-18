@@ -1,0 +1,6 @@
+== fp_audit: start 2026-12-18T00:51:38Z: python3 -I /content/k/export_fingerprint.py table /work/home/x/audit.export /work/out/fp_audit.tsv
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6", "version": "4.33.1"}}
+names 509385, universe levels 3600, terms 17893823, constants 81945
+by kind: axiom 3, ctor 1335, def 14470, induct 1221, opaque 51, quot 4, rec 1223, thm 63638
+constants 81945; order of the file 61939bc2da24083646b29492; all fields, sorted by name 1623ba63073b843177956215; without bound-variable names d59860eac286f367dce63fca; kinds, names, universe parameters and types only 1f5369bc6423c1ca44e114bd
+== fp_audit: exit 0, 120 s, largest process 0.7 GB

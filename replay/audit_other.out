@@ -1,0 +1,45 @@
+=== DetPrimality/Bach/ExplicitAudit.lean  start 2026-12-16T06:36:58Z
+'DetPrimality.Bach.explicit_formula_bound_of_hadamard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Bach.digamma_eq_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Bach.mellinInv_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+=== DetPrimality/Bach/GrowthAudit.lean  start 2026-12-16T06:37:06Z
+'DetPrimality.Bach.growth_completedLFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+=== DetPrimality/Bach/HadamardAudit.lean  start 2026-12-16T06:37:11Z
+@hadamardLogDeriv_of_growth : ∀ {q : ℕ} [inst : NeZero q] (χ : DirichletCharacter ℂ q),
+  χ.IsPrimitive → χ ≠ 1 → GrowthLtTwo (completedLFunction χ) → HadamardLogDeriv χ
+@summable_zeroOrd_div_normSq_proof : ∀ {q : ℕ} [inst : NeZero q] (χ : DirichletCharacter ℂ q),
+  χ.IsPrimitive → χ ≠ 1 → GrowthLtTwo (completedLFunction χ) → Summable fun ρ => ↑(zeroOrd χ ρ) / ‖ρ‖ ^ 2
+@re_logDeriv_eq_tsum_proof : ∀ {q : ℕ} [inst : NeZero q] (χ : DirichletCharacter ℂ q),
+  χ.IsPrimitive →
+    χ ≠ 1 →
+      (Summable fun ρ => ↑(zeroOrd χ ρ) / ‖ρ‖ ^ 2) →
+        HadamardLogDeriv χ →
+          ∀ {s : ℂ},
+            1 < s.re →
+              (deriv (LFunction χ) s / LFunction χ s + deriv χ.gammaFactor s / χ.gammaFactor s).re =
+                -Real.log ↑q / 2 + ∑' (ρ : ℂ), ↑(zeroOrd χ ρ) * (1 / (s - ρ)).re
+'DetPrimality.Bach.hadamardLogDeriv_of_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Bach.summable_zeroOrd_div_normSq_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Bach.re_logDeriv_eq_tsum_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Bach.re_logDeriv_eq_tsum_of_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Bach.Hadamard.logDeriv_eq_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Bach.Hadamard.summable_order_div_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Bach.zeroOrd_eq_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+=== DetPrimality/Barrier/dual2_Audit.lean  start 2026-12-16T06:37:16Z
+'DetPrimality.Barrier.dual2Fn_fourier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.dual2_EP1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.dual2_C_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.dual2_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+=== DetPrimality/Barrier/dual_Audit.lean  start 2026-12-16T06:37:21Z
+'DetPrimality.Barrier.dual_weak_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.dualFn_fourier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.cmqr_EP1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.cmqr_EP1_le'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.cmqr_C_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.cmqr_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+end 2026-12-16T06:37:26Z

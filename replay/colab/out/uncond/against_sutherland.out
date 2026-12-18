@@ -1,0 +1,22 @@
+== against_sutherland: start 2026-12-18T00:24:24Z: python3 -I /content/k/cmp_manifest.py /work/dl/project-oleans.sha256 /work/home/x/restored.sha256
+their list: 175187 .olean files; restored here: 164464
+paths in both: 164463; only in theirs: 10724; only here: 1
+same bytes: 73983; different bytes: 90480
+  BuildAid: 5 same, 0 different
+  CompanionTheory: 934 same, 1093 different
+  Development: 51077 same, 80167 different
+  Formalism: 11579 same, 6669 different
+  GroundTheory: 7986 same, 513 different
+  Lemmata: 54 same, 113 different
+  Main.olean: 0 same, 1 different
+  PositivityTheory: 278 same, 148 different
+  ReciprocityTheory: 2070 same, 1774 different
+  Statements.olean: 0 same, 1 different
+  Supplements: 0 same, 1 different
+first of 'same': ['./BuildAid/D1.olean', './BuildAid/D2.olean', './BuildAid/D3.olean', './BuildAid/D4.olean', './BuildAid/D5.olean']
+first of 'different': ['./CompanionTheory/AutomorphicTheory/BesselOrbitBounds/BesselMapUniqueness/OrbitMult.olean', './CompanionTheory/AutomorphicTheory/BesselWaveGrids/BigCellDerivativeExpansionOfIsDSOfCoefOf.olean', './CompanionTheory/AutomorphicTheory/BesselWaveGrids/EigStrOfMem.olean', './CompanionTheory/AutomorphicTheory/BesselWaveGrids/FamilyThroughDiscreteSeries.olean', './CompanionTheory/AutomorphicTheory/BesselWaveGrids/NQText.olean']
+first of 'only in theirs': ['./Development/AbelianVarietyTheory/BlockTheory/AbelianSchemeLaw/PolarizedAbelianVarieties.olean', './Development/AbelianVarietyTheory/BlockTheory/DivisorBase/HermitianInterpolation.olean', './Development/AbelianVarietyTheory/BlockTheory/DivisorBase/HodgeFrameGram.olean', './Development/AbelianVarietyTheory/BlockTheory/DivisorBase/ModelDdcForms.olean', './Development/AbelianVarietyTheory/BlockTheory/ExistenceTori/FormalGroupLaws.olean']
+first of 'only here': ['./scripts/Cache.olean']
+./Main.olean theirs 9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad here d0a651e65b10b6df3aebdcacca2456406d01632008f50a29593577eaa8080f94
+./Statements.olean theirs f8e0aed3c2d69390b6dd3bb24e13aa25e043a02ca42f021e3f6e4ec8b57fd6b1 here 2baf7ab452fe658bf753be59f1f4f03818a2df848e884e6ac0499583954808e0
+== against_sutherland: exit 0, 2 s, largest process 0.1 GB

@@ -1,0 +1,6 @@
+#!/bin/sh
+# The community repository's cache script asks `elan which lean` for the toolchain's directory, to
+# find `leantar` beside it.  On the machine the toolchain is root's, at /opt/lean, and the job has no
+# elan of its own.  This answers that one question and nothing else.
+if [ "$#" = 2 ] && [ "$1" = which ] && [ "$2" = lean ]; then echo /opt/lean/bin/lean; exit 0; fi
+echo "elan shim: only 'elan which lean' is answered" >&2; exit 1

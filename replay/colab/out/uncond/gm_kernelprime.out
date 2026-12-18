@@ -1,0 +1,3 @@
+== gm_kernelprime: start 2026-12-18T02:24:55Z: lake env lean /work/gm/examples/KernelPrime.lean
+'prime_two_pow_64_sub_59' depends on axioms: [propext, Classical.choice, Quot.sound]
+== gm_kernelprime: exit 0, 50 s, largest process 9.5 GB

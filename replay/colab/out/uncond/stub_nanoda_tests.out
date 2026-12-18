@@ -1,0 +1,11 @@
+== stub_nanoda_tests: start 2026-12-18T01:39:47Z: /work/home/nanoda_bin /work/home/x/b2/challenge_tests.cfg.json
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom LFunction_eq_zero_re : DirichletLZerosOnLine
+
+Checked 78297 declarations with no errors
+== stub_nanoda_tests: exit 0, 325 s, largest process 9.4 GB

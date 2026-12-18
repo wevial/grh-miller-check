@@ -1,0 +1,15 @@
+== cl_tests_alone: start 2026-12-18T02:20:35Z: /work/cl/master/.lake/build/bin/con-leche --jobs=12 --progress=25% challenge_tests.ndjson
+con-leche: reading challenge_tests.ndjson
+con-leche: parse done: 75748 fold records — the file's 75748, 0 built-in prelude records synthesised t=5.3s (parse 5.3s)
+con-leche: checking: 75748 declarations on 12 workers t=5.3s
+con-leche: check 18937 (25%) t=6.5s busy=11/12
+con-leche: check 37874 (50%) t=8.5s busy=11/12
+con-leche: check 56811 (75%) t=11.8s busy=11/12
+con-leche: check failed at fold position 71506 t=28.9s (check 23.5s)
+con-leche: done: parse 5.3s, check 23.5s, 12 workers t=28.9s
+con-leche: stats: phases: parse 5.3s (index 0.0s), check 23.5s
+con-leche: stats: check pool: 23.575s wall, 12 workers, 71507 records, busy 143.919s (50.8%); tail 12.757s after the last start, 12 busy then, 14.343s worker-time in it (9.3%)
+con-leche: stats: slowest checks: 17.934s theorem DetPrimality.Miller.llsElem_table._proof_1_1 (#52150); 1.036s theorem DetPrimality.Bach.llsZeta_cert_harmonic._proof_1_1 (#70341); 0.819s theorem DetPrimality.Bach.szs_cert_harmonic._proof_1_1 (#71487); 0.200s theorem DetPrimality.Bach.llsAsm_zeroSum_le (#62466); 0.187s theorem DetPrimality.Bach.llsPer_gamma_bound (#71340)
+con-leche: stats: peak RSS 2.24 GiB
+con-leche: not implemented yet: non-standard axiom (LFunction_eq_zero_re); con-leche does not support such axioms at the moment [at axiom LFunction_eq_zero_re, fold position 71506] (--verified) t=28.9s
+== cl_tests_alone: exit 2, 29 s, largest process 2.2 GB

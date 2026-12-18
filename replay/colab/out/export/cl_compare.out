@@ -1,0 +1,64 @@
+== cl_compare: start 2026-12-18T01:38:39Z: /work/cl/compare/.lake/build/bin/con-leche --jobs=12 --progress=5% --compare challenge.ndjson solution.ndjson
+con-leche: reading challenge.ndjson
+con-leche: reading solution.ndjson
+con-leche: checking: 1468418 declarations on 12 workers t=351.2s
+con-leche: check 73421 (5%) t=362.5s busy=11/12
+con-leche: check 146842 (10%) t=394.3s busy=11/12
+con-leche: check 220263 (15%) t=455.0s busy=11/12
+con-leche: check 293684 (20%) t=554.8s busy=11/12
+con-leche: check 367105 (25%) t=659.8s busy=11/12
+con-leche: check 440526 (30%) t=748.2s busy=11/12
+con-leche: check 513947 (35%) t=926.5s busy=11/12
+con-leche: check 587368 (40%) t=1059.0s busy=11/12, oldest theorem GlobalTheory.PrimeRecip.table_ok._proof_1_1 (#570391) 30.070s
+con-leche: check 660789 (45%) t=1202.7s busy=11/12
+con-leche: check 734209 (50%) t=1284.3s busy=11/12
+con-leche: check 807630 (55%) t=1406.2s busy=11/12
+con-leche: check 881051 (60%) t=1591.1s busy=11/12
+con-leche: check 954472 (65%) t=1698.6s busy=11/12
+con-leche: check 1027893 (70%) t=1789.1s busy=11/12
+con-leche: check 1101314 (75%) t=1885.8s busy=11/12
+con-leche: check 1174735 (80%) t=1996.3s busy=11/12
+con-leche: check 1248156 (85%) t=2169.3s busy=11/12
+con-leche: check 1321577 (90%) t=2266.5s busy=11/12
+con-leche: check 1394998 (95%) t=2363.0s busy=11/12
+con-leche: check 1468418 (100%) t=2487.8s busy=0/12
+con-leche: check done: 1468418 declarations t=2488.1s (check 2136.8s)
+con-leche: done: parse 351.2s, check 2136.8s, 12 workers t=2488.1s
+con-leche: stats: phases: parse 351.2s (index 4.8s), check 2136.8s
+con-leche: stats: check pool: 2136.804s wall, 12 workers, 1468418 records, busy 25629.944s (99.9%); tail 0.453s after the last start, 12 busy then, 0.865s worker-time in it (15.9%)
+con-leche: stats: slowest checks: 91.109s theorem GlobalTheory.HeightCounting.SideCopy.LamCopy.lam_copy (#829554); 70.480s theorem PI.PC.loop_run._proof_1_1 (#571290); 67.145s theorem GlobalTheory.HeightCounting.SideCopy.sigSpan_copy (#829660); 44.652s theorem Formalism.IrreducibleCountingLemmas.GaloisIrreducibility.PrimeCountingLemmas.factorial_ladder_one_forty_one._proof_1_1 (#226690); 36.412s theorem GlobalTheory.Poinc.TestAtPt.exists_uTest_isBC (#1209894)
+con-leche: stats: peak RSS 43.67 GiB
+con-leche: checking: 51692 declarations on 12 workers t=2493.9s
+con-leche: check 2585 (5%) t=2494.0s busy=11/12
+con-leche: check 5170 (10%) t=2494.2s busy=11/12
+con-leche: check 7754 (15%) t=2494.4s busy=11/12
+con-leche: check 10339 (20%) t=2494.5s busy=11/12
+con-leche: check 12923 (25%) t=2494.7s busy=11/12
+con-leche: check 15508 (30%) t=2494.8s busy=11/12
+con-leche: check 18093 (35%) t=2495.0s busy=11/12
+con-leche: check 20677 (40%) t=2495.2s busy=11/12
+con-leche: check 23262 (45%) t=2495.5s busy=11/12
+con-leche: check 25846 (50%) t=2495.8s busy=10/12
+con-leche: check 28431 (55%) t=2496.1s busy=11/12
+con-leche: check 31016 (60%) t=2496.3s busy=11/12
+con-leche: check 33600 (65%) t=2496.6s busy=11/12
+con-leche: check 36185 (70%) t=2496.9s busy=11/12
+con-leche: check 38769 (75%) t=2497.4s busy=11/12
+con-leche: check 41354 (80%) t=2497.8s busy=11/12
+con-leche: check 43939 (85%) t=2498.2s busy=10/12
+con-leche: check 46523 (90%) t=2498.5s busy=10/12
+con-leche: check 49108 (95%) t=2499.0s busy=11/12
+con-leche: check 51692 (100%) t=2499.7s busy=0/12
+con-leche: check done: 51692 declarations t=2499.7s (check 5.7s)
+con-leche: done: parse 2493.9s, check 5.7s, 12 workers t=2499.7s
+con-leche: stats: phases: parse 2493.9s (index 1.4s), check 5.7s
+con-leche: stats: check pool: 5.726s wall, 12 workers, 51692 records, busy 67.516s (98.2%); tail 0.122s after the last start, 12 busy then, 0.441s worker-time in it (30.1%)
+con-leche: stats: slowest checks: 0.163s axiom riemannZeta_eq_zero_re (#51218); 0.152s axiom riemannHypothesis (#51215); 0.117s axiom LFunction_eq_zero_re_of_isPrimitive (#51687); 0.109s axiom LFunction_ne_zero_of_half_lt_re (#51581); 0.109s axiom LFunction_eq_zero_re (#51583)
+con-leche: stats: peak RSS 43.67 GiB
+con-leche: accepted 51692 declarations, 5 axioms justified by the solution solution.ndjson (1468418 declarations accepted) (--verified)
+con-leche: theorem riemannHypothesis justified by the solution
+con-leche: theorem riemannZeta_eq_zero_re justified by the solution
+con-leche: theorem LFunction_ne_zero_of_half_lt_re justified by the solution
+con-leche: theorem LFunction_eq_zero_re justified by the solution
+con-leche: theorem LFunction_eq_zero_re_of_isPrimitive justified by the solution
+== cl_compare: exit 0, 2503 s, largest process 43.7 GB

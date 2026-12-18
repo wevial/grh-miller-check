@@ -1,0 +1,3 @@
+== gm_unconditional: start 2026-12-18T02:25:45Z: lake env lean src/Unconditional/Unconditional.lean
+src/Unconditional/Unconditional.lean:1:0: error: failed to read file '/work/rh/.lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.olean'
+== gm_unconditional: exit 1, 39 s, largest process 2.6 GB

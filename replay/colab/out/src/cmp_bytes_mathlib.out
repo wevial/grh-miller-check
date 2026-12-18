@@ -1,0 +1,8 @@
+== cmp_bytes_mathlib: start 2026-12-18T00:08:07Z: python3 -I /content/k/cmp_bytes.py /work/ref/mathlib/lib/lean .lake/packages/mathlib/.lake/build/lib/lean /work/out/differ_mathlib.txt
+.ilean: {'same': 8301, 'different': 11, 'only in the cache': 10, 'only compiled here': 0}
+.ir: {'same': 8312, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.olean: {'same': 8311, 'different': 1, 'only in the cache': 10, 'only compiled here': 0}
+.olean.private: {'same': 8301, 'different': 11, 'only in the cache': 0, 'only compiled here': 0}
+.olean.server: {'same': 8311, 'different': 1, 'only in the cache': 0, 'only compiled here': 0}
+modules with a .olean part that differs: 11; compiled here with no .olean in the cache: 0
+== cmp_bytes_mathlib: exit 0, 285 s, largest process 0.1 GB

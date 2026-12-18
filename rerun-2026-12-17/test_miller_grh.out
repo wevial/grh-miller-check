@@ -1,0 +1,72 @@
+1. Every n < 1,000,000 against a sieve, all three rules
+  ok   rule bach: 0 wrong verdicts: largest first witness 3 (n = 2047); largest witness/(ln n)^2 = 0.414 (n = 9); 6 s
+  ok   rule lls: 0 wrong verdicts: largest first witness 3 (n = 2047); largest witness/(ln n)^2 = 0.414 (n = 9); 4 s
+  ok   rule claimed: 0 wrong verdicts: largest first witness 3 (n = 2047); largest witness/(ln n)^2 = 0.414 (n = 9); 2 s
+2. Published pseudoprimes
+  ok   the 33 listed numbers are Carmichael numbers (by definition: composite by the sieve, and a^(n-1) = 1 for every a coprime to n)
+  ok   rule bach: all found composite: largest first witness 3
+  ok   rule lls: all found composite: largest first witness 3
+  ok   rule claimed: all found composite: largest first witness 3
+  ok   psi_1 = 2047: passes the first 1 primes, fails for 3; limits 116 (bach), 58 (lls), 15 (claimed)
+  ok   psi_2 = 1373653: passes the first 2 primes, fails for 5; limits 399 (bach), 199 (lls), 53 (claimed)
+  ok   psi_3 = 25326001: passes the first 3 primes, fails for 7; limits 581 (bach), 290 (lls), 78 (claimed)
+  ok   psi_4 = 3215031751: passes the first 4 primes, fails for 11; limits 958 (bach), 479 (lls), 129 (claimed)
+  ok   psi_5 = 2152302898747: passes the first 5 primes, fails for 13; limits 1612 (bach), 806 (lls), 217 (claimed)
+  ok   psi_6 = 3474749660383: passes the first 6 primes, fails for 17; limits 1667 (bach), 833 (lls), 225 (claimed)
+  ok   psi_7 = 341550071728321: passes the first 7 primes, fails for 23; limits 2239 (bach), 1119 (lls), 302 (claimed)
+  ok   psi_8 = 341550071728321: passes the first 8 primes, fails for 23; limits 2239 (bach), 1119 (lls), 302 (claimed)
+  ok   psi_9 = 3825123056546413051: passes the first 9 primes, fails for 37; limits 3661 (bach), 1830 (lls), 494 (claimed)
+  ok   psi_10 = 3825123056546413051: passes the first 10 primes, fails for 37; limits 3661 (bach), 1830 (lls), 494 (claimed)
+  ok   psi_11 = 3825123056546413051: passes the first 11 primes, fails for 37; limits 3661 (bach), 1830 (lls), 494 (claimed)
+  ok   psi_12 = 318665857834031151167461: passes the first 12 primes, fails for 41; limits 5857 (bach), 2928 (lls), 790 (claimed)
+  ok   psi_13 = 3317044064679887385961981: passes the first 13 primes, fails for 43; limits 6375 (bach), 3187 (lls), 860 (claimed)
+  ok   rule bach: includes the first k primes from psi_(k-1) on, k = 1..13: so no wrong verdict below psi_13 = 3.317e+24, with no hypothesis
+  ok   rule lls: includes the first k primes from psi_(k-1) on, k = 1..13: so no wrong verdict below psi_13 = 3.317e+24, with no hypothesis
+  ok   rule claimed: includes the first k primes from psi_(k-1) on, k = 1..13: so no wrong verdict below psi_13 = 3.317e+24, with no hypothesis
+  ok   Arnault: 397 digits
+  ok   Arnault: the three factors are prime (rule lls): 434, 442, 442 bits
+  ok   Arnault: Korselt's criterion, so a Carmichael number
+  ok   Arnault: passes the strong test for all 62 primes below 307
+  ok   Arnault, rule bach: found composite at the 63rd base: first witness 307, base number 63; limit 1,666,714
+  ok   Arnault, rule lls: found composite at the 63rd base: first witness 307, base number 63; limit 833,357
+  ok   Arnault, rule claimed: found composite at the 63rd base: first witness 307, base number 63; limit 225,057
+3. Published primes (PRIME, and only after every prime up to the limit, counted by a second sieve), and products of them
+  ok   2^31-1 (Mersenne): 31 bits; bases 157 (bach), 89 (lls), 30 (claimed); 0.01 s
+  ok   2^61-1 (Mersenne): 61 bits; bases 500 (bach), 277 (lls), 92 (claimed); 0.01 s
+  ok   2^64-59: 64 bits; bases 546 (bach), 297 (lls), 99 (claimed); 0.01 s
+  ok   2^89-1 (Mersenne): 89 bits; bases 967 (bach), 529 (lls), 172 (claimed); 0.01 s
+  ok   2^127-1 (Mersenne): 127 bits; bases 1810 (bach), 982 (lls), 316 (claimed); 0.06 s
+  ok   2^255-19 (Curve25519 field): 255 bits; bases 6273 (bach), 3366 (lls), 1055 (claimed); 0.73 s
+  ok   2^256-189: 256 bits; bases 6316 (bach), 3388 (lls), 1060 (claimed); 0.76 s
+  ok   2^256-2^32-977 (secp256k1 field): 256 bits; bases 6316 (bach), 3388 (lls), 1060 (claimed); 0.77 s
+  ok   2^256-2^224+2^192+2^96-1 (NIST P-256 field): 256 bits; bases 6316 (bach), 3388 (lls), 1060 (claimed); 0.69 s
+  ok   2^384-2^128-2^96+2^32-1 (NIST P-384 field): 384 bits; bases 13157 (bach), 7013 (lls), 2170 (claimed); 3.68 s
+  ok   2^521-1 (Mersenne, NIST P-521 field): 521 bits; bases 22899 (bach), 12197 (lls), 3752 (claimed); 14.51 s
+  ok   (2^61-1)^2: 122 bits; first witness 2
+  ok   (2^61-1)(2^89-1): 150 bits; first witness 2
+  ok   (2^127-1)^2: 254 bits; first witness 2
+  ok   (2^127-1)(2^255-19): 382 bits; first witness 2
+  ok   (2^255-19)(2^256-189): 511 bits; first witness 2
+  ok   (2^521-1)^2: 1042 bits; first witness 2
+  ok   (2^521-1)(2^607-1): 1128 bits; first witness 2
+  ok   (2^2203-1)(2^2281-1): 4484 bits; first witness 2
+  ok   P1024 * P4096: 5120 bits; first witness 2
+4. Where the liars live: statements (a) and (b) of README.md, for every odd composite n < 6000
+  ok   2217 composites, 4203 subgroups: every liar is inside (for (a), every a with a^(n-1) = 1), the least integer outside is a prime, and the first witness is at most that prime: {'(a) p^2 | n': 601, '(b) unequal powers of 2, symbol (a/q)': 2112, '(b) equal powers of 2, symbol (a/pq)': 1490}; largest 'first prime outside' is 13 at n = 2641; ignoring common factors with n it is 13 at n = 2641, a different prime in 150 of the subgroups; 4 s
+5. Rule lls below 3000, where the theorem it rests on does not apply
+  ok   every odd composite n < 3000 has a prime factor <= (ln n)^2, which is a base that fails
+  ok   second route: 501 moduli d = 1 mod 4 that are p or pq: largest least prime l with (l/d) != 1 is 13 (d = 2641); rule lls reaches it once n >= 37, and section 1 covers n < 1,000,000
+6. The limit on the bases and the number of primes below it, against second computations
+  ok   the rules' constants are the decimals 2, 1 and 0.27006127589021
+  ok   README's table of limits and prime bases at 64, 256, 1024 and 4096 bits: base_limit, the exact limit, primes_upto and the second sieve all give it
+  ok   rule lls, fewest and most prime bases among the odd n of 64, 256, 1024 and 4096 bits (the limit depends on n, not only on its length): [(291, 297), (3366, 3388), (41747, 41816), (543342, 543589)]
+  ok   prime bases up to 0.7 (ln n)^2 at the four sizes, a limit claimed elsewhere and not implemented here: [220, 2470, 30189, 389903] primes, limits [1377, 22040, 352654, 5642464]
+  ok   Bach's Table 1 (column -1 in G) as copied reproduces its printed x0 to 0.1%, and is below (ln m)^2 exactly from 10^3 to 10^30.8, from 10^50 to 10^65.1 and from 10^100 to 10^112.5: printed 1,887, 12,778, 52,564 and 212,956 at 10^20, 10^50, 10^100 and 10^200, where (ln m)^2 is 2,120, 13,254, 53,018 and 212,075; at 2^64 - 59 the row from 10^15 gives 1,851 against 1,967
+  ok   Wedeniwski's expression as LLS quote it: below (ln q)^2 only for 5 < q < 8,642,206, and at q = 13 below the least non-residue, 2, so it cannot hold there as quoted: 0.297 at q = 13; 59.1 against 84.8 at q = 9973
+  ok   Arnault's limits in README.md
+  ok   published values of pi(x): 78,498 at 10^6, 664,579 at 10^7, 1,077,871 at 2^24, by both sieves
+  ok   the 11,994 crossings are where they should be (the n tested is the first with c (ln n)^2 >= k, k = 3..4000, three rules)
+  ok   base_limit on 179,384 inputs of up to 8191 bits (every n below 50,000, both sides of every crossing, the test vectors, 2,000 random): never below the exact limit, never more than one above it: one above the exact limit 10,071 times; 6 s
+  ok   README's example: (ln n)^2 just below 647, and base_limit gives 647
+
+ALL PASSED in 56 s

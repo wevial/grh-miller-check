@@ -1,0 +1,185 @@
+== nanoda_main: start 2026-12-17T23:54:56Z: /work/home/nanoda_bin /work/home/x/main.cfg.json
+theorem replay_miller_one (h :
+    (forall (N : Nat) [inst._@.Check.3374467281._hygCtx._hyg.7 : NeZero N] (χ : DirichletCharacter Complex N)
+      (s : Complex),
+    LT.lt (OfNat.ofNat 0) (Complex.re s) → LT.lt (Complex.re s) (OfNat.ofNat 1) → Eq
+        (DirichletCharacter.LFunction χ s) (OfNat.ofNat 0) →
+    Eq (Complex.re s) (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2)))) (n : Nat) :
+  Iff (Eq (DetPrimality.Miller.millerDet (OfNat.ofNat 1) n) Bool.true) (Nat.Prime n) :=
+  _
+
+theorem replay_miller_70 (h :
+    (forall (N : Nat) [inst._@.Check.3374467281._hygCtx._hyg.7 : NeZero N] (χ : DirichletCharacter Complex N)
+      (s : Complex),
+    LT.lt (OfNat.ofNat 0) (Complex.re s) → LT.lt (Complex.re s) (OfNat.ofNat 1) → Eq
+        (DirichletCharacter.LFunction χ s) (OfNat.ofNat 0) →
+    Eq (Complex.re s) (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2)))) (n : Nat)
+  (hn : LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 11)) n) :
+  Iff (Eq (DetPrimality.Miller.millerDet (HDiv.hDiv (OfNat.ofNat 7) (OfNat.ofNat 10)) n) Bool.true) (Nat.Prime n) :=
+  _
+
+theorem replay_miller_65 (h :
+    (forall (N : Nat) [inst._@.Check.3374467281._hygCtx._hyg.7 : NeZero N] (χ : DirichletCharacter Complex N)
+      (s : Complex),
+    LT.lt (OfNat.ofNat 0) (Complex.re s) → LT.lt (Complex.re s) (OfNat.ofNat 1) → Eq
+        (DirichletCharacter.LFunction χ s) (OfNat.ofNat 0) →
+    Eq (Complex.re s) (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2)))) (n : Nat)
+  (hn : LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 13)) n) :
+  Iff (Eq (DetPrimality.Miller.millerDet (HDiv.hDiv (OfNat.ofNat 13) (OfNat.ofNat 20)) n) Bool.true) (Nat.Prime n) :=
+  _
+
+theorem replay_bound (n : Nat) :
+  Eq (DetPrimality.Miller.millerBound (OfNat.ofNat 1) n)
+    (Nat.ceil
+      (HMul.hMul (HDiv.hDiv (OfNat.ofNat 480454) (OfNat.ofNat 1000000))
+        (HPow.hPow (Nat.cast (HAdd.hAdd (Nat.log2 n) (OfNat.ofNat 1))) (OfNat.ofNat 2)))) :=
+  _
+
+theorem replay_bound_ge (n : Nat) :
+  LE.le (HPow.hPow (Real.log (Nat.cast n)) (OfNat.ofNat 2))
+    (Nat.cast (DetPrimality.Miller.millerBound (OfNat.ofNat 1) n)) :=
+  _
+
+theorem replay_bases (n : Nat) (h2 : LT.lt (OfNat.ofNat 2) n)
+  (hodd : Eq (HMod.hMod n (OfNat.ofNat 2)) (OfNat.ofNat 1)) :
+  Iff (Eq (DetPrimality.Miller.millerDet (OfNat.ofNat 1) n) Bool.true)
+    (forall (a : Nat),
+    LE.le (OfNat.ofNat 2) a → LT.lt a (DetPrimality.Miller.millerBound (OfNat.ofNat 1) n) → LT.lt a n → Eq
+      (DetPrimality.Miller.sprp n a) Bool.true) :=
+  _
+
+theorem replay_sprp :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 1) n → (forall (a : Nat),
+  Iff (Eq (DetPrimality.Miller.sprp n a) Bool.true)
+    (Or (Eq (HPow.hPow (Nat.cast a) (DetPrimality.Miller.oddPart (HSub.hSub n (OfNat.ofNat 1)))) (OfNat.ofNat 1))
+      (Exists
+        (fun (r : Nat) =>
+        And (LT.lt r (DetPrimality.Miller.twoVal (HSub.hSub n (OfNat.ofNat 1))))
+          (Eq
+            (HPow.hPow (Nat.cast a)
+              (HMul.hMul (DetPrimality.Miller.oddPart (HSub.hSub n (OfNat.ofNat 1))) (HPow.hPow (OfNat.ofNat 2) r)))
+            (Neg.neg (OfNat.ofNat 1))))))) :=
+  _
+
+theorem replay_decomp (m : Nat) (hm : Ne m (OfNat.ofNat 0)) :
+  And (Eq (HMul.hMul (HPow.hPow (OfNat.ofNat 2) (DetPrimality.Miller.twoVal m)) (DetPrimality.Miller.oddPart m)) m)
+    (Eq (HMod.hMod (DetPrimality.Miller.oddPart m) (OfNat.ofNat 2)) (OfNat.ofNat 1)) :=
+  _
+
+theorem DetPrimality.millerDet_correct_of_GRH (hGRH : DirichletLZerosOnLine) (n : Nat) :
+  Iff (Eq (DetPrimality.Miller.millerDet (OfNat.ofNat 1) n) Bool.true) (Nat.Prime n) :=
+  _
+
+theorem DetPrimality.millerDet_correct_of_GRH_70 (hGRH : DirichletLZerosOnLine) (n : Nat)
+  (hn : LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 11)) (Nat.cast n)) :
+  Iff (Eq (DetPrimality.Miller.millerDet (HDiv.hDiv (OfNat.ofNat 7) (OfNat.ofNat 10)) n) Bool.true) (Nat.Prime n) :=
+  _
+
+theorem DetPrimality.millerDet_correct_of_GRH_66 (hGRH : DirichletLZerosOnLine) (n : Nat)
+  (hn : LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 12)) (Nat.cast n)) :
+  Iff (Eq (DetPrimality.Miller.millerDet (HDiv.hDiv (OfNat.ofNat 33) (OfNat.ofNat 50)) n) Bool.true) (Nat.Prime n) :=
+  _
+
+theorem DetPrimality.millerDet_correct_of_GRH_65 (hGRH : DirichletLZerosOnLine) (n : Nat)
+  (hn : LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 13)) (Nat.cast n)) :
+  Iff (Eq (DetPrimality.Miller.millerDet (HDiv.hDiv (OfNat.ofNat 13) (OfNat.ofNat 20)) n) Bool.true) (Nat.Prime n) :=
+  _
+
+theorem DetPrimality.millerDetBest_correct_of_GRH (hGRH : DirichletLZerosOnLine) (n : Nat) :
+  Iff (Eq (DetPrimality.millerDetBest n) Bool.true) (Nat.Prime n) :=
+  _
+
+theorem DetPrimality.charBound_table_of_GRH (hGRH : DirichletLZerosOnLine) :
+  And
+    (forall (n : Nat),
+    LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 9)) (Nat.cast n) → DetPrimality.Bach.R11Bound
+      (OfScientific.ofScientific 95 Bool.true 2) n)
+    (And
+      (forall (n : Nat),
+      LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 10)) (Nat.cast n) → DetPrimality.Bach.R11Bound
+        (OfScientific.ofScientific 9 Bool.true 1) n)
+      (And
+        (forall (n : Nat),
+        LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 11)) (Nat.cast n) → DetPrimality.Bach.R11Bound
+          (OfScientific.ofScientific 85 Bool.true 2) n)
+        (And
+          (forall (n : Nat),
+          LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 13)) (Nat.cast n) → DetPrimality.Bach.R11Bound
+            (OfScientific.ofScientific 8 Bool.true 1) n)
+          (forall (n : Nat),
+          LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 14)) (Nat.cast n) → DetPrimality.Bach.R11Bound
+            (OfScientific.ofScientific 78 Bool.true 2) n)))) :=
+  _
+
+theorem DetPrimality.charBound_eventually_of_GRH (hGRH : DirichletLZerosOnLine) :
+  forall (c : Real),
+  LT.lt (OfScientific.ofScientific 7772 Bool.true 4) c → Exists
+    (fun (N₀ : Nat) => forall (n : Nat), LE.le N₀ n → DetPrimality.Bach.R11Bound c n) :=
+  _
+
+theorem DetPrimality.charBound_record_tight_of_GRH (hGRH : DirichletLZerosOnLine) :
+  forall (c : Real),
+  LT.lt (OfScientific.ofScientific 760753 Bool.true 6) c → Exists
+    (fun (N₀ : Nat) => forall (n : Nat), LE.le N₀ n → DetPrimality.Bach.R11Bound c n) :=
+  _
+
+theorem DetPrimality.subgroupBound_table_of_GRH (hGRH : DirichletLZerosOnLine) :
+  And
+    (forall (n : Nat),
+    LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 10)) (Nat.cast n) → DetPrimality.Bach.R12Bound
+      (OfScientific.ofScientific 75 Bool.true 2) n)
+    (And
+      (forall (n : Nat),
+      LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 10)) (Nat.cast n) → DetPrimality.Bach.R12Bound
+        (OfScientific.ofScientific 72 Bool.true 2) n)
+      (And
+        (forall (n : Nat),
+        LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 11)) (Nat.cast n) → DetPrimality.Bach.R12Bound
+          (OfScientific.ofScientific 7 Bool.true 1) n)
+        (And
+          (forall (n : Nat),
+          LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 11)) (Nat.cast n) → DetPrimality.Bach.R12Bound
+            (OfScientific.ofScientific 68 Bool.true 2) n)
+          (And
+            (forall (n : Nat),
+            LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 12)) (Nat.cast n) → DetPrimality.Bach.R12Bound
+              (OfScientific.ofScientific 66 Bool.true 2) n)
+            (forall (n : Nat),
+            LE.le (HPow.hPow (OfNat.ofNat 10) (OfNat.ofNat 13)) (Nat.cast n) → DetPrimality.Bach.R12Bound
+              (OfScientific.ofScientific 65 Bool.true 2) n))))) :=
+  _
+
+theorem DetPrimality.subgroupBound_eventually_of_GRH (hGRH : DirichletLZerosOnLine) :
+  forall (c : Real),
+  LT.lt (OfScientific.ofScientific 6417 Bool.true 4) c → Exists
+    (fun (N₀ : Nat) =>
+    forall (n : Nat),
+    LE.le N₀ n → (forall (H : Subgroup (Units (ZMod n))),
+    LE.le (OfNat.ofNat 4) (Subgroup.index H) → Exists
+      (fun (a : Nat) =>
+      And (LE.le (OfNat.ofNat 1) a)
+        (And (LT.lt (Nat.cast a) (HMul.hMul c (HPow.hPow (Real.log (Nat.cast n)) (OfNat.ofNat 2))))
+          (Or (Not (IsUnit (Nat.cast a)))
+            (Exists
+              (fun (u : Units (ZMod n)) => And (Eq (Units.val u) (Nat.cast a)) (Not (Membership.mem H u))))))))) :=
+  _
+
+theorem DetPrimality.bachBoundComposite_one_ge_3000_of_GRH (hGRH : DirichletLZerosOnLine) :
+  forall (n : Nat),
+  LE.le (OfNat.ofNat 3000) n → Not (Nat.Prime n) → (forall (χ : DirichletCharacter Complex n),
+  Ne χ (OfNat.ofNat 1) → Exists
+    (fun (a : Nat) =>
+    And (LE.le (OfNat.ofNat 1) a)
+      (And (LT.lt (Nat.cast a) (HPow.hPow (Real.log (Nat.cast n)) (OfNat.ofNat 2)))
+        (Ne (DFunLike.coe χ (Nat.cast a)) (OfNat.ofNat 1))))) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 77070 declarations with no errors
+== nanoda_main: exit 0, 245 s, largest process 2.8 GB

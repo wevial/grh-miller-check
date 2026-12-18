@@ -1,0 +1,33 @@
+== cl_help: start 2026-12-18T03:09:04Z: /work/cl/master/.lake/build/bin/con-leche --help
+Check Lean declarations from a lean4export file or from .olean modules.
+
+Usage:
+  con-leche [OPTIONS] [--] FILE.ndjson
+  con-leche [OPTIONS] --olean --search-path=DIRS [--] MODULE...
+
+Options:
+  --verified          Check in the mode the soundness theorem covers (default)
+  --trusted           Skip the checks only the proof needs; outside the theorem
+  --jobs=N            Worker threads (default: one per hardware thread)
+  --max-nat-size=N    Largest Nat numeral in bytes the checker takes in or
+                      computes; a larger one is rejected (default 134217728)
+  --progress[=PACE]   Report progress on stderr: PACE is N declarations
+                      (default 1), P% of each phase, or Ss seconds
+  --help              Print this help and exit
+  --                  End of options
+
+.olean input:
+  --olean             Read modules and their import closure from .olean files
+  --search-path=DIRS  Colon-separated .olean directories; repeatable
+  --constant=NAME     Check only NAME and what it mentions; repeatable
+
+Exit status:
+  0  accepted
+  1  rejected: a declaration is invalid
+  2  declined: an unsupported feature
+  3  error: bad usage, malformed input or an internal failure
+
+Documentation:
+  https://github.com/leanprover/con-leche/blob/master/README.md
+  https://github.com/leanprover/con-leche/blob/master/OVERVIEW.md
+== cl_help: exit 0, 0 s, largest process 0.0 GB

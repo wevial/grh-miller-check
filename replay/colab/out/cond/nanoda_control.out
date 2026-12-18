@@ -1,0 +1,18 @@
+== nanoda_control: start 2026-12-17T23:52:07Z: bash /work/home/x/ctl.sh
+== lean4export CtlGood -- ctl_true
+exit 0 (26 lines)
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"819816b2e0a3bf405af45ae5c7af2491d8f5bee6","version":"4.33.1"}
+== nanoda_bin on CtlGood.export
+theorem ctl_true : True := _
+
+exit 0
+== lean4export CtlBad -- ctl_false
+exit 0 (35 lines)
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"819816b2e0a3bf405af45ae5c7af2491d8f5bee6","version":"4.33.1"}
+== nanoda_bin on CtlBad.export
+
+thread 'main' (20738) panicked at src/tc.rs:955:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+exit 101
+== nanoda_control: exit 0, 19 s, largest process 1.5 GB

@@ -1,0 +1,11 @@
+== restored_files: start 2026-12-18T00:06:12Z: sh -c echo "$(find .lake/build/lib/lean -name '*.olean' | wc -l) .olean files, $(find .lake/build/lib/lean -type f | wc -l) files in all, $(du -sb .lake/build/lib/lean | cut -f1) bytes"; git rev-parse HEAD; git status --porcelain | head -5; sha256sum src/Statements.lean src/Main.lean /work/repo/lean/Statements.lean; diff src/Statements.lean /work/repo/lean/Statements.lean; true
+164464 .olean files, 822320 files in all, 94383919415 bytes
+f28a764e76a18f68680446bf09682c24d1a8b5c4
+ba93d397b36983e0bcd34c74d992be76d064a3f1a7b8e18ca6c6f9d71771957b  src/Statements.lean
+f7daf90c24b7bf6ed08a3fd819ae5d6782f810e6a5962b5c0bfed4bba9939095  src/Main.lean
+79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf  /work/repo/lean/Statements.lean
+1c1
+< import Mathlib.NumberTheory.LSeries.DirichletContinuation
+---
+> import Mathlib
+== restored_files: exit 0, 14 s, largest process 0.1 GB

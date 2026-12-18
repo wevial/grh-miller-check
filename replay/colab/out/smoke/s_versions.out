@@ -1,0 +1,18 @@
+== s_versions: start 2026-12-17T23:16:20Z: sh -c lean --version; lake --version; python3 --version; which stdbuf timeout tar zstd time git curl; ulimit -n; ulimit -Hn; id; echo HOME=$HOME; ls -ld /work /content /content/k; curl --version | head -1
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+Python 3.13.18
+/usr/bin/stdbuf
+/usr/bin/timeout
+/usr/bin/tar
+/usr/bin/git
+/usr/bin/curl
+1048576
+1048576
+uid=65534(nobody) gid=65534(nogroup) groups=65534(nogroup)
+HOME=/work/home
+drwxr-xr-x 1 root   root    4096 Dec 17 23:14 /content
+drwxr-xr-x 7 ubuntu ubuntu  4096 Dec 17 23:16 /content/k
+drwxr-xr-x 4 nobody nogroup 4096 Dec 17 23:16 /work
+curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+== s_versions: exit 0, 0 s, largest process 0.1 GB

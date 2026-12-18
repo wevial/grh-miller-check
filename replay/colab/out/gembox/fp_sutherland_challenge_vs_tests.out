@@ -1,0 +1,191 @@
+== on gembox, 2026-12-18T02:26:27Z: python3 -I export_fingerprint.py diff fp_challenge.tsv (Sutherland's challenge.ndjson, table made on machine export) fp_challenge_tests.tsv (my challenge_tests.ndjson, table made on machine uncond) 40
+first: 53722 constants; second: 78297; in both: 53708; only in the first: 14; only in the second: 24589
+the constants come in the same order: no
+in both and identical in every field: 49646; in both and not identical: 4062
+  of those, different beyond bound-variable names and binder annotations: 1
+  of those, with a different kind, universe parameters or type (beyond bound-variable names): 1
+differ in [value]: 2027
+    HAdd.rec
+    HPow.rec
+    Nat.pow.match_1
+    Bool.noConfusionType
+    _private.Init.Prelude.0.noConfusion_of_Nat.aux.match_1_1
+    _private.Init.Prelude.0.Nat.zero_le.match_1_1
+    _private.Init.Prelude.0.Nat.ble_self_eq_true.match_1_1
+    HMod.rec
+    HSub.rec
+    _private.Init.Prelude.0.Nat.not_succ_le_self.match_1_1
+    Nat.noConfusionType
+    _private.Init.Prelude.0.Nat.pred_le.match_1_1
+    _private.Init.Prelude.0.Nat.lt_or_ge.match_1_5
+    HMul.rec
+    HDiv.rec
+    String.Pos.Raw.rec
+    HSMul.rec
+    Neg.rec
+    Int.rec
+    Inv.rec
+    Exists.rec
+    Subtype.rec
+    PSigma.rec
+    Int.casesOn
+    Int.neg.match_1
+    Int.NonNeg.rec
+    Int.negOfNat.match_1
+    Int.NonNeg.casesOn
+    _private.Init.Data.Nat.Basic.0.Nat.zero_mul.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.add_comm.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.zero_add.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.succ_add.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.le_add_right.match_1_1
+    _private.Init.Data.Nat.Gcd.0.Nat.gcd_rec.match_1_1
+    _private.Init.Data.Nat.Div.Basic.0.Nat.modCore.go.fuel_congr._f
+    _private.Init.Data.Nat.Basic.0.Nat.mul_comm.match_1_1
+    _private.Init.Data.Nat.Div.Basic.0.Nat.div.go.fuel_congr._f
+    NNRat
+    Rat.instNNRatCast
+    _private.Init.Data.Nat.Basic.0.Nat.eq_zero_or_pos.match_1_1
+    ... and 1987 more
+differ in [type; value]: 1568
+    Add.rec
+    NSMul.rec
+    Mod.rec
+    Sub.rec
+    Mul.rec
+    Div.rec
+    SMul.rec
+    NPow.rec
+    ZSMul.rec
+    ZPow.rec
+    _private.Init.Data.Nat.Dvd.0.Nat.le_of_dvd.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.mul_le_mul_left.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.le.dest.match_1_1
+    _private.Init.Data.Nat.Div.Basic.0.Nat.modCore.go.fuel_congr.match_1_1
+    _private.Init.Data.Nat.Dvd.0.Nat.dvd_add.match_1_1
+    _private.Init.Data.Nat.Dvd.0.Nat.dvd_add_iff_right.match_1_3
+    _private.Init.Data.Nat.Basic.0.Nat.sub_eq_zero_of_le.match_1_1
+    _private.Init.Data.Nat.Div.Basic.0.Nat.div.go.fuel_congr.match_1_1
+    Min.rec
+    Max.rec
+    SemilatticeInf.rec
+    SemilatticeSup.rec
+    Lattice.rec
+    CauSeq.ofEq._proof_1
+    CauSeq.ofEq
+    _private.Init.Data.Nat.Basic.0.Nat.add_le_add_left.match_1_1
+    PosMulReflectLT.rec
+    instDecidableIff._proof_1
+    AddLeftStrictMono
+    PosMulStrictMono.to_covariantClass_pos_mul_le
+    MulPosStrictMono.to_covariantClass_pos_mul_le
+    PosMulReflectLT.to_contravariantClass_pos_mul_lt
+    AddRightStrictMono
+    contravariant_flip_iff
+    AddLeftReflectLT
+    covariant_flip_iff
+    _private.Mathlib.Algebra.Order.CauSeq.Basic.0.IsCauSeq.add.match_1_3
+    AbsoluteValue.map_zero
+    AddGroup.covconv
+    _private.Init.Data.List.Lemmas.0.List.getElem?_eq_some_iff.match_1_1
+    ... and 1528 more
+differ in [type]: 466
+    Add.add
+    ite
+    Mod.mod
+    Sub.sub
+    Mul.mul
+    Div.div
+    SMul.smul
+    NSMul.nsmul
+    NPow.npow
+    ZSMul.zsmul
+    ZPow.zpow
+    Int.NonNeg
+    Int.le
+    Int.lt
+    Rat.ofInt
+    Min.min
+    Max.max
+    PosMulStrictMono
+    MulPosStrictMono
+    IsStrictOrderedRing
+    Semifield.nnqsmul
+    Field.nnqsmul
+    SemilatticeInf.mk
+    SemilatticeSup.mk
+    Lattice.mk
+    Lattice.inf
+    SemilatticeInf.inf
+    SemilatticeSup.sup
+    Field.qsmul
+    PosMulReflectLT
+    PosMulReflectLT.toContravariantClass
+    IsAddLeftRegular
+    IsLeftCancelAdd
+    PosMulMono
+    MulPosMono
+    IsOrderedRing
+    PosMulReflectLE
+    IsAddRightRegular
+    IsRightCancelAdd
+    DivisionRing.nnqsmul
+    ... and 426 more
+differ in [kind; value; value up to bound-variable names; another field]: 1
+    LFunction_eq_zero_re
+only in the first: 14
+    thm RiemannHypothesis._proof_1
+    def RiemannHypothesis
+    axiom sorryAx
+    thm riemannHypothesis
+    def RiemannZetaZerosOnLine
+    thm riemannZeta_eq_zero_re
+    def DirichletLNonvanishingRightOfHalf
+    thm LFunction_ne_zero_of_half_lt_re
+    def PrimitiveDirichletLZerosOnLine
+    thm LFunction_eq_zero_re_of_isPrimitive
+    def Nat.lor
+    def Nat.xor
+    thm String.mk._proof_1
+    def String.mk
+only in the second: 24589
+    def List.any.match_1
+    def List.all._f
+    def List.all
+    def DetPrimality.log2SqUpper
+    def DetPrimality.Miller.millerBound
+    thm DetPrimality.Miller.oddDecomp._proof_1
+    def DetPrimality.Miller.oddDecomp
+    def DetPrimality.Miller.twoVal
+    def DetPrimality.Miller.oddPart
+    thm DetPrimality.Miller.powMod._unary._proof_1
+    def DetPrimality.Miller.powMod._unary
+    def DetPrimality.Miller.powMod
+    def List.any._f
+    def List.any
+    def DetPrimality.Miller.sprp
+    def DetPrimality.Miller.millerDet
+    induct Irreducible
+    ctor Irreducible.mk
+    rec Irreducible.rec
+    def Nat.Prime
+    thm DetPrimality.Bach.LLSZetaLower._proof_1
+    thm DetPrimality.Bach.LLSZetaLower._proof_2
+    def ArithmeticFunction
+    def ArithmeticFunction.instFunLikeNat._aux_1
+    thm ArithmeticFunction.instFunLikeNat._proof_3
+    def ArithmeticFunction.instFunLikeNat
+    def Prime
+    def IsPrimePow
+    def Nat.log.go.match_3
+    def Nat.log.go.match_1
+    def Nat.log.go._f
+    def Nat.log.go
+    def Nat.log
+    def _private.Init.Data.Nat.Basic.0.Nat.sub_lt_sub_right.match_1_1
+    def Nat.sub_lt_sub_right._f
+    thm Nat.sub_lt_sub_right
+    thm Nat.lt_add_of_pos_right
+    thm Nat.minFac_lemma
+    thm Nat.minFacAux._proof_1
+    def Nat.minFacAux
+    ... and 24549 more

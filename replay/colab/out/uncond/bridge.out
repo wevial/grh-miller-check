@@ -1,0 +1,3 @@
+== bridge: start 2026-12-18T01:05:30Z: sh -c cd /work/home/x && LEAN_PATH='/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib/lean:/work/rh/.lake/packages/LeanSearchClient/.lake
+GRHBridge.lean:1:0: error: failed to read file '/work/rh/.lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.olean'
+== bridge: exit 1, 53 s, largest process 2.6 GB

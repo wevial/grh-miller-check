@@ -1,0 +1,8 @@
+== cmp_bytes_Qq: start 2026-12-18T00:13:01Z: python3 -I /content/k/cmp_bytes.py /work/ref/Qq/lib/lean .lake/packages/Qq/.lake/build/lib/lean /work/out/differ_Qq.txt
+.ilean: {'same': 14, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.ir: {'same': 14, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.olean: {'same': 14, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.olean.private: {'same': 14, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.olean.server: {'same': 14, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+modules with a .olean part that differs: 0; compiled here with no .olean in the cache: 0
+== cmp_bytes_Qq: exit 0, 1 s, largest process 0.0 GB

@@ -1,0 +1,37 @@
+== cl_mathlib_all: start 2026-12-18T00:37:43Z: /work/cl/master/.lake/build/bin/con-leche --jobs=24 --progress=10% --olean --search-path=/work/repo/lean/.lake/packages/Cli/.lake/build/lib/lean:/work/repo/lean/.lake/packages/batteries/.lake/build/lib/lean:/work/repo/lean/.lake/packages/Qq/.lake/build/lib/lean:/work/repo/lean/.lake/packages/aesop/.lake/build/lib/lean:/work/repo/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/repo/lean
+con-leche: reading Mathlib
+con-leche: read: tracing the import closure t=0.0s RSS=0.01G
+con-leche: read: loading 10498 modules t=1.8s RSS=0.02G
+con-leche: read: loaded 1050 modules (10%), 104217 constants t=2.2s RSS=1.11G
+con-leche: read: loaded 2100 modules (20%), 193798 constants t=2.4s RSS=1.15G
+con-leche: read: loaded 3150 modules (30%), 295490 constants t=2.8s RSS=1.37G
+con-leche: read: loaded 4200 modules (40%), 391650 constants t=3.3s RSS=1.73G
+con-leche: read: loaded 5249 modules (50%), 466808 constants t=3.8s RSS=1.97G
+con-leche: read: loaded 6299 modules (60%), 547945 constants t=4.3s RSS=2.25G
+con-leche: read: loaded 7349 modules (70%), 612744 constants t=4.8s RSS=2.49G
+con-leche: read: loaded 8399 modules (80%), 666926 constants t=5.2s RSS=2.68G
+con-leche: read: loaded 9449 modules (90%), 720533 constants t=5.6s RSS=2.82G
+con-leche: read: loaded 10498 modules (100%), 772132 constants t=6.2s RSS=2.83G
+con-leche: read: merging the constants of 10498 modules t=6.8s RSS=2.84G
+con-leche: read: checking the blocks of 771135 constants t=7.1s RSS=2.67G
+con-leche: read: emitting records from 771135 constants t=7.3s RSS=2.68G
+con-leche: parse done: 750227 fold records — the file's 750227, 0 built-in prelude records synthesised t=12.7s (parse 12.7s)
+con-leche: checking: 750227 declarations on 24 workers t=13.5s
+con-leche: check 75023 (10%) t=18.5s busy=22/24
+con-leche: check 150046 (20%) t=20.6s busy=23/24
+con-leche: check 225069 (30%) t=22.8s busy=21/24
+con-leche: check 300091 (40%) t=26.7s busy=23/24
+con-leche: check 375114 (50%) t=34.6s busy=23/24
+con-leche: check 450137 (60%) t=42.9s busy=23/24
+con-leche: check 525159 (70%) t=51.6s busy=22/24
+con-leche: check 600182 (80%) t=64.0s busy=23/24
+con-leche: check 675205 (90%) t=73.3s busy=22/24
+con-leche: check 750227 (100%) t=84.8s busy=0/24
+con-leche: check done: 750227 declarations t=85.0s (check 72.2s)
+con-leche: done: parse 12.7s, check 72.2s, 24 workers t=85.0s
+con-leche: stats: phases: parse 12.7s (index 1.5s), check 72.2s
+con-leche: stats: check pool: 71.505s wall, 24 workers, 750227 records, busy 1707.971s (99.5%); tail 0.184s after the last start, 24 busy then, 0.122s worker-time in it (2.7%)
+con-leche: stats: slowest checks: 1.338s def QuadraticModuleCat.instMonoidalCategoryStruct (#699552); 1.331s theorem QuadraticModuleCat.hom_hom_associator (#699554); 1.312s theorem QuadraticModuleCat.hom_inv_associator (#699558); 1.193s def QuadraticForm.tensorAssoc (#699526); 1.046s theorem alternatingGroup.normalClosure_swap_mul_swap_five (#694894)
+con-leche: stats: peak RSS 3.16 GiB
+con-leche: accepted 750227 declarations (--verified)
+== cl_mathlib_all: exit 0, 85 s, largest process 3.2 GB

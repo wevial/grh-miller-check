@@ -1,0 +1,21 @@
+== cmp_detail_all_mathlib: start 2026-12-18T00:19:19Z: lean --run /content/k/CompareOleans2.lean /work/ref/mathlib/lib/lean .lake/packages/mathlib/.lake/build/lib/lean /work/home/x/all_mathlib.txt
+DIFFERENT Mathlib/Algebra/Homology/BifunctorHomotopy: 27 constants against 28
+  only in the first: _private.Mathlib.Algebra.Homology.BifunctorHomotopy.0.HomologicalComplex.mapBifunctorMapHomotopy.comm₁._abel_1_3 (theorem)
+  only in the second: _private.Mathlib.Algebra.Homology.BifunctorHomotopy.0.HomologicalComplex.mapBifunctorMapHomotopy.comm₁._simp_1_3 (theorem), _private.Mathlib.Algebra.Homology.BifunctorHomotopy.0.HomologicalComplex.mapBifunctorMapHomotopy.comm₁._abel_1_4 (theorem)
+  in both and not the same: HomologicalComplex.mapBifunctorMapHomotopy.comm₁ (value)
+DIFFERENT Mathlib/Algebra/MvPolynomial/Rename: 72 constants against 73
+  only in the second: _private.Mathlib.Algebra.MvPolynomial.Rename.0.MvPolynomial.coeff_killCompl._simp_1_1 (theorem)
+  in both and not the same: MvPolynomial.coeff_killCompl (value)
+DIFFERENT Mathlib/Combinatorics/SimpleGraph/Walk/Operations: 263 constants against 263
+  in both and not the same: SimpleGraph.Walk.take.eq_2 (type)
+DIFFERENT Mathlib/Computability/PartrecCode: 257 constants against 259
+  only in the second: _private.Mathlib.Computability.PartrecCode.0.Nat.Partrec.Code.evaln_mono._simp_1_18 (theorem), _private.Mathlib.Computability.PartrecCode.0.Nat.Partrec.Code.evaln_mono._simp_1_19 (theorem)
+  in both and not the same: Nat.Partrec.Code.evaln_mono._f (value)
+DIFFERENT Mathlib/RingTheory/MvPolynomial/MonomialOrder: 232 constants against 234
+  only in the first: _private.Mathlib.RingTheory.MvPolynomial.MonomialOrder.0.MonomialOrder.sPolynomial_decomposition._simp_1_3 (theorem)
+  only in the second: _private.Mathlib.RingTheory.MvPolynomial.MonomialOrder.0.MonomialOrder.sPolynomial_decomposition._simp_1_5 (theorem), _private.Mathlib.RingTheory.MvPolynomial.MonomialOrder.0.MonomialOrder.sPolynomial_decomposition._simp_1_1 (theorem), _private.Mathlib.RingTheory.MvPolynomial.MonomialOrder.0.MonomialOrder.sPolynomial_decomposition._simp_1_4 (theorem)
+  in both and not the same: MonomialOrder.sPolynomial_decomposition (value), _private.Mathlib.RingTheory.MvPolynomial.MonomialOrder.0.MonomialOrder.sPolynomial_decomposition._simp_1_2 (universe parameters)
+modules compared: 8312; constants in both copies, compared: 569987
+constants equal up to bound-variable names and binder annotations, but not letter for letter: 13
+modules that differ: 5
+== cmp_detail_all_mathlib: exit 1, 38 s, largest process 11.5 GB

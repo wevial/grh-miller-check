@@ -1,0 +1,25 @@
+start 2026-12-16T07:08:40Z nanoda_bin 0.4.19 on audit.export (997525343 bytes), in the sandbox, network off, MEM=12G
+theorem DetPrimality.Barrier.dual2_barrier :
+  LE.le (OfScientific.ofScientific 760748 Bool.true 6)
+    (Inv.inv (HPow.hPow (OfScientific.ofScientific 1146514 Bool.true 6) (OfNat.ofNat 2))) :=
+  _
+
+theorem DetPrimality.sqrtModDet_correct_of_GRH (hGRH : DirichletLZerosOnLine) (p : Nat) :
+  forall [inst._@.DetPrimality.TonelliShanks.LLSSqrt.2776005123._hygCtx._hyg.6 : Fact (Nat.Prime p)],
+  Ne p (OfNat.ofNat 2) → (forall (n : Nat),
+  IsSquare (Nat.cast n) → Exists
+    (fun (r : Nat) =>
+    And (Eq (DetPrimality.TonelliShanks.sqrtModDet (OfNat.ofNat 1) p n) (Option.some r))
+      (Eq (HPow.hPow (Nat.cast r) (OfNat.ofNat 2)) (Nat.cast n)))) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 81945 declarations with no errors
+wall 32:40.05
+exit 0
+end 2026-12-16T07:41:20Z

@@ -1,0 +1,17 @@
+GRHBridge.lean: bd4a67309949669cf5c7f4b63c87983bb1ff9a438d3dc4cdc8cc49af9b6d7cac, 92 lines
+DirectTail.lean: 3563cc0489b4a721993f0fac2c6b8a7c0eacc7c855a068dd6de77a0f61de7111, 68 lines
+Direct.lean: 5be960900c673b912bb0ac0fe6a720055bf97175d7f9d6a3c23e9678165406c4, 148 lines
+lines of GRHBridge.lean that Direct.lean leaves out:
+32:#print axioms millerDet_correct
+33:#print axioms millerDetBits_correct
+34:#print axioms sqrtModDet_correct
+35:#print axioms sqrtModDet_isSome_iff
+67:#print axioms charBound_table
+68:#print axioms charBound_eventually
+69:#print axioms subgroupBound_eventually
+70:#print axioms millerDet_70_correct
+71:#print axioms millerDetBest_correct
+78:#print axioms charBound_record
+85:#print axioms charBound_record076
+92:#print axioms charBound_record_tight
+and the rest of it is the head of Direct.lean, byte for byte: yes

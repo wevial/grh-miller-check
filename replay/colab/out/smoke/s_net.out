@@ -1,0 +1,8 @@
+== s_net: start 2026-12-17T23:16:20Z: sh -c curl -sS -m 10 -I https://pypi.org | head -1; echo "pypi: curl exit $?"; curl -sS -m 5 http://169.254.169.254/ | head -c 100; echo "metadata: curl exit $?"; touch /content/k/x 2>&1; echo "write to the kit: exit $?"
+curl: (6) Could not resolve host: pypi.org
+pypi: curl exit 0
+curl: (7) Failed to connect to 169.254.169.254 port 80 after 0 ms: Couldn't connect to server
+metadata: curl exit 0
+touch: cannot touch '/content/k/x': Permission denied
+write to the kit: exit 1
+== s_net: exit 0, 0 s, largest process 0.0 GB

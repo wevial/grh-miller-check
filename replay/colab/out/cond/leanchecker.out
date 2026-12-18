@@ -1,0 +1,3 @@
+== leanchecker: start 2026-12-17T23:50:43Z: stdbuf -oL -eL lake env leanchecker -v DetPrimality Statements
+replaying Statements
+== leanchecker: exit 137, 83 s, largest process 48.7 GB

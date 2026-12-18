@@ -1,0 +1,24 @@
+== cl_control: start 2026-12-18T01:38:08Z: bash /content/k/cl_control.sh
+start 2026-12-18T01:38:08Z control for con-leche, .olean mode (as nobody, network off)
+== lean -o CtlGood.olean CtlGood.lean (v4.33.1)
+'ctl_true' does not depend on any axioms
+exit 0
+== lean -o CtlBad.olean CtlBad.lean (v4.33.1)
+'ctl_false' does not depend on any axioms
+exit 0
+== con-leche --olean --constant=ctl_true -- CtlGood
+con-leche: stats: phases: parse 8.9s (index 0.0s), check 0.8s
+con-leche: stats: check pool: 0.001s wall, 2 workers, 13 records, busy 0.001s (79.8%); tail 0.000s after the last start, 2 busy then, 0.000s worker-time in it (56.3%)
+con-leche: stats: slowest checks: 0.000s inductive Nat (#1); 0.000s inductive Eq (#0); 0.000s inductive And (#9); 0.000s theorem ctl_true (#12); 0.000s inductive Bool (#10)
+con-leche: stats: peak RSS 0.46 GiB
+con-leche: accepted 2 declarations (--verified)
+exit 0
+== con-leche --olean --constant=ctl_false -- CtlBad
+con-leche: stats: phases: parse 6.7s (index 0.0s), check 0.8s
+con-leche: stats: check pool: 0.001s wall, 2 workers, 13 records, busy 0.001s (74.8%); tail 0.000s after the last start, 2 busy then, 0.000s worker-time in it (44.7%)
+con-leche: stats: slowest checks: 0.000s inductive Nat (#1); 0.000s inductive Eq (#0); 0.000s inductive And (#9); 0.000s theorem ctl_false (#12); 0.000s inductive Bool (#10)
+con-leche: stats: peak RSS 0.47 GiB
+con-leche: invalid: type mismatch in theorem ctl_false [at theorem ctl_false, fold position 12] (--verified) t=7.6s
+exit 1
+end 2026-12-18T01:38:33Z
+== cl_control: exit 0, 24 s, largest process 1.5 GB

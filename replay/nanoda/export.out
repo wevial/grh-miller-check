@@ -1,0 +1,8 @@
+start 2026-12-16T07:00:55Z export for the second kernel (lean4export 15f6055, Lean v4.33.1, sandbox, network off)
+== lean -o Check.olean Check.lean (against the build)
+exit 0 (86 lines of output)
+== lean4export Check -- 19 names
+exit 0
+export: 814019659 bytes, 15050935 lines
+wall 1:01.88
+end 2026-12-16T07:01:57Z

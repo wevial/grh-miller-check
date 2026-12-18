@@ -1,0 +1,10 @@
+== mapcount: start 2026-12-18T03:46:52Z, THREADS=1 MEM=16G: sh -c cat /proc/sys/vm/max_map_count; free -g | head -2
+1048576
+               total        used        free      shared  buff/cache   available
+Mem:              27           9           4           2          17          18
+== mapcount: exit 0, 0 s
+== mapcount: start 2026-12-18T04:23:16Z, THREADS=1 MEM=16G: sh -c cat /proc/sys/vm/max_map_count; free -g | head -2
+1048576
+               total        used        free      shared  buff/cache   available
+Mem:              27           9           1           2          20          18
+== mapcount: exit 0, 0 s

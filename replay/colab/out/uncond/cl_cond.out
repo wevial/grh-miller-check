@@ -1,0 +1,37 @@
+== cl_cond: start 2026-12-18T03:09:41Z: /work/cl/master/.lake/build/bin/con-leche --jobs=8 --progress=10% --olean --search-path=/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib
+con-leche: reading DetPrimality
+con-leche: read: tracing the import closure t=0.0s RSS=0.01G
+con-leche: read: loading 10674 modules t=2.8s RSS=0.02G
+con-leche: read: loaded 1068 modules (10%), 113535 constants t=4.8s RSS=0.55G
+con-leche: read: loaded 2135 modules (20%), 208234 constants t=7.1s RSS=0.76G
+con-leche: read: loaded 3203 modules (30%), 318100 constants t=10.3s RSS=0.88G
+con-leche: read: loaded 4270 modules (40%), 408679 constants t=14.6s RSS=1.20G
+con-leche: read: loaded 5337 modules (50%), 492297 constants t=17.6s RSS=1.48G
+con-leche: read: loaded 6405 modules (60%), 564139 constants t=20.7s RSS=1.71G
+con-leche: read: loaded 7472 modules (70%), 623877 constants t=24.4s RSS=1.99G
+con-leche: read: loaded 8540 modules (80%), 674075 constants t=27.6s RSS=2.13G
+con-leche: read: loaded 9607 modules (90%), 732115 constants t=30.2s RSS=2.33G
+con-leche: read: loaded 10674 modules (100%), 783365 constants t=35.6s RSS=3.28G
+con-leche: read: merging the constants of 10674 modules t=35.9s RSS=3.28G
+con-leche: read: checking the blocks of 782355 constants t=36.6s RSS=2.46G
+con-leche: read: emitting records from 3 constants t=37.0s RSS=2.48G
+con-leche: parse done: 73566 fold records — the file's 73566, 0 built-in prelude records synthesised t=38.6s (parse 38.6s)
+con-leche: checking: 73566 declarations on 8 workers t=44.3s
+con-leche: check 7357 (10%) t=46.2s busy=7/8
+con-leche: check 14714 (20%) t=48.1s busy=7/8
+con-leche: check 22070 (30%) t=50.6s busy=7/8
+con-leche: check 29427 (40%) t=53.5s busy=7/8
+con-leche: check 36783 (50%) t=56.8s busy=7/8
+con-leche: check 44140 (60%) t=61.3s busy=7/8
+con-leche: check 51497 (70%) t=65.4s busy=7/8
+con-leche: check 58853 (80%) t=70.2s busy=7/8
+con-leche: check 66210 (90%) t=75.6s busy=7/8
+con-leche: check 73566 (100%) t=158.0s busy=0/8
+con-leche: check done: 73566 declarations t=158.0s (check 119.3s)
+con-leche: done: parse 38.6s, check 119.3s, 8 workers t=158.0s
+con-leche: stats: phases: parse 38.6s (index 0.3s), check 119.3s
+con-leche: stats: check pool: 113.723s wall, 8 workers, 73566 records, busy 478.244s (52.5%); tail 63.246s after the last start, 8 busy then, 74.971s worker-time in it (14.8%)
+con-leche: stats: slowest checks: 74.679s theorem DetPrimality.Bach.szs_cert_Q32._proof_1_1 (#71735); 39.060s theorem DetPrimality.Miller.llsElem_table._proof_1_1 (#52150); 14.453s theorem DetPrimality.Bach.r11Zs_cert_chk._proof_1_1 (#71657); 6.866s theorem DetPrimality.Bach.szs_cert_digamma._proof_1_1 (#72029); 4.165s theorem DetPrimality.Bach.r11F_cert_D3l._proof_1_1 (#72098)
+con-leche: stats: peak RSS 4.86 GiB
+con-leche: accepted 73566 declarations (--verified)
+== cl_cond: exit 0, 158 s, largest process 4.9 GB

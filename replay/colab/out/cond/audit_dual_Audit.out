@@ -1,0 +1,8 @@
+== audit_dual_Audit: start 2026-12-17T23:50:22Z: lake env lean DetPrimality/Barrier/dual_Audit.lean
+'DetPrimality.Barrier.dual_weak_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.dualFn_fourier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.cmqr_EP1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.cmqr_EP1_le'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.cmqr_C_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.cmqr_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+== audit_dual_Audit: exit 0, 5 s, largest process 6.4 GB

@@ -1,0 +1,6 @@
+== fp_main: start 2026-12-18T00:50:02Z: python3 -I /content/k/export_fingerprint.py table /work/home/x/main.export /work/out/fp_main.tsv
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6", "version": "4.33.1"}}
+names 483234, universe levels 3599, terms 14489576, constants 77070
+by kind: axiom 3, ctor 1328, def 13808, induct 1215, opaque 51, quot 4, rec 1217, thm 59444
+constants 77070; order of the file beda9ba693f9b62de99dda6e; all fields, sorted by name ea4060735eb316be54ee4bf0; without bound-variable names e178c9e8fd06edd31d352e3f; kinds, names, universe parameters and types only af61792651c8697faac03183
+== fp_main: exit 0, 96 s, largest process 0.6 GB

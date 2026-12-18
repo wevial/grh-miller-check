@@ -1,0 +1,15 @@
+== cl_challenge_alone: start 2026-12-18T01:38:33Z: /work/cl/master/.lake/build/bin/con-leche --jobs=12 --progress=25% challenge.ndjson
+con-leche: reading challenge.ndjson
+con-leche: parse done: 51692 fold records — the file's 51692, 0 built-in prelude records synthesised t=0.9s (parse 0.9s)
+con-leche: checking: 51692 declarations on 12 workers t=0.9s
+con-leche: check 12923 (25%) t=1.6s busy=11/12
+con-leche: check 25846 (50%) t=2.7s busy=11/12
+con-leche: check 38769 (75%) t=4.3s busy=11/12
+con-leche: check failed at fold position 51215 t=6.3s (check 5.4s)
+con-leche: done: parse 0.9s, check 5.4s, 12 workers t=6.3s
+con-leche: stats: phases: parse 0.9s (index 0.0s), check 5.4s
+con-leche: stats: check pool: 5.412s wall, 12 workers, 51216 records, busy 64.649s (99.5%); tail 0.018s after the last start, 12 busy then, 0.055s worker-time in it (25.3%)
+con-leche: stats: slowest checks: 0.105s theorem Lean.Grind.Ring.OfSemiring.mul_helper (#22850); 0.082s theorem hasFDerivAt_of_tendstoUniformlyOnFilter (#35284); 0.078s theorem HasFPowerSeriesWithinOnBall.hasSum_derivSeries_of_hasFDerivWithinAt (#40423); 0.076s theorem FormalMultilinearSeries.changeOrigin_eval (#40416); 0.074s theorem _private.Mathlib.Analysis.Complex.Trigonometric.0.Complex.sin_bound._proof_1_4 (#25775)
+con-leche: stats: peak RSS 0.63 GiB
+con-leche: not implemented yet: use of the sorryAx axiom in value of riemannHypothesis [at theorem riemannHypothesis, fold position 51215] (--verified) t=6.3s
+== cl_challenge_alone: exit 2, 6 s, largest process 0.6 GB

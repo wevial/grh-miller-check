@@ -1,0 +1,86 @@
+def DirichletLZerosOnLine : Prop :=
+∀ (N : ℕ) [inst : NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ),
+  0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
+def DetPrimality.log2SqUpper : ℚ :=
+480454 / 1000000
+def DetPrimality.Miller.millerBound : ℚ → ℕ → ℕ :=
+fun c n => ⌈c * DetPrimality.log2SqUpper * ↑(n.log2 + 1) ^ 2⌉₊
+def DetPrimality.Miller.millerDet : ℚ → ℕ → Bool :=
+fun c n =>
+  if n < 2 then Bool.false
+  else
+    if n = 2 then Bool.true
+    else
+      if n % 2 = 0 then Bool.false
+      else
+        (List.range' 2 (Min.min (DetPrimality.Miller.millerBound c n) n - 2)).all fun a => DetPrimality.Miller.sprp n a
+def DetPrimality.Miller.sprp : ℕ → ℕ → Bool :=
+fun n a =>
+  have s := DetPrimality.Miller.twoVal (n - 1);
+  have d := DetPrimality.Miller.oddPart (n - 1);
+  DetPrimality.Miller.powMod a d n == 1 ||
+    (List.range s).any fun r => DetPrimality.Miller.powMod a (d * 2 ^ r) n == n - 1
+def DetPrimality.millerDetBest : ℕ → Bool :=
+fun n => if n < 10 ^ 11 then DetPrimality.Miller.millerDet 1 n else DetPrimality.Miller.millerDet (7 / 10) n
+DetPrimality.millerDet_correct_of_GRH : DirichletLZerosOnLine →
+  ∀ (n : ℕ), DetPrimality.Miller.millerDet 1 n = Bool.true ↔ Nat.Prime n
+DetPrimality.millerDet_correct_of_GRH_70 : DirichletLZerosOnLine →
+  ∀ (n : ℕ), 10 ^ 11 ≤ ↑n → (DetPrimality.Miller.millerDet (7 / 10) n = Bool.true ↔ Nat.Prime n)
+DetPrimality.millerDet_correct_of_GRH_65 : DirichletLZerosOnLine →
+  ∀ (n : ℕ), 10 ^ 13 ≤ ↑n → (DetPrimality.Miller.millerDet (13 / 20) n = Bool.true ↔ Nat.Prime n)
+DetPrimality.millerDetBest_correct_of_GRH : DirichletLZerosOnLine →
+  ∀ (n : ℕ), DetPrimality.millerDetBest n = Bool.true ↔ Nat.Prime n
+DetPrimality.charBound_table_of_GRH : DirichletLZerosOnLine →
+  (∀ (n : ℕ), 10 ^ 9 ≤ ↑n → DetPrimality.Bach.R11Bound 0.95 n) ∧
+    (∀ (n : ℕ), 10 ^ 10 ≤ ↑n → DetPrimality.Bach.R11Bound 0.9 n) ∧
+      (∀ (n : ℕ), 10 ^ 11 ≤ ↑n → DetPrimality.Bach.R11Bound 0.85 n) ∧
+        (∀ (n : ℕ), 10 ^ 13 ≤ ↑n → DetPrimality.Bach.R11Bound 0.8 n) ∧
+          ∀ (n : ℕ), 10 ^ 14 ≤ ↑n → DetPrimality.Bach.R11Bound 0.78 n
+DetPrimality.charBound_record_tight_of_GRH : DirichletLZerosOnLine →
+  ∀ (c : ℝ), 0.760753 < c → ∃ N, ∀ (n : ℕ), N ≤ n → DetPrimality.Bach.R11Bound c n
+DetPrimality.subgroupBound_table_of_GRH : DirichletLZerosOnLine →
+  (∀ (n : ℕ), 10 ^ 10 ≤ ↑n → DetPrimality.Bach.R12Bound 0.75 n) ∧
+    (∀ (n : ℕ), 10 ^ 10 ≤ ↑n → DetPrimality.Bach.R12Bound 0.72 n) ∧
+      (∀ (n : ℕ), 10 ^ 11 ≤ ↑n → DetPrimality.Bach.R12Bound 0.7 n) ∧
+        (∀ (n : ℕ), 10 ^ 11 ≤ ↑n → DetPrimality.Bach.R12Bound 0.68 n) ∧
+          (∀ (n : ℕ), 10 ^ 12 ≤ ↑n → DetPrimality.Bach.R12Bound 0.66 n) ∧
+            ∀ (n : ℕ), 10 ^ 13 ≤ ↑n → DetPrimality.Bach.R12Bound 0.65 n
+DetPrimality.subgroupBound_eventually_of_GRH : DirichletLZerosOnLine →
+  ∀ (c : ℝ),
+    0.6417 < c →
+      ∃ N₀,
+        ∀ (n : ℕ),
+          N₀ ≤ n →
+            ∀ (H : Subgroup (ZMod n)ˣ),
+              4 ≤ H.index → ∃ a, 1 ≤ a ∧ ↑a < c * Real.log ↑n ^ 2 ∧ (¬IsUnit ↑a ∨ ∃ u, ↑u = ↑a ∧ u ∉ H)
+def DetPrimality.Bach.R11Bound : ℝ → ℕ → Prop :=
+fun c n => ∀ (χ : DirichletCharacter ℂ n), χ ≠ 1 → ∃ a, 1 ≤ a ∧ ↑a < c * Real.log ↑n ^ 2 ∧ χ ↑a ≠ 1
+def DetPrimality.Bach.R12Bound : ℝ → ℕ → Prop :=
+fun c n =>
+  ∀ (H : Subgroup (ZMod n)ˣ), 4 ≤ H.index → ∃ a, 1 ≤ a ∧ ↑a < c * Real.log ↑n ^ 2 ∧ (¬IsUnit ↑a ∨ ∃ u, ↑u = ↑a ∧ u ∉ H)
+'replay_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'replay_bound_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'replay_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'replay_sprp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'replay_miller_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'replay_miller_70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'replay_miller_65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.millerDetBest_correct_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.charBound_table_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.charBound_record_tight_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.subgroupBound_table_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.subgroupBound_eventually_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Bach.grh_implies_bach' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+[]
+[]
+[(64, 1968, 1378), (256, 31488, 22041), (1024, 503793, 352655), (4096, 8060681, 5642477)]
+1966
+[(9, Bool.false, Bool.false), (15, Bool.false, Bool.false), (25, Bool.false, Bool.false), (49, Bool.false, Bool.false),
+  (561, Bool.false, Bool.false), (1105, Bool.false, Bool.false), (2047, Bool.false, Bool.false),
+  (41041, Bool.false, Bool.false), (3215031751, Bool.false, Bool.false), (341550071728321, Bool.false, Bool.false),
+  (3825123056546413051, Bool.false, Bool.false), (318665857834031151167461, Bool.false, Bool.false),
+  (2305843009213693953, Bool.false, Bool.false), (18446744073709551559, Bool.false, Bool.false)]
+[(2, Bool.true, Bool.true), (3, Bool.true, Bool.true), (5, Bool.true, Bool.true), (7, Bool.true, Bool.true),
+  (1000003, Bool.true, Bool.true), (1000000007, Bool.true, Bool.true), (2305843009213693951, Bool.true, Bool.true),
+  (18446744073709551557, Bool.true, Bool.true), (618970019642690137449562111, Bool.true, Bool.true),
+  (170141183460469231731687303715884105727, Bool.true, Bool.true)]

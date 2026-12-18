@@ -1,0 +1,4 @@
+== unpack_tests: start 2026-12-18T02:20:22Z: sh -c xz -dc /content/k/challenge_tests.ndjson.xz > challenge_tests.ndjson && sha256sum challenge_tests.ndjson && stat -c '%s bytes' challenge_tests.ndjson
+bbc97552e88500142f519da1087399ee81b72cee63fec93e1a3eb39701937e40  challenge_tests.ndjson
+888716535 bytes
+== unpack_tests: exit 0, 12 s, largest process 0.0 GB

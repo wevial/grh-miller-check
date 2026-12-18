@@ -1,0 +1,60 @@
+== cl_tests_compare: start 2026-12-18T02:21:04Z: /work/cl/compare/.lake/build/bin/con-leche --jobs=12 --progress=5% --compare challenge_tests.ndjson solution.ndjson
+con-leche: reading challenge_tests.ndjson
+con-leche: reading solution.ndjson
+con-leche: checking: 1468418 declarations on 12 workers t=392.9s
+con-leche: check 73421 (5%) t=404.5s busy=11/12
+con-leche: check 146842 (10%) t=437.2s busy=11/12
+con-leche: check 220263 (15%) t=500.2s busy=11/12
+con-leche: check 293684 (20%) t=603.0s busy=11/12
+con-leche: check 367105 (25%) t=710.2s busy=11/12
+con-leche: check 440526 (30%) t=799.0s busy=11/12
+con-leche: check 513947 (35%) t=978.6s busy=11/12
+con-leche: check 587368 (40%) t=1119.8s busy=11/12, oldest theorem GlobalTheory.PrimeRecip.table_ok._proof_1_1 (#570391) 31.483s
+con-leche: check 660789 (45%) t=1269.0s busy=11/12
+con-leche: check 734209 (50%) t=1350.2s busy=11/12
+con-leche: check 807630 (55%) t=1470.4s busy=11/12
+con-leche: check 881051 (60%) t=1652.5s busy=11/12
+con-leche: check 954472 (65%) t=1758.6s busy=11/12
+con-leche: check 1027893 (70%) t=1849.6s busy=11/12
+con-leche: check 1101314 (75%) t=1946.7s busy=11/12
+con-leche: check 1174735 (80%) t=2058.2s busy=11/12
+con-leche: check 1248156 (85%) t=2231.7s busy=11/12
+con-leche: check 1321577 (90%) t=2329.0s busy=11/12
+con-leche: check 1394998 (95%) t=2425.3s busy=11/12
+con-leche: check 1468418 (100%) t=2550.1s busy=0/12
+con-leche: check done: 1468418 declarations t=2550.3s (check 2157.3s)
+con-leche: done: parse 392.9s, check 2157.3s, 12 workers t=2550.3s
+con-leche: stats: phases: parse 392.9s (index 5.1s), check 2157.3s
+con-leche: stats: check pool: 2157.354s wall, 12 workers, 1468418 records, busy 25876.784s (99.9%); tail 0.410s after the last start, 12 busy then, 0.787s worker-time in it (15.9%)
+con-leche: stats: slowest checks: 90.860s theorem GlobalTheory.HeightCounting.SideCopy.LamCopy.lam_copy (#829554); 73.093s theorem PI.PC.loop_run._proof_1_1 (#571290); 66.271s theorem GlobalTheory.HeightCounting.SideCopy.sigSpan_copy (#829660); 46.119s theorem Formalism.IrreducibleCountingLemmas.GaloisIrreducibility.PrimeCountingLemmas.factorial_ladder_one_forty_one._proof_1_1 (#226690); 37.243s theorem GlobalTheory.Poinc.TestAtPt.exists_uTest_isBC (#1209894)
+con-leche: stats: peak RSS 44.02 GiB
+con-leche: checking: 75748 declarations on 12 workers t=2562.5s
+con-leche: check 3788 (5%) t=2562.7s busy=11/12
+con-leche: check 7575 (10%) t=2563.0s busy=11/12
+con-leche: check 11363 (15%) t=2563.2s busy=11/12
+con-leche: check 15150 (20%) t=2563.5s busy=11/12
+con-leche: check 18937 (25%) t=2563.7s busy=11/12
+con-leche: check 22725 (30%) t=2564.1s busy=11/12
+con-leche: check 26512 (35%) t=2564.5s busy=11/12
+con-leche: check 30300 (40%) t=2564.9s busy=11/12
+con-leche: check 34087 (45%) t=2565.3s busy=11/12
+con-leche: check 37874 (50%) t=2565.9s busy=11/12
+con-leche: check 41662 (55%) t=2566.7s busy=11/12
+con-leche: check 45449 (60%) t=2567.3s busy=10/12
+con-leche: check 49237 (65%) t=2567.9s busy=11/12
+con-leche: check 53024 (70%) t=2568.7s busy=11/12
+con-leche: check 56811 (75%) t=2569.4s busy=11/12
+con-leche: check 60599 (80%) t=2570.1s busy=11/12
+con-leche: check 64386 (85%) t=2570.9s busy=11/12
+con-leche: check 68174 (90%) t=2572.3s busy=11/12
+con-leche: check 71961 (95%) t=2573.9s busy=11/12
+con-leche: check 75748 (100%) t=2625.5s busy=0/12
+con-leche: check done: 75748 declarations t=2625.5s (check 62.9s)
+con-leche: done: parse 2562.5s, check 62.9s, 12 workers t=2625.5s
+con-leche: stats: phases: parse 2562.5s (index 1.3s), check 62.9s
+con-leche: stats: check pool: 62.958s wall, 12 workers, 75748 records, busy 313.723s (41.5%); tail 43.014s after the last start, 12 busy then, 74.693s worker-time in it (14.4%)
+con-leche: stats: slowest checks: 50.911s theorem DetPrimality.Bach.szs_cert_Q32._proof_1_1 (#72215); 25.006s theorem DetPrimality.Miller.llsElem_table._proof_1_1 (#52150); 12.146s theorem DetPrimality.Bach.r14Cert_b3p3m39_W (#75346); 11.047s theorem DetPrimality.TonelliShanks.llsPrime_table._proof_1_1 (#71922); 11.033s theorem DetPrimality.Bach.r11Zs_cert_chk._proof_1_1 (#72137)
+con-leche: stats: peak RSS 44.02 GiB
+con-leche: accepted 75748 declarations, 1 axioms justified by the solution solution.ndjson (1468418 declarations accepted) (--verified)
+con-leche: axiom LFunction_eq_zero_re justified by the solution
+== cl_tests_compare: exit 0, 2636 s, largest process 44.0 GB

@@ -1,0 +1,8 @@
+== cmp_bytes_LeanSearchClient: start 2026-12-18T00:13:02Z: python3 -I /content/k/cmp_bytes.py /work/ref/LeanSearchClient/lib/lean .lake/packages/LeanSearchClient/.lake/build/lib/lean /work/out/differ_LeanSearchClient.txt
+.ilean: {'same': 4, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.ir: {'same': 4, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.olean: {'same': 4, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.olean.private: {'same': 4, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.olean.server: {'same': 4, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+modules with a .olean part that differs: 0; compiled here with no .olean in the cache: 0
+== cmp_bytes_LeanSearchClient: exit 0, 0 s, largest process 0.0 GB

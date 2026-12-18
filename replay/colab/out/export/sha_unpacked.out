@@ -1,0 +1,4 @@
+== sha_unpacked: start 2026-12-18T01:24:26Z: sh -c tail -2 /work/home/x/expected.sha256 | sha256sum -c -
+solution.ndjson: OK
+challenge.ndjson: OK
+== sha_unpacked: exit 0, 195 s, largest process 0.0 GB

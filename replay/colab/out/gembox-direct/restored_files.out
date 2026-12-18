@@ -1,0 +1,8 @@
+== restored_files: start 2026-12-18T02:59:23Z, THREADS=2 MEM=10G: sh -c echo "$(find .lake/build/lib/lean -name '*.olean' | wc -l) .olean files, $(du -sb .lake/build/lib/lean | cut -f1) bytes"; git rev-parse HEAD; sha256sum src/Statements.lean src/Main.lean /work/repo/lean/Statements.lean /work/repo/grh-bridge/GRHBridge.lean
+164464 .olean files, 94383919369 bytes
+f28a764e76a18f68680446bf09682c24d1a8b5c4
+ba93d397b36983e0bcd34c74d992be76d064a3f1a7b8e18ca6c6f9d71771957b  src/Statements.lean
+f7daf90c24b7bf6ed08a3fd819ae5d6782f810e6a5962b5c0bfed4bba9939095  src/Main.lean
+79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf  /work/repo/lean/Statements.lean
+bd4a67309949669cf5c7f4b63c87983bb1ff9a438d3dc4cdc8cc49af9b6d7cac  /work/repo/grh-bridge/GRHBridge.lean
+== restored_files: exit 0, 7 s

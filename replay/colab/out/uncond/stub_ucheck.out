@@ -1,0 +1,40 @@
+== stub_ucheck: start 2026-12-18T01:35:14Z: sh -c cd /work/home/x/b2 && LEAN_PATH='/work/home/x/stub:/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib/lean:/work/rh/.lake/packages/L
+def DirichletLZerosOnLine : Prop :=
+∀ (N : ℕ) [inst : NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ),
+  0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
+LFunction_eq_zero_re : DirichletLZerosOnLine
+riemannHypothesis : RiemannHypothesis
+DetPrimality.millerDet_correct_of_GRH : DirichletLZerosOnLine →
+  ∀ (n : ℕ), DetPrimality.Miller.millerDet 1 n = Bool.true ↔ Nat.Prime n
+'garden_miller_one' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'garden_miller_70' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'garden_miller_best' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'riemannHypothesis' depends on axioms: [propext, riemannHypothesis, Classical.choice, Quot.sound]
+modules loaded: 10608; constants: 777112
+axioms declared anywhere in them: 17
+    Classical.choice  (module Init.Prelude)
+    LFunction_eq_zero_re  (module Main)
+    Lean.ofReduceBool  (module Init.Core)
+    Lean.ofReduceNat  (module Init.Core)
+    Lean.trustCompiler  (module Init.Core)
+    Quot.lcInv  (module Init.Prelude)
+    Quot.sound  (module Init.Core)
+    isScalarObj  (module Init.Prelude)
+    lcAny  (module Init.Prelude)
+    lcCast  (module Init.Prelude)
+    lcErased  (module Init.Prelude)
+    lcProof  (module Init.Prelude)
+    lcUnreachable  (module Init.Prelude)
+    lcVoid  (module Init.Prelude)
+    propext  (module Init.Core)
+    riemannHypothesis  (module Main)
+    sorryAx  (module Init.Prelude)
+modules under Mathlib: 8312
+modules under DetPrimality: 108
+modules under Init: 631
+modules under Lean: 693
+modules under Std: 483
+modules under Batteries: 192
+modules under Aesop: 132
+== stub_ucheck: exit 0, 10 s, largest process 6.6 GB

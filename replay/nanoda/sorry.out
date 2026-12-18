@@ -1,0 +1,8 @@
+start 2026-12-16T07:41:20Z nanoda_bin 0.4.19 on sorry.export (487629746 bytes), in the sandbox, network off, MEM=12G
+Error: export file declares unpermitted axiom "sorryAx"
+
+run with `-h` or `--help` for help
+Command exited with non-zero status 1
+wall 0:03.31
+exit 1
+end 2026-12-16T07:41:23Z

@@ -1,0 +1,6 @@
+== fp_sorry: start 2026-12-18T00:53:38Z: python3 -I /content/k/export_fingerprint.py table /work/home/x/sorry.export /work/out/fp_sorry.tsv
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6", "version": "4.33.1"}}
+names 421387, universe levels 3441, terms 8560708, constants 68273
+by kind: axiom 4, ctor 1286, def 12889, induct 1177, opaque 48, quot 4, rec 1179, thm 51686
+constants 68273; order of the file 7803ef5aa4bb67c14095d8fa; all fields, sorted by name a74ad2ca5a939876c8439b9a; without bound-variable names 392aa26a218af96367b79198; kinds, names, universe parameters and types only 3b1abfb347cd2b7ea19c772c
+== fp_sorry: exit 0, 58 s, largest process 0.4 GB

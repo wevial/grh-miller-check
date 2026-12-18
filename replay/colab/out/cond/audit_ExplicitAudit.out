@@ -1,0 +1,5 @@
+== audit_ExplicitAudit: start 2026-12-17T23:50:01Z: lake env lean DetPrimality/Bach/ExplicitAudit.lean
+'DetPrimality.Bach.explicit_formula_bound_of_hadamard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Bach.digamma_eq_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Bach.mellinInv_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+== audit_ExplicitAudit: exit 0, 5 s, largest process 6.4 GB

@@ -1,0 +1,30 @@
+=== Benchmarks on known primes at 64, 256, 1024, and 4096 bits ===
+Single-threaded Python 3 stdlib (1 CPU core).
+
+Bits Prime           Mode           Upper B      Bases  Sieve(s) PerBase(ms)   ModExp(s) Status       
+------------------------------------------------------------------------------------------------------
+  64 2^64 - 59       bach_int         3,935      3,934     0.000      0.0069       0.027 MEASURED     
+  64 2^64 - 59       bach_prime       3,935        546     0.000      0.0073       0.004 MEASURED     
+  64 2^64 - 59       lls_prime        1,967        297     0.000      0.0072       0.002 MEASURED     
+ 256 2^256 - 189     bach_int        62,973     62,972     0.000      0.0720       4.532 MEASURED     
+ 256 2^256 - 189     bach_prime      62,973      6,316     0.001      0.0744       0.470 MEASURED     
+ 256 2^256 - 189     lls_prime       31,486      3,388     0.001      0.0723       0.245 MEASURED     
+1024 2^1024 - 105    bach_int     1,007,582  1,007,581     0.000      1.9994    2014.565 EXTRAP(400)  
+     └─ base-size check (ms/base): small=1.930, mid=2.001, large=2.011; extrap total=0.56 h (0.02 d)
+1024 2^1024 - 105    bach_prime   1,007,582     79,060     0.019      2.0152     159.323 EXTRAP(400)  
+     └─ base-size check (ms/base): small=2.008, mid=2.076, large=2.093; extrap total=0.04 h (0.00 d)
+1024 2^1024 - 105    lls_prime      503,791     41,816     0.009      2.0182      84.392 MEASURED     
+     └─ calibration: 400-base sample predicted 83.60s vs actual 84.39s (-0.94%)
+4096 2^4096 - 2549   bach_int    16,121,327 16,121,326     0.000     93.6073 1509074.533 EXTRAP(120)  
+     └─ base-size check (ms/base): small=92.760, mid=93.367, large=93.208; extrap total=419.19 h (17.47 d)
+4096 2^4096 - 2549   bach_prime  16,121,327  1,038,400     0.308     93.7184   97317.175 EXTRAP(120)  
+     └─ base-size check (ms/base): small=92.405, mid=92.691, large=94.188; extrap total=27.03 h (1.13 d)
+4096 2^4096 - 2549   lls_prime    8,060,663    543,589     0.155     93.5257   50839.561 EXTRAP(120)  
+     └─ base-size check (ms/base): small=93.370, mid=93.735, large=93.586; extrap total=14.12 h (0.59 d)
+
+=== Baseline comparison: 40-round Miller-Rabin (first 40 primes, error <= 4^-40 < 2^-80) ===
+Bits Prime            Bases   Time(ms) Status    
+  64 2^64 - 59           40       0.25 MEASURED  
+ 256 2^256 - 189         40       2.78 MEASURED  
+1024 2^1024 - 105        40      75.12 MEASURED  
+4096 2^4096 - 2549       40    3646.06 MEASURED  

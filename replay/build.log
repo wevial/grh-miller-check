@@ -1,0 +1,655 @@
+Build of the conditional half (`lean/`) of MaxFeldman1/Deterministic-Primality-GRH at 06b967a,
+2026-12-16, on gembox (16 cores, 27 GB shared). Four runs of `replay.sh build`, network off.
+The raw Lake output of each run follows this summary. CPU time and memory peak are systemd's
+figures for the sandbox scope (`journalctl --user`); `/usr/bin/time -v` timed only the wrapper,
+and its block is cut here to three lines.
+
+run  start UTC  THREADS  MEM  target                              wall   CPU     peak  modules compiled  result
+1    05:20:35   6        12G  (default)                           4:51   16:51   12G   51                stopped by the cap at job 8756 of 8882; exit 143
+2    05:28:54   4        10G  (default)                           9:25   30:51   10G   58                stopped by the cap at job 8814 of 8882; exit 143
+3    05:39:48   1        12G  DetPrimality.Bach.ConstPsiOneGrid2  4:59   2:19    12G   1                 built in 191 s; exit 0
+4    05:45:34   2        10G  (default)                           8:47   38:53   10G   66                "Build completed successfully (8882 jobs)."; exit 0
+
+The four runs compile 51 + 58 + 1 + 66 = 176 modules: each of the 176 modules that the project's
+default target needs, exactly once. Of the other 8,706 jobs, 8,705 are Mathlib and its
+dependencies, taken compiled from Mathlib's cache (the fetch step's `lake build Mathlib` is those
+8,705), and one more built no module. Six
+more files under `lean/` are audit scripts that nothing imports, so the default target does not
+compile them. Each was run by itself with `replay.sh audit` (audit.out, audit_other.out).
+
+Runs 1 and 2. The journal for each: "The kernel OOM killer killed some processes in this unit."
+and "Failed with result 'oom-kill'." When a scope reaches MemoryMax with no swap allowed, the
+kernel kills one `lean` and systemd stops the rest of the scope, so the wrapper exits 143. In
+run 1 six `lean` processes held 1.7 to 1.95 GB of anonymous memory each. In run 2 the process
+killed held 8.55 GB: it was compiling DetPrimality/Bach/ConstPsiOneGrid2.lean (5,926 lines,
+1,147 theorems, 281 `decide +kernel`).
+Run 3 builds that module alone. Its scope sat at the 12 GB cap (anonymous memory 11.6 GB when
+sampled, the cap reached 3,463 times, nothing killed). Run 4 also reached its cap (4,063 times,
+nothing killed): the kernel reclaimed file cache and the build went on.
+
+Warnings, each counted once (Lake repeats a module's messages when a later run reuses it):
+`declaration uses sorry` at Bach/Blueprint.lean lines 48, 58, 70 and 83 and nowhere else; six
+unused-variable linter warnings; two "Try this" suggestions, a warning at Miller/LiarIndex.lean:84
+(`haveI` where `have` would do) and an info at Bach/ExplicitKernel.lean:113. No error.
+
+====================================================================================================
+run 1
+====================================================================================================
+start 2026-12-16T05:20:35Z
+✔ [8706/8882] Built DetPrimality.Bach.ExplicitPerron (138s)
+✔ [8707/8882] Built DetPrimality.Barrier.dual_Duality (138s)
+ℹ [8708/8882] Built DetPrimality.Barrier.Nehari (139s)
+info: DetPrimality/Barrier/Nehari.lean:230:0: 'neh_nehari_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:231:0: 'neh_nehari' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:232:0: 'neh_nehari_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:233:0: 'neh_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:234:0: 'neh_nehari_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:235:0: 'neh_barrier_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8709/8882] Built DetPrimality.Bach.Numerics (139s)
+✔ [8710/8882] Built Statements (4.9s)
+✔ [8711/8882] Built DetPrimality.LogTwo (5.7s)
+✔ [8712/8882] Built DetPrimality.Bach.ExplicitDigamma (7.5s)
+ℹ [8713/8882] Built DetPrimality.Bach.ExplicitKernel (8.4s)
+info: DetPrimality/Bach/ExplicitKernel.lean:113:30: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8714/8882] Built DetPrimality.Barrier.dual_Cert (148s)
+✔ [8715/8882] Built DetPrimality.GRHStatements (4.8s)
+✔ [8716/8882] Built DetPrimality.Bach.ExplicitPerronLog (5.8s)
+✔ [8717/8882] Built DetPrimality.Interfaces (4.7s)
+✔ [8718/8882] Built DetPrimality.CompositeInterface (4.7s)
+✔ [8719/8882] Built DetPrimality.Barrier.dual_Coeff (6.2s)
+✔ [8720/8882] Built DetPrimality.Complexity.cx_Bits (157s)
+✔ [8721/8882] Built DetPrimality.Characters.Bridge (5.0s)
+✔ [8722/8882] Built DetPrimality.Miller.Basic (8.1s)
+⚠ [8723/8882] Built DetPrimality.Bach.Blueprint (9.3s)
+warning: DetPrimality/Bach/Blueprint.lean:48:8: declaration uses `sorry`
+warning: DetPrimality/Bach/Blueprint.lean:58:8: declaration uses `sorry`
+warning: DetPrimality/Bach/Blueprint.lean:70:8: declaration uses `sorry`
+warning: DetPrimality/Bach/Blueprint.lean:83:8: declaration uses `sorry`
+✔ [8724/8882] Built DetPrimality.TonelliShanks.Basic (7.3s)
+✔ [8725/8882] Built DetPrimality.Miller.Composite (5.8s)
+✔ [8726/8882] Built DetPrimality.Complexity.cx_Fast (6.0s)
+⚠ [8727/8882] Built DetPrimality.Miller.LiarIndex (6.8s)
+warning: DetPrimality/Miller/LiarIndex.lean:84:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: DetPrimality/Miller/LiarIndex.lean:413:0: 'DetPrimality.Miller.liar4_exists_subgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Miller/LiarIndex.lean:414:0: 'DetPrimality.Miller.liar4_exists_subgroup_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8728/8882] Built DetPrimality.Miller.Examples (4.7s)
+info: DetPrimality/Miller/Examples.lean:8:0: false
+info: DetPrimality/Miller/Examples.lean:9:0: false
+info: DetPrimality/Miller/Examples.lean:10:0: false
+info: DetPrimality/Miller/Examples.lean:12:0: (true, false)
+info: DetPrimality/Miller/Examples.lean:14:0: false
+info: DetPrimality/Miller/Examples.lean:16:0: true
+info: DetPrimality/Miller/Examples.lean:17:0: true
+info: DetPrimality/Miller/Examples.lean:18:0: true
+info: DetPrimality/Miller/Examples.lean:19:0: false
+info: DetPrimality/Miller/Examples.lean:20:0: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]
+✔ [8729/8882] Built DetPrimality.Barrier.dual_Data (26s)
+✔ [8730/8882] Built DetPrimality.Bach.CompositeReduction (6.6s)
+ℹ [8731/8882] Built DetPrimality.Complexity.kx_Karatsuba (17s)
+info: DetPrimality/Complexity/kx_Karatsuba.lean:488:0: 'DetPrimality.Complexity.kx_kar_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Karatsuba.lean:489:0: 'DetPrimality.Complexity.kx_kar_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8732/8882] Built DetPrimality.Bach.ConstPsiOne (6.2s)
+✔ [8733/8882] Built DetPrimality.Bach.LLSDefs (5.8s)
+✔ [8734/8882] Built DetPrimality.Bach.ConstNoncoprime (8.4s)
+✔ [8735/8882] Built DetPrimality.Bach.ConstNoncoprimeOmega (6.5s)
+✔ [8736/8882] Built DetPrimality.Bach.Handoffs (5.4s)
+ℹ [8737/8882] Built DetPrimality.TonelliShanks.Examples (5.1s)
+info: DetPrimality/TonelliShanks/Examples.lean:18:0: 3460
+info: DetPrimality/TonelliShanks/Examples.lean:19:0: some 3
+info: DetPrimality/TonelliShanks/Examples.lean:20:0: some 5
+info: DetPrimality/TonelliShanks/Examples.lean:21:0: some 3
+info: DetPrimality/TonelliShanks/Examples.lean:22:0: some 3
+info: DetPrimality/TonelliShanks/Examples.lean:25:0: some (17, true)
+info: DetPrimality/TonelliShanks/Examples.lean:26:0: none
+info: DetPrimality/TonelliShanks/Examples.lean:27:0: some (0, true)
+info: DetPrimality/TonelliShanks/Examples.lean:28:0: [some (0, true), some (1, true), none, some (9, true), some (11, true), none, none, none, none, some (3, true),
+  some (7, true), none, some (8, true)]
+info: DetPrimality/TonelliShanks/Examples.lean:31:0: some (940286407, true)
+info: DetPrimality/TonelliShanks/Examples.lean:32:0: none
+info: DetPrimality/TonelliShanks/Examples.lean:33:0: none
+info: DetPrimality/TonelliShanks/Examples.lean:34:0: some (844148532, true)
+info: DetPrimality/TonelliShanks/Examples.lean:35:0: some (2305841774645802940, true)
+info: DetPrimality/TonelliShanks/Examples.lean:36:0: some (170141183460469231731637272170785106020, true)
+info: DetPrimality/TonelliShanks/Examples.lean:39:0: some 844148532
+info: DetPrimality/TonelliShanks/Examples.lean:40:0: none
+✔ [8738/8882] Built DetPrimality.Complexity.cx_MillerBits (7.4s)
+ℹ [8739/8882] Built DetPrimality.Miller.LLSSmall (23s)
+info: DetPrimality/Miller/LLSSmall.lean:134:0: 'DetPrimality.Miller.llsElem_millerDet_one_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8740/8882] Built DetPrimality.Barrier.dual_Run7 (16s)
+✔ [8741/8882] Built DetPrimality.Barrier.dual2_Data (64s)
+✔ [8742/8882] Built DetPrimality.Barrier.dual_Run6 (37s)
+✔ [8743/8882] Built DetPrimality.Barrier.dual_Run5 (37s)
+✔ [8744/8882] Built DetPrimality.Barrier.dual_Run4 (37s)
+ℹ [8745/8882] Built DetPrimality.Complexity.kx_Barrett (7.1s)
+info: DetPrimality/Complexity/kx_Barrett.lean:434:0: 'DetPrimality.Complexity.kx_barrett_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Barrett.lean:435:0: 'DetPrimality.Complexity.kx_barrett_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Barrett.lean:436:0: 'DetPrimality.Complexity.kx_mu_isMu' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8746/8882] Built DetPrimality.Barrier.dual_Run3 (39s)
+✔ [8747/8882] Built DetPrimality.Bach.ConstPsiOneSharp (7.8s)
+✔ [8748/8882] Built DetPrimality.Bach.R11Defs (4.4s)
+✔ [8749/8882] Built DetPrimality.Barrier.dual_Run2 (45s)
+⚠ [8750/8882] Built DetPrimality.Bach.ZeroCount (10s)
+warning: DetPrimality/Bach/ZeroCount.lean:252:5: Variable name `hχ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hχ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8751/8882] Built DetPrimality.Bach.ExplicitFormula (10s)
+✔ [8752/8882] Built DetPrimality.Bach.ConstPsiTheta (14s)
+✔ [8753/8882] Built DetPrimality.Bach.HadamardGeneral (9.6s)
+✔ [8754/8882] Built DetPrimality.Barrier.dual_Run1 (47s)
+✔ [8755/8882] Built DetPrimality.Bach.Growth (15s)
+✔ [8756/8882] Built DetPrimality.Barrier.dual_Run0 (40s)
+Terminated                 systemd-run --user --scope --quiet -p MemoryMax="$MEM" -p MemorySwapMax=0 -p CPUQuota="$CPU" -- nice -n 10 bwrap "${a[@]}" "$@"
+Command exited with non-zero status 143
+	Command being timed: "./replay.sh build"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:51.80
+	Exit status: 143
+exit 143
+end 2026-12-16T05:25:30Z
+====================================================================================================
+run 2
+====================================================================================================
+start 2026-12-16T05:28:54Z THREADS=4 MEM=10G
+ℹ [8712/8882] Replayed DetPrimality.Bach.ExplicitKernel
+info: DetPrimality/Bach/ExplicitKernel.lean:113:30: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+ℹ [8714/8882] Replayed DetPrimality.Barrier.Nehari
+info: DetPrimality/Barrier/Nehari.lean:230:0: 'neh_nehari_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:231:0: 'neh_nehari' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:232:0: 'neh_nehari_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:233:0: 'neh_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:234:0: 'neh_nehari_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:235:0: 'neh_barrier_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8729/8882] Replayed DetPrimality.Complexity.kx_Karatsuba
+info: DetPrimality/Complexity/kx_Karatsuba.lean:488:0: 'DetPrimality.Complexity.kx_kar_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Karatsuba.lean:489:0: 'DetPrimality.Complexity.kx_kar_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8730/8882] Replayed DetPrimality.Complexity.kx_Barrett
+info: DetPrimality/Complexity/kx_Barrett.lean:434:0: 'DetPrimality.Complexity.kx_barrett_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Barrett.lean:435:0: 'DetPrimality.Complexity.kx_barrett_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Barrett.lean:436:0: 'DetPrimality.Complexity.kx_mu_isMu' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8731/8882] Built DetPrimality.Barrier.dual2_Run29 (48s)
+✔ [8732/8882] Built DetPrimality.Barrier.dual2_Run28 (50s)
+✔ [8733/8882] Built DetPrimality.Barrier.dual2_Run27 (52s)
+✔ [8734/8882] Built DetPrimality.Barrier.dual2_Run26 (52s)
+✔ [8735/8882] Built DetPrimality.Barrier.dual2_Run24 (48s)
+✔ [8736/8882] Built DetPrimality.Barrier.dual2_Run23 (46s)
+✔ [8737/8882] Built DetPrimality.Barrier.dual2_Run22 (46s)
+✔ [8738/8882] Built DetPrimality.Barrier.dual2_Run25 (52s)
+✔ [8739/8882] Built DetPrimality.Barrier.dual2_Run18 (44s)
+✔ [8740/8882] Built DetPrimality.Barrier.dual2_Run20 (45s)
+✔ [8741/8882] Built DetPrimality.Barrier.dual2_Run21 (49s)
+✔ [8742/8882] Built DetPrimality.Barrier.dual2_Run19 (49s)
+✔ [8743/8882] Built DetPrimality.Barrier.dual2_Run15 (47s)
+✔ [8744/8882] Built DetPrimality.Barrier.dual2_Run14 (46s)
+✔ [8745/8882] Built DetPrimality.Barrier.dual2_Run16 (50s)
+✔ [8746/8882] Built DetPrimality.Barrier.dual2_Run17 (52s)
+✔ [8747/8882] Built DetPrimality.Barrier.dual2_Run10 (45s)
+✔ [8748/8882] Built DetPrimality.Barrier.dual2_Run12 (48s)
+✔ [8749/8882] Built DetPrimality.Barrier.dual2_Run11 (48s)
+✔ [8750/8882] Built DetPrimality.Barrier.dual2_Run13 (55s)
+✔ [8751/8882] Built DetPrimality.Barrier.dual2_Run9 (58s)
+✔ [8752/8882] Built DetPrimality.Barrier.dual2_Run7 (56s)
+✔ [8753/8882] Built DetPrimality.Barrier.dual2_Run8 (60s)
+✔ [8754/8882] Built DetPrimality.Barrier.dual2_Run6 (57s)
+✔ [8755/8882] Built DetPrimality.Barrier.dual2_Run4 (46s)
+✔ [8756/8882] Built DetPrimality.Barrier.dual2_Run3 (46s)
+✔ [8759/8882] Built DetPrimality.Barrier.dual2_Run5 (50s)
+⚠ [8761/8882] Replayed DetPrimality.Bach.Blueprint
+warning: DetPrimality/Bach/Blueprint.lean:48:8: declaration uses `sorry`
+warning: DetPrimality/Bach/Blueprint.lean:58:8: declaration uses `sorry`
+warning: DetPrimality/Bach/Blueprint.lean:70:8: declaration uses `sorry`
+warning: DetPrimality/Bach/Blueprint.lean:83:8: declaration uses `sorry`
+⚠ [8764/8882] Replayed DetPrimality.Bach.ZeroCount
+warning: DetPrimality/Bach/ZeroCount.lean:252:5: Variable name `hχ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hχ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [8775/8882] Replayed DetPrimality.Miller.LLSSmall
+info: DetPrimality/Miller/LLSSmall.lean:134:0: 'DetPrimality.Miller.llsElem_millerDet_one_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8777/8882] Replayed DetPrimality.Miller.Examples
+info: DetPrimality/Miller/Examples.lean:8:0: false
+info: DetPrimality/Miller/Examples.lean:9:0: false
+info: DetPrimality/Miller/Examples.lean:10:0: false
+info: DetPrimality/Miller/Examples.lean:12:0: (true, false)
+info: DetPrimality/Miller/Examples.lean:14:0: false
+info: DetPrimality/Miller/Examples.lean:16:0: true
+info: DetPrimality/Miller/Examples.lean:17:0: true
+info: DetPrimality/Miller/Examples.lean:18:0: true
+info: DetPrimality/Miller/Examples.lean:19:0: false
+info: DetPrimality/Miller/Examples.lean:20:0: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]
+ℹ [8779/8882] Replayed DetPrimality.TonelliShanks.Examples
+info: DetPrimality/TonelliShanks/Examples.lean:18:0: 3460
+info: DetPrimality/TonelliShanks/Examples.lean:19:0: some 3
+info: DetPrimality/TonelliShanks/Examples.lean:20:0: some 5
+info: DetPrimality/TonelliShanks/Examples.lean:21:0: some 3
+info: DetPrimality/TonelliShanks/Examples.lean:22:0: some 3
+info: DetPrimality/TonelliShanks/Examples.lean:25:0: some (17, true)
+info: DetPrimality/TonelliShanks/Examples.lean:26:0: none
+info: DetPrimality/TonelliShanks/Examples.lean:27:0: some (0, true)
+info: DetPrimality/TonelliShanks/Examples.lean:28:0: [some (0, true), some (1, true), none, some (9, true), some (11, true), none, none, none, none, some (3, true),
+  some (7, true), none, some (8, true)]
+info: DetPrimality/TonelliShanks/Examples.lean:31:0: some (940286407, true)
+info: DetPrimality/TonelliShanks/Examples.lean:32:0: none
+info: DetPrimality/TonelliShanks/Examples.lean:33:0: none
+info: DetPrimality/TonelliShanks/Examples.lean:34:0: some (844148532, true)
+info: DetPrimality/TonelliShanks/Examples.lean:35:0: some (2305841774645802940, true)
+info: DetPrimality/TonelliShanks/Examples.lean:36:0: some (170141183460469231731637272170785106020, true)
+info: DetPrimality/TonelliShanks/Examples.lean:39:0: some 844148532
+info: DetPrimality/TonelliShanks/Examples.lean:40:0: none
+⚠ [8781/8882] Replayed DetPrimality.Miller.LiarIndex
+warning: DetPrimality/Miller/LiarIndex.lean:84:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: DetPrimality/Miller/LiarIndex.lean:413:0: 'DetPrimality.Miller.liar4_exists_subgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Miller/LiarIndex.lean:414:0: 'DetPrimality.Miller.liar4_exists_subgroup_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8782/8882] Built DetPrimality.Barrier.dual2_Run2 (46s)
+✔ [8785/8882] Built DetPrimality.Barrier.dual_RunAll (3.7s)
+ℹ [8786/8882] Built DetPrimality.Bach.R11Tail (9.5s)
+info: DetPrimality/Bach/R11Tail.lean:304:0: 'DetPrimality.Bach.r11Tail_twoTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11Tail.lean:305:0: 'DetPrimality.Bach.r11Tail_192' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11Tail.lean:306:0: 'DetPrimality.Bach.r11Tail_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8787/8882] Built DetPrimality.Bach.R13Defs (5.9s)
+✔ [8788/8882] Built DetPrimality.Bach.ConstPsiOneGrid (21s)
+✔ [8789/8882] Built DetPrimality.Bach.ExplicitGamma (8.9s)
+✔ [8790/8882] Built DetPrimality.Barrier.dual_Main (5.3s)
+✔ [8791/8882] Built DetPrimality.Bach.HadamardL (11s)
+✔ [8792/8882] Built DetPrimality.Barrier.dual2_Run1 (42s)
+ℹ [8793/8882] Built DetPrimality.Bach.R13AsmSum (6.7s)
+info: DetPrimality/Bach/R13AsmSum.lean:311:0: 'DetPrimality.Bach.r13A_sum_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R13AsmSum.lean:312:0: 'DetPrimality.Bach.r13A_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8794/8882] Built DetPrimality.Bach.R13CertGen (4.9s)
+info: DetPrimality/Bach/R13CertGen.lean:186:0: 'DetPrimality.Bach.r13Cert_modulus_of_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R13CertGen.lean:187:0: 'DetPrimality.Bach.r13Cert_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8795/8882] Built DetPrimality.Bach.R14Defs (3.8s)
+✔ [8796/8882] Built DetPrimality.Barrier.dual2_Run0 (46s)
+✔ [8797/8882] Built DetPrimality.Bach.ChebyshevThirty (10s)
+✔ [8798/8882] Built DetPrimality.Bach.LLSPerron (8.4s)
+✔ [8799/8882] Built DetPrimality.Bach.ExplicitWeight (9.1s)
+✔ [8800/8882] Built DetPrimality.Bach.LLSZeta (7.0s)
+ℹ [8801/8882] Built DetPrimality.Bach.R14AsmSum (10s)
+info: DetPrimality/Bach/R14AsmSum.lean:432:0: 'DetPrimality.Bach.r14A_sum_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R14AsmSum.lean:433:0: 'DetPrimality.Bach.r14A_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8802/8882] Built DetPrimality.Barrier.dual2_RunAll (7.2s)
+ℹ [8803/8882] Built DetPrimality.Bach.R11TailSharp (8.6s)
+info: DetPrimality/Bach/R11TailSharp.lean:223:0: 'DetPrimality.Bach.r11TailS_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8804/8882] Built DetPrimality.Bach.LLSElem (7.4s)
+info: DetPrimality/Bach/LLSElem.lean:212:0: 'DetPrimality.Bach.llsElem_weightedLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSElem.lean:213:0: 'DetPrimality.Bach.llsElem_no_witness_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSElem.lean:214:0: 'DetPrimality.Bach.llsElem_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8805/8882] Built DetPrimality.Bach.ExplicitZeros (8.6s)
+ℹ [8806/8882] Built DetPrimality.Bach.R14CertGen (6.7s)
+info: DetPrimality/Bach/R14CertGen.lean:198:0: 'DetPrimality.Bach.r14Cert_modulus_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R14CertGen.lean:199:0: 'DetPrimality.Bach.r14Cert_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8807/8882] Built DetPrimality.Barrier.dual2_Main (6.3s)
+⚠ [8808/8882] Built DetPrimality.Bach.ExplicitMain (5.6s)
+warning: DetPrimality/Bach/ExplicitMain.lean:18:5: Variable name `hχ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hχ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [8809/8882] Built DetPrimality.Bach.R14CertB3Num (5.2s)
+info: DetPrimality/Bach/R14CertB3Num.lean:22:0: 'DetPrimality.Bach.r14Cert_num_p3' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8810/8882] Built DetPrimality.Bach.LLSPerronGamma (18s)
+✔ [8811/8882] Built DetPrimality.Bach.Assembly (8.1s)
+✔ [8812/8882] Built DetPrimality.Bach.R11AsmCore (26s)
+✔ [8813/8882] Built DetPrimality.Bach.LLSGainPerron (8.5s)
+✔ [8814/8882] Built DetPrimality.Bach.LLSPerronZeros (9.2s)
+Terminated                 systemd-run --user --scope --quiet -p MemoryMax="$MEM" -p MemorySwapMax=0 -p CPUQuota="$CPU" -- nice -n 10 bwrap "${a[@]}" "$@"
+Command exited with non-zero status 143
+	Command being timed: "./replay.sh build"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:25.03
+	Exit status: 143
+exit 143
+end 2026-12-16T05:38:19Z
+====================================================================================================
+run 3
+====================================================================================================
+start 2026-12-16T05:39:48Z THREADS=1 MEM=12G target=DetPrimality.Bach.ConstPsiOneGrid2
+⚠ [8709/8713] Replayed DetPrimality.Bach.Blueprint
+warning: DetPrimality/Bach/Blueprint.lean:48:8: declaration uses `sorry`
+warning: DetPrimality/Bach/Blueprint.lean:58:8: declaration uses `sorry`
+warning: DetPrimality/Bach/Blueprint.lean:70:8: declaration uses `sorry`
+warning: DetPrimality/Bach/Blueprint.lean:83:8: declaration uses `sorry`
+✔ [8713/8713] Built DetPrimality.Bach.ConstPsiOneGrid2 (191s)
+Build completed successfully (8713 jobs).
+	Command being timed: "./replay.sh build DetPrimality.Bach.ConstPsiOneGrid2"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:59.44
+	Exit status: 0
+exit 0
+end 2026-12-16T05:44:48Z
+====================================================================================================
+run 4
+====================================================================================================
+start 2026-12-16T05:45:34Z THREADS=2 MEM=10G
+⚠ [8712/8882] Replayed DetPrimality.Bach.Blueprint
+warning: DetPrimality/Bach/Blueprint.lean:48:8: declaration uses `sorry`
+warning: DetPrimality/Bach/Blueprint.lean:58:8: declaration uses `sorry`
+warning: DetPrimality/Bach/Blueprint.lean:70:8: declaration uses `sorry`
+warning: DetPrimality/Bach/Blueprint.lean:83:8: declaration uses `sorry`
+⚠ [8715/8882] Replayed DetPrimality.Bach.ZeroCount
+warning: DetPrimality/Bach/ZeroCount.lean:252:5: Variable name `hχ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hχ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [8723/8882] Replayed DetPrimality.Bach.ExplicitKernel
+info: DetPrimality/Bach/ExplicitKernel.lean:113:30: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [8726/8882] Replayed DetPrimality.Bach.ExplicitMain
+warning: DetPrimality/Bach/ExplicitMain.lean:18:5: Variable name `hχ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hχ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [8738/8882] Replayed DetPrimality.Bach.LLSElem
+info: DetPrimality/Bach/LLSElem.lean:212:0: 'DetPrimality.Bach.llsElem_weightedLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSElem.lean:213:0: 'DetPrimality.Bach.llsElem_no_witness_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSElem.lean:214:0: 'DetPrimality.Bach.llsElem_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8743/8882] Replayed DetPrimality.Miller.LLSSmall
+info: DetPrimality/Miller/LLSSmall.lean:134:0: 'DetPrimality.Miller.llsElem_millerDet_one_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8745/8882] Replayed DetPrimality.Miller.Examples
+info: DetPrimality/Miller/Examples.lean:8:0: false
+info: DetPrimality/Miller/Examples.lean:9:0: false
+info: DetPrimality/Miller/Examples.lean:10:0: false
+info: DetPrimality/Miller/Examples.lean:12:0: (true, false)
+info: DetPrimality/Miller/Examples.lean:14:0: false
+info: DetPrimality/Miller/Examples.lean:16:0: true
+info: DetPrimality/Miller/Examples.lean:17:0: true
+info: DetPrimality/Miller/Examples.lean:18:0: true
+info: DetPrimality/Miller/Examples.lean:19:0: false
+info: DetPrimality/Miller/Examples.lean:20:0: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]
+ℹ [8747/8882] Replayed DetPrimality.TonelliShanks.Examples
+info: DetPrimality/TonelliShanks/Examples.lean:18:0: 3460
+info: DetPrimality/TonelliShanks/Examples.lean:19:0: some 3
+info: DetPrimality/TonelliShanks/Examples.lean:20:0: some 5
+info: DetPrimality/TonelliShanks/Examples.lean:21:0: some 3
+info: DetPrimality/TonelliShanks/Examples.lean:22:0: some 3
+info: DetPrimality/TonelliShanks/Examples.lean:25:0: some (17, true)
+info: DetPrimality/TonelliShanks/Examples.lean:26:0: none
+info: DetPrimality/TonelliShanks/Examples.lean:27:0: some (0, true)
+info: DetPrimality/TonelliShanks/Examples.lean:28:0: [some (0, true), some (1, true), none, some (9, true), some (11, true), none, none, none, none, some (3, true),
+  some (7, true), none, some (8, true)]
+info: DetPrimality/TonelliShanks/Examples.lean:31:0: some (940286407, true)
+info: DetPrimality/TonelliShanks/Examples.lean:32:0: none
+info: DetPrimality/TonelliShanks/Examples.lean:33:0: none
+info: DetPrimality/TonelliShanks/Examples.lean:34:0: some (844148532, true)
+info: DetPrimality/TonelliShanks/Examples.lean:35:0: some (2305841774645802940, true)
+info: DetPrimality/TonelliShanks/Examples.lean:36:0: some (170141183460469231731637272170785106020, true)
+info: DetPrimality/TonelliShanks/Examples.lean:39:0: some 844148532
+info: DetPrimality/TonelliShanks/Examples.lean:40:0: none
+ℹ [8749/8882] Replayed DetPrimality.Bach.R11Tail
+info: DetPrimality/Bach/R11Tail.lean:304:0: 'DetPrimality.Bach.r11Tail_twoTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11Tail.lean:305:0: 'DetPrimality.Bach.r11Tail_192' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11Tail.lean:306:0: 'DetPrimality.Bach.r11Tail_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8750/8882] Replayed DetPrimality.Bach.R11TailSharp
+info: DetPrimality/Bach/R11TailSharp.lean:223:0: 'DetPrimality.Bach.r11TailS_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8752/8882] Replayed DetPrimality.Miller.LiarIndex
+warning: DetPrimality/Miller/LiarIndex.lean:84:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: DetPrimality/Miller/LiarIndex.lean:413:0: 'DetPrimality.Miller.liar4_exists_subgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Miller/LiarIndex.lean:414:0: 'DetPrimality.Miller.liar4_exists_subgroup_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8754/8882] Replayed DetPrimality.Bach.R13AsmSum
+info: DetPrimality/Bach/R13AsmSum.lean:311:0: 'DetPrimality.Bach.r13A_sum_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R13AsmSum.lean:312:0: 'DetPrimality.Bach.r13A_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8755/8882] Replayed DetPrimality.Bach.R13CertGen
+info: DetPrimality/Bach/R13CertGen.lean:186:0: 'DetPrimality.Bach.r13Cert_modulus_of_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R13CertGen.lean:187:0: 'DetPrimality.Bach.r13Cert_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8757/8882] Replayed DetPrimality.Bach.R14AsmSum
+info: DetPrimality/Bach/R14AsmSum.lean:432:0: 'DetPrimality.Bach.r14A_sum_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R14AsmSum.lean:433:0: 'DetPrimality.Bach.r14A_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8758/8882] Replayed DetPrimality.Bach.R14CertGen
+info: DetPrimality/Bach/R14CertGen.lean:198:0: 'DetPrimality.Bach.r14Cert_modulus_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R14CertGen.lean:199:0: 'DetPrimality.Bach.r14Cert_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8759/8882] Replayed DetPrimality.Barrier.Nehari
+info: DetPrimality/Barrier/Nehari.lean:230:0: 'neh_nehari_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:231:0: 'neh_nehari' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:232:0: 'neh_nehari_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:233:0: 'neh_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:234:0: 'neh_nehari_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Barrier/Nehari.lean:235:0: 'neh_barrier_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8810/8882] Replayed DetPrimality.Complexity.kx_Karatsuba
+info: DetPrimality/Complexity/kx_Karatsuba.lean:488:0: 'DetPrimality.Complexity.kx_kar_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Karatsuba.lean:489:0: 'DetPrimality.Complexity.kx_kar_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8811/8882] Replayed DetPrimality.Complexity.kx_Barrett
+info: DetPrimality/Complexity/kx_Barrett.lean:434:0: 'DetPrimality.Complexity.kx_barrett_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Barrett.lean:435:0: 'DetPrimality.Complexity.kx_barrett_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Barrett.lean:436:0: 'DetPrimality.Complexity.kx_mu_isMu' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8815/8882] Built DetPrimality.Bach.R12M4Char (12s)
+info: DetPrimality/Bach/R12M4Char.lean:261:0: 'DetPrimality.Bach.r12_sum_pv_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R12M4Char.lean:262:0: 'DetPrimality.Bach.r12_sum_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R12M4Char.lean:263:0: 'DetPrimality.Bach.r12_three_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8816/8882] Replayed DetPrimality.Bach.R14CertB3Num
+info: DetPrimality/Bach/R14CertB3Num.lean:22:0: 'DetPrimality.Bach.r14Cert_num_p3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8817/8882] Built DetPrimality.Bach.LLSPerronMain (4.5s)
+info: DetPrimality/Bach/LLSPerronMain.lean:133:0: 'DetPrimality.Bach.llsPer_chiUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSPerronMain.lean:134:0: 'DetPrimality.Bach.llsPer_logPsi_eq_perronL' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSPerronMain.lean:135:0: 'DetPrimality.Bach.llsPer_perronL_zeroSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSPerronMain.lean:136:0: 'DetPrimality.Bach.llsPer_gamma_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8818/8882] Built DetPrimality.Bach.SharpExplicit (4.6s)
+✔ [8819/8882] Built DetPrimality.Bach.R11AsmReal (23s)
+✔ [8820/8882] Built DetPrimality.Bach.Constant22 (8.2s)
+✔ [8821/8882] Built DetPrimality.Bach.Constant46 (4.6s)
+✔ [8822/8882] Built DetPrimality.Bach.Constant (3.0s)
+✔ [8823/8882] Built DetPrimality.Bach.SharpZeroSum (35s)
+ℹ [8824/8882] Built DetPrimality.Bach.R12M4Core (18s)
+info: DetPrimality/Bach/R12M4Core.lean:176:0: 'DetPrimality.Bach.r12_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8825/8882] Built DetPrimality.Bach.Constant28 (5.7s)
+ℹ [8826/8882] Built DetPrimality.Bach.R11Asm (9.2s)
+info: DetPrimality/Bach/R11Asm.lean:308:0: 'DetPrimality.Bach.r11Asm_table_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11Asm.lean:309:0: 'DetPrimality.Bach.r11Asm_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11Asm.lean:310:0: 'DetPrimality.Bach.r11Asm_table_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11Asm.lean:311:0: 'DetPrimality.Bach.r11Asm_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8827/8882] Built DetPrimality.Bach.ConstantMid (7.4s)
+ℹ [8828/8882] Built DetPrimality.Bach.LLSGain (6.4s)
+info: DetPrimality/Bach/LLSGain.lean:370:0: 'DetPrimality.Bach.llsGain_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8829/8882] Built DetPrimality.Bach.LLSZetaConst (4.0s)
+info: DetPrimality/Bach/LLSZetaConst.lean:151:0: 'DetPrimality.Bach.llsZeta_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSZetaConst.lean:152:0: 'DetPrimality.Bach.llsZeta_hadamard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSZetaConst.lean:153:0: 'DetPrimality.Bach.llsZeta_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSZetaConst.lean:154:0: 'DetPrimality.Bach.llsZeta_B_eq_neg_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSZetaConst.lean:155:0: 'DetPrimality.Bach.llsZeta_zeroSumSq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSZetaConst.lean:156:0: 'DetPrimality.Bach.llsZeta_zeroSumSq_eq_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSZetaConst.lean:157:0: 'DetPrimality.Bach.llsZeta_neg_logDeriv_zeta_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSZetaConst.lean:158:0: 'DetPrimality.Bach.llsZeta_zeroOrd_eq_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8830/8882] Built DetPrimality.Bach.LLSAssembly (6.5s)
+info: DetPrimality/Bach/LLSAssembly.lean:163:0: 'DetPrimality.Bach.llsAsm_real_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSAssembly.lean:164:0: 'DetPrimality.Bach.llsAsm_bachBound_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8831/8882] Built DetPrimality.Bach.R11ChiDefs (3.1s)
+✔ [8832/8882] Built DetPrimality.Bach.R11ZeroSumTele (4.1s)
+✔ [8833/8882] Built DetPrimality.Bach.ConstantComposite (7.2s)
+✔ [8834/8882] Built DetPrimality.Bach.ConstantLow (41s)
+✔ [8835/8882] Built DetPrimality.Bach.ZeroSumGain (43s)
+ℹ [8836/8882] Built DetPrimality.Bach.LLSZetaLower (10s)
+info: DetPrimality/Bach/LLSZetaLower.lean:390:0: 'DetPrimality.Bach.llsZL_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8837/8882] Built DetPrimality.Bach.R11ZeroSumHad (8.5s)
+warning: DetPrimality/Bach/R11ZeroSumHad.lean:176:37: Variable name `ρ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ρ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [8838/8882] Built DetPrimality.Bach.R12M4Real (21s)
+info: DetPrimality/Bach/R12M4Real.lean:181:0: 'DetPrimality.Bach.r12_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8839/8882] Built DetPrimality.Bach.R11ZetaXNum (4.3s)
+ℹ [8840/8882] Built DetPrimality.Miller.LLSMiller (3.4s)
+info: DetPrimality/Miller/LLSMiller.lean:100:0: 'DetPrimality.Miller.llsAsm_bachBoundCharComposite_one_ge_3000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: DetPrimality/Miller/LLSMiller.lean:101:0: 'DetPrimality.Miller.llsAsm_millerDet_one_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Miller/LLSMiller.lean:102:0: 'DetPrimality.Miller.llsAsm_millerDet_one_correct'' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8841/8882] Built DetPrimality.Bach.R11ChiPerron (5.4s)
+ℹ [8842/8882] Built DetPrimality.Bach.R11ChiDeriv (8.0s)
+info: DetPrimality/Bach/R11ChiDeriv.lean:489:0: 'DetPrimality.Bach.r11Chi_zeroPow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11ChiDeriv.lean:490:0: 'DetPrimality.Bach.r11Chi_norm_LSeries_logMul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11ChiDeriv.lean:491:0: 'DetPrimality.Bach.r11Chi_summable_zeroPow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11ChiDeriv.lean:492:0: 'DetPrimality.Bach.r11Chi_summable_gammaPow' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8843/8882] Built DetPrimality.Bach.ConstantThree (5.0s)
+ℹ [8844/8882] Built DetPrimality.Bach.LLSPrime (3.9s)
+info: DetPrimality/Bach/LLSPrime.lean:115:0: 'DetPrimality.Bach.llsPrime_bachBound_one_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSPrime.lean:116:0: 'DetPrimality.Bach.llsPrime_bachBound_one_all_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/LLSPrime.lean:117:0: 'DetPrimality.Bach.llsPrime_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8845/8882] Built DetPrimality.Bach.ConstantTwo (5.4s)
+✔ [8846/8882] Built DetPrimality.Bach.R11ZeroSumSeries (4.6s)
+✔ [8847/8882] Built DetPrimality.Bach.R11ZetaXPerron (5.7s)
+✔ [8848/8882] Built DetPrimality.Bach.R11ChiFormula (4.3s)
+ℹ [8849/8882] Built DetPrimality.Bach.R12M4 (6.6s)
+info: DetPrimality/Bach/R12M4.lean:195:0: 'DetPrimality.Bach.r12_subgroup_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R12M4.lean:196:0: 'DetPrimality.Bach.r12_subgroup_table'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R12M4.lean:197:0: 'DetPrimality.Bach.r12_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8850/8882] Built DetPrimality.Bach.R13ZeroPow (3.6s)
+info: DetPrimality/Bach/R13ZeroPow.lean:157:0: 'DetPrimality.Bach.r13P_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8851/8882] Built DetPrimality.TonelliShanks.LLSSqrt (7.7s)
+info: DetPrimality/TonelliShanks/LLSSqrt.lean:191:0: 'DetPrimality.TonelliShanks.llsPrime_exists_nonresidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/TonelliShanks/LLSSqrt.lean:192:0: 'DetPrimality.TonelliShanks.llsPrime_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/TonelliShanks/LLSSqrt.lean:193:0: 'DetPrimality.TonelliShanks.llsPrime_sqrtModDet_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/TonelliShanks/LLSSqrt.lean:194:0: 'DetPrimality.TonelliShanks.llsPrime_sqrtModDet_isSome_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8852/8882] Built DetPrimality.Bach.R11ZeroSumGamma (5.8s)
+✔ [8853/8882] Built DetPrimality.Bach.R11ZetaXSums (5.5s)
+✔ [8854/8882] Built DetPrimality.Bach.R11ZeroSumNum (15s)
+✔ [8855/8882] Built DetPrimality.Bach.R14ChiPerron (4.0s)
+ℹ [8856/8882] Built DetPrimality.Miller.R12Miller (3.5s)
+info: DetPrimality/Miller/R12Miller.lean:122:0: 'DetPrimality.Miller.r12_millerDet_eq_false_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Miller/R12Miller.lean:123:0: 'DetPrimality.Miller.r12_millerDet_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Miller/R12Miller.lean:124:0: 'DetPrimality.Miller.r12_millerDet_correct_66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Miller/R12Miller.lean:125:0: 'DetPrimality.Miller.r12_millerDet_correct_65' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8857/8882] Built DetPrimality.Bach.R11ChiBound (8.3s)
+ℹ [8858/8882] Built DetPrimality.Bach.R14ZeroPow (4.1s)
+info: DetPrimality/Bach/R14ZeroPow.lean:345:0: 'DetPrimality.Bach.r14P_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8859/8882] Built DetPrimality.Bach.R11ZeroSum (4.2s)
+info: DetPrimality/Bach/R11ZeroSum.lean:182:0: 'DetPrimality.Bach.r11Zs_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11ZeroSum.lean:183:0: 'DetPrimality.Bach.r11Zs_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11ZeroSum.lean:184:0: 'DetPrimality.Bach.r11Zs_zeta_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11ZeroSum.lean:185:0: 'DetPrimality.Bach.r11Zs_gain_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8860/8882] Built DetPrimality.Bach.R11ZetaXFormula (9.8s)
+ℹ [8861/8882] Built DetPrimality.Bach.R13AsmChi (5.2s)
+info: DetPrimality/Bach/R13AsmChi.lean:318:0: 'DetPrimality.Bach.r13A_chi' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8862/8882] Built DetPrimality.Bach.R11ChiF (10s)
+warning: DetPrimality/Bach/R11ChiF.lean:96:9: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DetPrimality/Bach/R11ChiF.lean:98:9: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: DetPrimality/Bach/R11ChiF.lean:681:0: 'DetPrimality.Bach.r11F_F1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11ChiF.lean:682:0: 'DetPrimality.Bach.r11F_F2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11ChiF.lean:683:0: 'DetPrimality.Bach.r11F_F3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8863/8882] Built DetPrimality.Bach.R11ZetaX (9.5s)
+info: DetPrimality/Bach/R11ZetaX.lean:325:0: 'DetPrimality.Bach.r11Zx_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R11ZetaX.lean:326:0: 'DetPrimality.Bach.r11Zx_main_of_zetaZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8864/8882] Built DetPrimality.Bach.R13Chi (11s)
+info: DetPrimality/Bach/R13Chi.lean:393:0: 'DetPrimality.Bach.r13C_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8865/8882] Built DetPrimality.Bach.R14AsmChi (5.9s)
+info: DetPrimality/Bach/R14AsmChi.lean:384:0: 'DetPrimality.Bach.r14A_chi' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8866/8882] Built DetPrimality.Bach.R11ChiMain (3.1s)
+info: DetPrimality/Bach/R11ChiMain.lean:15:0: 'DetPrimality.Bach.r11Chi_main'' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8867/8882] Built DetPrimality.Bach.R13Asm (11s)
+info: DetPrimality/Bach/R13Asm.lean:199:0: 'DetPrimality.Bach.r13A_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8868/8882] Built DetPrimality.Bach.R13Zeta (9.2s)
+info: DetPrimality/Bach/R13Zeta.lean:419:0: 'DetPrimality.Bach.r13Z_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8869/8882] Built DetPrimality.Bach.R14Chi (6.1s)
+info: DetPrimality/Bach/R14Chi.lean:770:0: 'DetPrimality.Bach.r14C_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8870/8882] Built DetPrimality.Bach.R14Asm (8.3s)
+info: DetPrimality/Bach/R14Asm.lean:140:0: 'DetPrimality.Bach.r14A_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8871/8882] Built DetPrimality.Bach.R13CertB (8.8s)
+info: DetPrimality/Bach/R13CertB.lean:283:0: 'DetPrimality.Bach.r13Cert_modulus_of_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R13CertB.lean:284:0: 'DetPrimality.Bach.r13Cert_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R13CertB.lean:285:0: 'DetPrimality.Bach.r13A_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8872/8882] Built DetPrimality.Bach.R14Zeta (9.0s)
+info: DetPrimality/Bach/R14Zeta.lean:627:0: 'DetPrimality.Bach.r14Z_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8873/8882] Built DetPrimality.Bach.R14CertB1 (37s)
+info: DetPrimality/Bach/R14CertB1.lean:364:0: 'DetPrimality.Bach.r14Cert_b1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R14CertB1.lean:365:0: 'DetPrimality.Bach.r14A_record_b1' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8874/8882] Built DetPrimality.Bach.R14CertB3m24 (37s)
+info: DetPrimality/Bach/R14CertB3m24.lean:458:0: 'DetPrimality.Bach.r14Cert_b3m24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R14CertB3m24.lean:459:0: 'DetPrimality.Bach.r14A_record_b3m24' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8875/8882] Built DetPrimality.Bach.R14CertB3m19 (17s)
+info: DetPrimality/Bach/R14CertB3m19.lean:418:0: 'DetPrimality.Bach.r14Cert_b3m19' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R14CertB3m19.lean:419:0: 'DetPrimality.Bach.r14A_record_b3m19' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8876/8882] Built DetPrimality.Bach.R14CertB3p3m33 (143s)
+info: DetPrimality/Bach/R14CertB3p3m33.lean:576:0: 'DetPrimality.Bach.r14Cert_b3p3m33' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R14CertB3p3m33.lean:577:0: 'DetPrimality.Bach.r14A_record_b3p3m33' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8877/8882] Built DetPrimality.Bach.R14CertB3p3m39 (193s)
+info: DetPrimality/Bach/R14CertB3p3m39.lean:638:0: 'DetPrimality.Bach.r14Cert_b3p3m39' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R14CertB3p3m39.lean:639:0: 'DetPrimality.Bach.r14A_record_b3p3m39' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Bach/R14CertB3p3m39.lean:640:0: 'DetPrimality.Bach.r14A_record_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8878/8882] Built DetPrimality.EndToEnd (3.5s)
+warning: DetPrimality/EndToEnd.lean:220:20: Variable name `hGRH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hGRH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [8879/8882] Built DetPrimality.Complexity.cx_Main (3.3s)
+info: DetPrimality/Complexity/cx_Main.lean:69:0: 'DetPrimality.Complexity.cx_millerDetFast_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/cx_Main.lean:70:0: 'DetPrimality.Complexity.cx_millerDetFast_correct_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/cx_Main.lean:71:0: 'DetPrimality.Complexity.cx_millerDet_modmul_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/cx_Main.lean:72:0: 'DetPrimality.Complexity.cx_mulmod_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/cx_Main.lean:73:0: 'DetPrimality.Complexity.cx_mulmod_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/cx_Main.lean:74:0: 'DetPrimality.Complexity.cx_millerDet_bit_cost_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/cx_Main.lean:75:0: 'DetPrimality.Complexity.cx_millerDet_bit_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/cx_Main.lean:76:0: 'DetPrimality.Complexity.cx_millerDetBits_correct_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8880/8882] Built DetPrimality.Complexity.kx_Main (4.3s)
+info: DetPrimality/Complexity/kx_Main.lean:271:0: 'DetPrimality.Complexity.kx_kar_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Main.lean:272:0: 'DetPrimality.Complexity.kx_kar_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Main.lean:273:0: 'DetPrimality.Complexity.kx_kar_cost_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Main.lean:274:0: 'DetPrimality.Complexity.kx_barrett_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Main.lean:275:0: 'DetPrimality.Complexity.kx_barrett_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Main.lean:276:0: 'DetPrimality.Complexity.kx_karatsubaModMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Main.lean:277:0: 'DetPrimality.Complexity.kx_barrettMM' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Main.lean:278:0: 'DetPrimality.Complexity.kx_millerDet_bit_cost_karatsuba' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Main.lean:279:0: 'DetPrimality.Complexity.kx_millerDet_bit_cost_karatsuba_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DetPrimality/Complexity/kx_Main.lean:280:0: 'DetPrimality.Complexity.kx_millerDet_bit_cost_karatsuba_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: DetPrimality/Complexity/kx_Main.lean:281:0: 'DetPrimality.Complexity.kx_millerDetK_correct_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8881/8882] Built DetPrimality (3.1s)
+Build completed successfully (8882 jobs).
+	Command being timed: "./replay.sh build"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:46.60
+	Exit status: 0
+exit 0
+end 2026-12-16T05:54:21Z

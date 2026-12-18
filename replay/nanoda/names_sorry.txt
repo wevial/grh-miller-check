@@ -1,0 +1,5 @@
+DetPrimality.Bach.blueprintInputs
+DetPrimality.Bach.grh_implies_bach
+DetPrimality.Bach.bachBoundChar_of_GRH
+DetPrimality.Bach.zeroSum_le
+DetPrimality.Bach.norm_smoothPsi_le

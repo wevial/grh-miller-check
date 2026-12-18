@@ -1,0 +1,7 @@
+self-test below 2,000,000 (the count of primes against a plain sieve; 1093 and 3511 found): ok
+odd primes p <= 3,000,000,000 checked: 144,449,536
+primes with 2^(p-1) = 1 mod p^2: [1093, 3511]
+of those, with 3^(p-1) = 1 mod p^2 as well: none
+so for every odd prime p <= 3,000,000,000 the base 2 or the base 3 has a^(p-1) != 1 mod p^2: yes
+(3 < 4 (ln p)^2 for every p >= 3, so this is Lenstra's Theorem 3 on that range)
+53 s wall, 6.9 CPU-minutes, 8 workers

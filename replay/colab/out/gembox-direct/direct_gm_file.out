@@ -1,0 +1,15 @@
+Unconditional.lean: 88bd54f85f1b2cc4e67deff6de822ab766522e7fc998542f88203ed359e9e3ce, 81 lines
+DirectGmTail.lean: 9a2424d67e2da70029689a4fc68ed2357cecf99530ab2f835baa005f64a99373, 47 lines
+DirectGm.lean: dc2d2c5bd5146a1e982c551a3d92b28386e28da613917a5b15913cf6d923b529, 118 lines
+lines of Unconditional.lean that DirectGm.lean leaves out:
+72:#print axioms dirichletLZerosOnLine
+73:#print axioms bach
+74:#print axioms exists_miller_witness_lt
+75:#print axioms prime_iff_no_miller_witness_lt
+76:#print axioms small_ne_one
+77:#print axioms small_nonresidue
+78:#print axioms prime_iff_no_small_miller_witness
+79:#print axioms prime_iff_no_miller_witness_le_cutoff
+80:#print axioms millerPrime_iff
+81:#print axioms abelian_dedekindZeta_RH
+and the rest of it is the head of DirectGm.lean, byte for byte: yes

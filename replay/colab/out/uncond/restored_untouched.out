@@ -1,0 +1,6 @@
+== restored_untouched: start 2026-12-18T01:56:58Z: sh -c echo 'files under .lake/build/lib/lean newer than the start of the work, outside DetPrimality and GardenProbe:'; find .lake/build/lib/lean -type f -newer /work/home/marker | grep -v -e '^.lake/build/lib/lean/DetPrimality' -e '^.lake/build/lib/lean/GardenProbe' | wc -l; echo 'and under .lake/packages:'; find .lake/packages -type f -newer /work/home/marker | wc -l
+files under .lake/build/lib/lean newer than the start of the work, outside DetPrimality and GardenProbe:
+0
+and under .lake/packages:
+0
+== restored_untouched: exit 0, 14 s, largest process 0.0 GB

@@ -1,0 +1,5 @@
+== stub_export_gm: start 2026-12-18T02:49:10Z: sh -c cd /work/home/x/b2 && LEAN_PATH='/work/home/x/stub:/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib/lean:/work/rh/.lake/packages/L
+b0097f2fb212959a210ddaa4eecb82a787d80cb993e55ace7d30db2e04e08dd8  challenge_gm.ndjson
+1102007443 bytes
+4
+== stub_export_gm: exit 0, 214 s, largest process 7.3 GB

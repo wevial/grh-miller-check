@@ -1,0 +1,13 @@
+== cl_gm_alone: start 2026-12-18T03:21:15Z: /work/cl/master/.lake/build/bin/con-leche --jobs=12 --progress=25% challenge_gm.ndjson
+con-leche: reading challenge_gm.ndjson
+con-leche: parse done: 108119 fold records — the file's 108119, 0 built-in prelude records synthesised t=2.7s (parse 2.7s)
+con-leche: checking: 108119 declarations on 12 workers t=2.7s
+con-leche: check 27030 (25%) t=4.8s busy=11/12
+con-leche: check failed at fold position 51556 t=8.7s (check 5.9s)
+con-leche: done: parse 2.7s, check 5.9s, 12 workers t=8.7s
+con-leche: stats: phases: parse 2.7s (index 0.0s), check 5.9s
+con-leche: stats: check pool: 5.934s wall, 12 workers, 51557 records, busy 70.763s (99.3%); tail 0.023s after the last start, 12 busy then, 0.036s worker-time in it (12.5%)
+con-leche: stats: slowest checks: 0.110s theorem _private.Init.Data.List.Sort.Basic.0.List.MergeSort.Internal.splitInTwo._proof_2 (#39194); 0.108s theorem Lean.Grind.Ring.OfSemiring.mul_helper (#24128); 0.108s theorem bernsteinPolynomial.sum_smul (#50786); 0.095s theorem hasFDerivAt_of_tendstoUniformlyOnFilter (#35406); 0.083s theorem Complex.tsum_exp_neg_quadratic (#51158)
+con-leche: stats: peak RSS 1.30 GiB
+con-leche: not implemented yet: non-standard axiom (LFunction_eq_zero_re); con-leche does not support such axioms at the moment [at axiom LFunction_eq_zero_re, fold position 51556] (--verified) t=8.7s
+== cl_gm_alone: exit 2, 9 s, largest process 1.3 GB

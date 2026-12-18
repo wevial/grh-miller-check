@@ -1,0 +1,5 @@
+== unpack: start 2026-12-18T01:21:32Z: sh -c zstd -d --long=30 -f -q solution.ndjson.zst -o solution.ndjson && zstd -d --long=27 -f -q challenge.ndjson.zst -o challenge.ndjson; echo "zstd exit $?"; stat -c '%n %s bytes' solution.ndjson challenge.ndjson
+zstd exit 0
+solution.ndjson 61570595788 bytes
+challenge.ndjson 350862311 bytes
+== unpack: exit 0, 173 s, largest process 1.0 GB

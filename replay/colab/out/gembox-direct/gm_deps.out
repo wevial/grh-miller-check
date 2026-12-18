@@ -1,0 +1,257 @@
+== gm_deps: start 2026-12-18T05:23:54Z, THREADS=4 MEM=14G: lake build GRHMiller.Ankeny
+✔ [8705/8726] Built Zeta23.FromPNTPlus.Mathlib.Analysis.SpecialFunctions.Log.Basic (5.0s)
+✔ [8706/8728] Built Zeta23.FromPNTPlus.Auxiliary (5.4s)
+✔ [8707/8731] Built Zeta23.Defs (5.8s)
+✔ [8708/8731] Built Zeta23.FromPNTPlus.Tactic.AdditiveCombination (1.7s)
+✔ [8709/8731] Built Zeta23.FromPNTPlus.Rectangle (2.5s)
+✔ [8710/8731] Built Zeta23.FromPNTPlus.Sobolev (8.4s)
+✔ [8711/8731] Built Zeta23.Poisson.PaperFT (2.5s)
+✔ [8712/8731] Built Zeta23.GammaFacts (2.0s)
+✔ [8713/8731] Built Zeta23.ExplicitFormula (4.3s)
+✔ [8714/8734] Built Zeta23.Defs.Counting (2.6s)
+✔ [8715/8734] Built Zeta23.Hypotheses (2.1s)
+✔ [8716/8734] Built Zeta23.FromPNTPlus.EulerMaclaurin (1.8s)
+✔ [8717/8734] Built Zeta23.FromPNTPlus.Fourier (4.0s)
+✔ [8718/8734] Built Zeta23.GammaFacts.Series (4.3s)
+✔ [8719/8734] Built Zeta23.Prelude.InstancePriorities (1.2s)
+✔ [8720/8734] Built Zeta23.FromPNTPlus.ResidueCalcOnRectangles (6.3s)
+⚠ [8721/8734] Built Zeta23.Statement (2.2s)
+warning: src/Zeta23/Statement.lean:148:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8722/8734] Built Zeta23.WeilEF.GammaRBracket (2.3s)
+✔ [8723/8734] Built Zeta23.ExplicitFormula.Bridge (3.2s)
+✔ [8724/8741] Built GRHMiller.Hypothesis (18s)
+⚠ [8725/8741] Built Zeta23.FromPNTPlus.StrongPNTPrefix (4.0s)
+warning: src/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:61:71: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:202:9: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+warning: src/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:343:10: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+warning: src/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:368:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:390:10: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+warning: src/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:432:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8726/8741] Built Zeta23.Analytic.Stirling (4.0s)
+✔ [8727/8744] Built Zeta23.WeilEF.XiLogDeriv (3.8s)
+✔ [8728/8744] Built Zeta23.ThmE.Hypotheses (6.8s)
+⚠ [8729/8745] Built Zeta23.ZetaReflect (7.5s)
+warning: src/Zeta23/ZetaReflect.lean:91:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8730/8745] Built Zeta23.Analytic.RectangleLogDeriv (4.3s)
+✔ [8731/8746] Built Zeta23.ThmE.Statement (3.1s)
+ℹ [8732/8746] Built Zeta23.GammaFacts.Mu (10s)
+info: src/Zeta23/GammaFacts/Mu.lean:137:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [8733/8746] Built Zeta23.RvM.Halving (2.0s)
+warning: src/Zeta23/RvM/Halving.lean:52:55: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/RvM/Halving.lean:62:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/RvM/Halving.lean:70:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8734/8746] Built Zeta23.ThmE.SeamL (2.7s)
+warning: src/Zeta23/ThmE/SeamL.lean:337:13: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+✔ [8735/8751] Built Zeta23.RvM.BacklundDefs (1.9s)
+⚠ [8736/8752] Built Zeta23.FromPNTPlus.ZetaBounds (17s)
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:859:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:952:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1092:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1099:32: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1105:56: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1115:56: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1119:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1135:54: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1157:22: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1169:15: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1169:59: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1185:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1835:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1837:45: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1840:28: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1844:28: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1900:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1906:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:2091:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:2884:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:2940:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8737/8752] Built Zeta23.Statement.Seam (3.9s)
+warning: src/Zeta23/Statement/Seam.lean:59:13: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+✔ [8738/8752] Built Zeta23.ThmE.CountByIntegralChi (4.2s)
+ℹ [8739/8752] Built Zeta23.GammaFacts.StirlingVert (5.5s)
+info: src/Zeta23/GammaFacts/StirlingVert.lean:452:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8740/8752] Built Zeta23.RvM.ZetaGrowth (4.7s)
+✔ [8741/8752] Built Zeta23.Hypotheses.GzGp (1.9s)
+✔ [8742/8754] Built Zeta23.Statement.SeamClosed (1.9s)
+✔ [8743/8754] Built Zeta23.ThmE.LGrowth (4.2s)
+✔ [8744/8756] Built Zeta23.LinAlg.PosIndex (2.7s)
+✔ [8745/8760] Built Zeta23.WeilEF.VerticalLine (8.4s)
+✔ [8746/8761] Built Zeta23.LinAlg.HermitianPosPart (2.1s)
+✔ [8747/8762] Built Zeta23.LinAlg.VonNeumann (2.1s)
+✔ [8748/8764] Built Zeta23.LinAlg.Sylvester (2.2s)
+⚠ [8749/8764] Built Zeta23.WeilEF.Landau (11s)
+warning: src/Zeta23/WeilEF/Landau.lean:341:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/WeilEF/Landau.lean:437:64: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8750/8767] Built Zeta23.RvM.LocalCount (11s)
+✔ [8751/8767] Built Zeta23.LinAlg.RankTrace (2.6s)
+✔ [8752/8767] Built Zeta23.PrimeSideTemp (1.7s)
+✔ [8753/8767] Built Zeta23.LinAlg.Weyl (1.9s)
+✔ [8754/8767] Built Zeta23.LinAlg.Inertia (1.0s)
+✔ [8755/8768] Built Zeta23.ThmE.TracesHypChi (1.7s)
+✔ [8756/8769] Built Zeta23.TracesBoundsE (1.6s)
+✔ [8757/8773] Built Zeta23.LinAlg (1.4s)
+✔ [8758/8773] Built Zeta23.Tail.Basic (1.4s)
+✔ [8759/8773] Built Zeta23.ThmE.LandauChi (5.2s)
+✔ [8760/8776] Built Zeta23.Assembly.Inputs (1.8s)
+✔ [8761/8776] Built Zeta23.Tail.RankOne (2.4s)
+✔ [8762/8776] Built Zeta23.Tail.Count (4.2s)
+✔ [8763/8776] Built Zeta23.Tail.Grid (3.0s)
+✔ [8764/8776] Built Zeta23.ThmE.VerticalLineChi (3.1s)
+⚠ [8765/8778] Built Zeta23.Tail (6.5s)
+warning: src/Zeta23/Tail.lean:290:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/Tail.lean:399:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8766/8778] Built Zeta23.ThmE.ContourChi (6.4s)
+warning: src/Zeta23/ThmE/ContourChi.lean:74:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8767/8778] Built Zeta23.WeilEF.ZeroSummability (3.4s)
+warning: src/Zeta23/WeilEF/ZeroSummability.lean:189:4: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8768/8778] Built Zeta23.RvM.ReZeroCount (22s)
+warning: src/Zeta23/RvM/ReZeroCount.lean:272:15: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+✔ [8769/8778] Built Zeta23.PrimeSideA.Defs (4.3s)
+⚠ [8770/8778] Built Zeta23.Assembly (14s)
+warning: src/Zeta23/Assembly.lean:885:47: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/Assembly.lean:958:34: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/Assembly.lean:962:90: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8771/8778] Built Zeta23.WeilEF.ZeroSummabilityGen (1.6s)
+✔ [8772/8784] Built Zeta23.WeilEF.GoodHeights (10s)
+✔ [8773/8784] Built Zeta23.FromPNTPlus.Mertens (5.7s)
+✔ [8774/8784] Built Zeta23.PrimeSideA.Basic (13s)
+✔ [8775/8794] Built Zeta23.Defs.LeafIntegrals (4.1s)
+✔ [8776/8797] Built Zeta23.ThmE.AssemblyQ (13s)
+✔ [8777/8797] Built Zeta23.ThmE.LocalCountChi (17s)
+✔ [8778/8801] Built Zeta23.ThmE.GzGpChi (4.2s)
+✔ [8779/8801] Built Zeta23.RvM.CountByIntegral (4.7s)
+✔ [8780/8803] Built Zeta23.RvM.Defs (2.7s)
+✔ [8781/8803] Built Zeta23.FromPNTPlus.ZetaConj (2.3s)
+✔ [8782/8803] Built Zeta23.Chebyshev (8.9s)
+⚠ [8783/8803] Built Zeta23.WeilEF.Contour (3.2s)
+warning: src/Zeta23/WeilEF/Contour.lean:69:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8784/8805] Built Zeta23.RvM.Fold (2.3s)
+✔ [8785/8805] Built Zeta23.RvM.GammaSide (4.1s)
+✔ [8786/8805] Built Zeta23.WeilEF.ZeroSumLimit (2.9s)
+✔ [8787/8808] Built Zeta23.ThmE.FoldChi (2.5s)
+✔ [8788/8808] Built Zeta23.WeilEF.FullLine (6.8s)
+✔ [8789/8808] Built Zeta23.ThmE.GammaSideChi (2.3s)
+✔ [8790/8812] Built Zeta23.ThmE.FullLineChi (14s)
+✔ [8791/8817] Built Zeta23.ThmE.FullLineChiFold (2.5s)
+✔ [8792/8817] Built Zeta23.PiFacts (12s)
+✔ [8793/8817] Built Zeta23.XiPrime.Defs (1.8s)
+✔ [8794/8818] Built Zeta23.WeilEF.Horizontal (6.7s)
+⚠ [8795/8822] Built Zeta23.XiPrime.Statement (2.0s)
+warning: src/Zeta23/XiPrime/Statement.lean:365:69: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8796/8822] Built Zeta23.WeilEF.FullLineAssembly (3.2s)
+✔ [8797/8822] Built Zeta23.PrimeSideA.EndsCore (6.3s)
+✔ [8798/8822] Built Zeta23.RvM.Backlund (3.7s)
+⚠ [8799/8824] Built Zeta23.RvM.NcountWindow (2.0s)
+warning: src/Zeta23/RvM/NcountWindow.lean:23:22: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+ℹ [8800/8824] Built Zeta23.WeilEF.Main (3.4s)
+info: src/Zeta23/WeilEF/Main.lean:38:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8802/8827] Built Zeta23.PrimeSideA.EndsWeighted (6.7s)
+✔ [8803/8827] Built Zeta23.Taper.Basic (1.9s)
+⚠ [8804/8827] Built Zeta23.PrimeSideA.EndsE1 (18s)
+warning: src/Zeta23/PrimeSideA/EndsE1.lean:326:41: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8805/8827] Built Zeta23.RvM.MainTerm (16s)
+✔ [8806/8827] Built Zeta23.PrimeSideA.EndsNu (10s)
+✔ [8807/8827] Built Zeta23.Taper.Strip (1.9s)
+✔ [8808/8827] Built Zeta23.RvM.Statement (1.9s)
+✔ [8809/8827] Built Zeta23.Taper.Norms (5.4s)
+✔ [8810/8827] Built Zeta23.PrimeSideA.EndsE2 (8.6s)
+✔ [8811/8827] Built Zeta23.Taper.Decay (6.6s)
+✔ [8812/8827] Built Zeta23.PrimeSideA.Ends (4.2s)
+✔ [8813/8827] Built Zeta23.GammaFacts.IntMu (57s)
+✔ [8814/8827] Built Zeta23.GammaFacts.Complete (1.6s)
+✔ [8815/8827] Built Zeta23.ThmE.IntMuChi (45s)
+ℹ [8816/8827] Built Zeta23.ThmE.GammaFactsChiProof (3.0s)
+info: src/Zeta23/ThmE/GammaFactsChiProof.lean:208:47: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/Zeta23/ThmE/GammaFactsChiProof.lean:272:17: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8817/8827] Built Zeta23.ThmE.FullLineChiProof (8.3s)
+⚠ [8818/8827] Built Zeta23.WeilEF.Effective (14s)
+warning: src/Zeta23/WeilEF/Effective.lean:624:30: This simp argument is unused:
+  Complex.div_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.neg_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Zeta23/WeilEF/Effective.lean:669:14: This simp argument is unused:
+  Complex.norm_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Zeta23/WeilEF/Effective.lean:717:23: Unused tactic linter: `first
+| assumption
+| positivity` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Zeta23/WeilEF/Effective.lean:759:23: Unused tactic linter: `first
+| assumption
+| positivity` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Zeta23/WeilEF/Effective.lean:717:23: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Zeta23/WeilEF/Effective.lean:759:23: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Zeta23/WeilEF/Effective.lean:912:17: Unused tactic linter: `linarith` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Zeta23/WeilEF/Effective.lean:912:17: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+✔ [8819/8827] Built Zeta23.ThmE.HorizontalChi (6.7s)
+⚠ [8820/8827] Built Zeta23.XiPrime.Seam (2.7s)
+warning: src/Zeta23/XiPrime/Seam.lean:172:8: `ENat.coe_toNat` has been deprecated: Use `ENat.natCast_toNat` instead
+✔ [8821/8827] Built Zeta23.ThmE.FullLineChiAssembly (2.9s)
+✔ [8822/8827] Built Zeta23.XiPrime.ExplicitFormula (1.8s)
+✔ [8823/8827] Built Zeta23.XiPrime.ExplicitFormula.ZeroFree (8.8s)
+✔ [8824/8827] Built Zeta23.ThmE.PrimeSideChi (116s)
+⚠ [8825/8827] Built Zeta23.ThmE.EFLitChi (5.1s)
+warning: src/Zeta23/ThmE/EFLitChi.lean:130:24: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8826/8827] Built Zeta23.ThmE.MainChi (4.4s)
+⚠ [8827/8827] Built GRHMiller.Ankeny (12s)
+warning: src/GRHMiller/Ankeny.lean:543:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/GRHMiller/Ankeny.lean:548:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/GRHMiller/Ankeny.lean:1083:4: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/GRHMiller/Ankeny.lean:1409:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/GRHMiller/Ankeny.lean:1409:8: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (8827 jobs).
+== gm_deps: exit 0, 304 s

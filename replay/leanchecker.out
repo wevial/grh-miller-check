@@ -1,0 +1,242 @@
+leanchecker on the build of MaxFeldman1/Deterministic-Primality-GRH at 06b967a (Lean v4.33.1),
+2026-12-16 UTC, on gembox.
+
+What it is. `leanchecker` ships with the Lean toolchain. For each module it is given, it loads the
+compiled file, loads that module's imports as they are, and sends the module's own declarations
+through Lean's kernel again. It is the same kernel that checked them at compile time, not a second
+implementation, and Mathlib's modules are loaded, not replayed (`leanchecker --fresh` replays a
+module together with everything it imports; it was not run). The last line of the tool's own
+description (src/lean/LeanChecker.lean in the toolchain):
+    This is not an external verifier, simply a tool to detect "environment hacking".
+What a pass adds to `#print axioms` is shown by the control in leanchecker_control.out.
+
+How it was run. In the sandbox of replay.sh (no network, a scratch directory for a home, cleared environment),
+each run in its own memory-capped scope with swap disallowed, with one thread (THREADS=1), under
+`stdbuf -oL -eL` because the tool's output is block-buffered otherwise. A target is a prefix:
+`DetPrimality.Miller` also replays `DetPrimality.Miller.Basic` and the rest.
+
+run  start UTC  cap  targets                                               modules  wall   CPU     peak  result
+1    06:01:29   12G  11 prefixes: all of it outside DetPrimality.Bach      72       26:22  25:55   7.4G  exit 0
+2    06:05:34   8G   DetPrimality.Bach but for one module, by name         102      13:30  13:27   4.8G  exit 0
+3    06:20:25   12G  DetPrimality.Bach.ConstPsiOneGrid2                    1        1:08   1:08    0.7G  exit 0
+
+Wall time is /usr/bin/time's; CPU time and memory peak are systemd's figures for the scope
+(`journalctl --user`). Runs 1 and 2 overlapped. Run 3's peak is small because the compiled Mathlib
+files that it maps were already in the page cache, charged to run 1's scope.
+
+72 + 102 + 1 = 175 modules, each once: every compiled module of the project that declares anything.
+The 176th, the root module `DetPrimality`, is 129 import lines and no declaration; it was not given
+as a target, since as a prefix it names every module. The six audit scripts have no compiled module.
+
+Earlier attempts, not shown. With 181 names, the six audit scripts among them, it stopped at once:
+"Could not find any oleans for: DetPrimality.Audit". With 175 names and three threads it ran for
+2 min 11 s without replaying a module, and I stopped it: the tool walks the whole search path once
+per target. Once the 11 prefixes reached it as a single argument, my quoting error. With the 11
+prefixes and three threads the scope was stopped by its 10 GB cap after 1 min 3 s; the process held
+10.2 GB.
+
+Below, the raw output of the three runs. The block that /usr/bin/time prints is cut to its command,
+wall-clock and exit-status lines, and a command line longer than 200 characters is cut there.
+
+====================================================================================================
+run 1
+====================================================================================================
+start 2026-12-16T06:01:29Z THREADS=1 MEM=12G leanchecker -v Statements DetPrimality.Barrier DetPrimality.Miller DetPrimality.TonelliShanks DetPrimality.Complexity DetPrimality.Characters DetPrimality.CompositeInterface DetPrimality.EndToEnd DetPrimality.GRHStatements DetPrimality.Interfaces DetPrimality.LogTwo 
+replaying DetPrimality.LogTwo
+replaying DetPrimality.Interfaces
+replaying DetPrimality.GRHStatements
+replaying DetPrimality.EndToEnd
+replaying DetPrimality.CompositeInterface
+replaying DetPrimality.Characters.Bridge
+replaying DetPrimality.Complexity.cx_Bits
+replaying DetPrimality.Complexity.cx_Main
+replaying DetPrimality.Complexity.kx_Karatsuba
+replaying DetPrimality.Complexity.cx_Fast
+replaying DetPrimality.Complexity.kx_Barrett
+replaying DetPrimality.Complexity.cx_MillerBits
+replaying DetPrimality.Complexity.kx_Main
+replaying DetPrimality.TonelliShanks.LLSSqrt
+replaying DetPrimality.TonelliShanks.Basic
+replaying DetPrimality.TonelliShanks.Examples
+replaying DetPrimality.Miller.LiarIndex
+replaying DetPrimality.Miller.Basic
+replaying DetPrimality.Miller.R12Miller
+replaying DetPrimality.Miller.LLSSmall
+replaying DetPrimality.Miller.LLSMiller
+replaying DetPrimality.Miller.Examples
+replaying DetPrimality.Miller.Composite
+replaying DetPrimality.Barrier.dual2_Run2
+replaying DetPrimality.Barrier.dual2_Run28
+replaying DetPrimality.Barrier.dual2_Run9
+replaying DetPrimality.Barrier.dual2_Run11
+replaying DetPrimality.Barrier.dual2_Run1
+replaying DetPrimality.Barrier.dual2_Run12
+replaying DetPrimality.Barrier.dual_Run5
+replaying DetPrimality.Barrier.dual_Run0
+replaying DetPrimality.Barrier.dual_Run3
+replaying DetPrimality.Barrier.dual2_Run10
+replaying DetPrimality.Barrier.dual_Main
+replaying DetPrimality.Barrier.dual_Run1
+replaying DetPrimality.Barrier.dual2_Run19
+replaying DetPrimality.Barrier.dual2_Run3
+replaying DetPrimality.Barrier.dual2_Run4
+replaying DetPrimality.Barrier.dual2_Data
+replaying DetPrimality.Barrier.dual2_Main
+replaying DetPrimality.Barrier.dual2_Run23
+replaying DetPrimality.Barrier.dual_Run2
+replaying DetPrimality.Barrier.dual2_Run21
+replaying DetPrimality.Barrier.dual2_Run5
+replaying DetPrimality.Barrier.dual2_Run25
+replaying DetPrimality.Barrier.dual_Run4
+replaying DetPrimality.Barrier.dual2_Run7
+replaying DetPrimality.Barrier.dual2_Run13
+replaying DetPrimality.Barrier.dual_Data
+replaying DetPrimality.Barrier.dual2_Run15
+replaying DetPrimality.Barrier.dual2_Run14
+replaying DetPrimality.Barrier.dual2_Run22
+replaying DetPrimality.Barrier.dual2_Run18
+replaying DetPrimality.Barrier.dual_Run6
+replaying DetPrimality.Barrier.dual2_Run16
+replaying DetPrimality.Barrier.dual_Cert
+replaying DetPrimality.Barrier.dual2_Run8
+replaying DetPrimality.Barrier.dual2_RunAll
+replaying DetPrimality.Barrier.dual2_Run29
+replaying DetPrimality.Barrier.dual_Coeff
+replaying DetPrimality.Barrier.dual2_Run24
+replaying DetPrimality.Barrier.dual_Run7
+replaying DetPrimality.Barrier.dual2_Run26
+replaying DetPrimality.Barrier.dual2_Run17
+replaying DetPrimality.Barrier.Nehari
+replaying DetPrimality.Barrier.dual_Duality
+replaying DetPrimality.Barrier.dual2_Run0
+replaying DetPrimality.Barrier.dual2_Run6
+replaying DetPrimality.Barrier.dual2_Run27
+replaying DetPrimality.Barrier.dual2_Run20
+replaying DetPrimality.Barrier.dual_RunAll
+replaying Statements
+	Command being timed: "./replay.sh sh stdbuf -oL -eL lake env leanchecker -v Statements DetPrimality.Barrier DetPrimality.Miller DetPrimality.TonelliShanks DetPrimality.Complexity DetPrimality.Charact [...]
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 26:22.09
+	Exit status: 0
+exit 0
+end 2026-12-16T06:27:51Z
+====================================================================================================
+run 2
+====================================================================================================
+start 2026-12-16T06:05:34Z THREADS=1 MEM=8G leanchecker -v on the 102 modules of DetPrimality.Bach other than ConstPsiOneGrid2
+replaying DetPrimality.Bach.ZeroSumGain
+replaying DetPrimality.Bach.ZeroCount
+replaying DetPrimality.Bach.SharpZeroSum
+replaying DetPrimality.Bach.SharpExplicit
+replaying DetPrimality.Bach.R14Zeta
+replaying DetPrimality.Bach.R14ZeroPow
+replaying DetPrimality.Bach.R14Defs
+replaying DetPrimality.Bach.R14ChiPerron
+replaying DetPrimality.Bach.R14Chi
+replaying DetPrimality.Bach.R14CertGen
+replaying DetPrimality.Bach.R14CertB3p3m39
+replaying DetPrimality.Bach.R14CertB3p3m33
+replaying DetPrimality.Bach.R14CertB3Num
+replaying DetPrimality.Bach.R14CertB3m24
+replaying DetPrimality.Bach.R14CertB3m19
+replaying DetPrimality.Bach.R14CertB1
+replaying DetPrimality.Bach.R14AsmSum
+replaying DetPrimality.Bach.R14AsmChi
+replaying DetPrimality.Bach.R14Asm
+replaying DetPrimality.Bach.R13Zeta
+replaying DetPrimality.Bach.R13ZeroPow
+replaying DetPrimality.Bach.R13Defs
+replaying DetPrimality.Bach.R13Chi
+replaying DetPrimality.Bach.R13CertGen
+replaying DetPrimality.Bach.R13CertB
+replaying DetPrimality.Bach.R13AsmSum
+replaying DetPrimality.Bach.R13AsmChi
+replaying DetPrimality.Bach.R13Asm
+replaying DetPrimality.Bach.R12M4Real
+replaying DetPrimality.Bach.R12M4Core
+replaying DetPrimality.Bach.R12M4Char
+replaying DetPrimality.Bach.R12M4
+replaying DetPrimality.Bach.R11ZetaXSums
+replaying DetPrimality.Bach.R11ZetaXPerron
+replaying DetPrimality.Bach.R11ZetaXNum
+replaying DetPrimality.Bach.R11ZetaXFormula
+replaying DetPrimality.Bach.R11ZetaX
+replaying DetPrimality.Bach.R11ZeroSumTele
+replaying DetPrimality.Bach.R11ZeroSumSeries
+replaying DetPrimality.Bach.R11ZeroSumNum
+replaying DetPrimality.Bach.R11ZeroSumHad
+replaying DetPrimality.Bach.R11ZeroSumGamma
+replaying DetPrimality.Bach.R11ZeroSum
+replaying DetPrimality.Bach.R11TailSharp
+replaying DetPrimality.Bach.R11Tail
+replaying DetPrimality.Bach.R11Defs
+replaying DetPrimality.Bach.R11ChiPerron
+replaying DetPrimality.Bach.R11ChiMain
+replaying DetPrimality.Bach.R11ChiFormula
+replaying DetPrimality.Bach.R11ChiF
+replaying DetPrimality.Bach.R11ChiDeriv
+replaying DetPrimality.Bach.R11ChiDefs
+replaying DetPrimality.Bach.R11ChiBound
+replaying DetPrimality.Bach.R11AsmReal
+replaying DetPrimality.Bach.R11AsmCore
+replaying DetPrimality.Bach.R11Asm
+replaying DetPrimality.Bach.Numerics
+replaying DetPrimality.Bach.LLSZetaLower
+replaying DetPrimality.Bach.LLSZetaConst
+replaying DetPrimality.Bach.LLSZeta
+replaying DetPrimality.Bach.LLSPrime
+replaying DetPrimality.Bach.LLSPerronZeros
+replaying DetPrimality.Bach.LLSPerronMain
+replaying DetPrimality.Bach.LLSPerronGamma
+replaying DetPrimality.Bach.LLSPerron
+replaying DetPrimality.Bach.LLSGainPerron
+replaying DetPrimality.Bach.LLSGain
+replaying DetPrimality.Bach.LLSElem
+replaying DetPrimality.Bach.LLSDefs
+replaying DetPrimality.Bach.LLSAssembly
+replaying DetPrimality.Bach.Handoffs
+replaying DetPrimality.Bach.HadamardL
+replaying DetPrimality.Bach.HadamardGeneral
+replaying DetPrimality.Bach.Growth
+replaying DetPrimality.Bach.ExplicitZeros
+replaying DetPrimality.Bach.ExplicitWeight
+replaying DetPrimality.Bach.ExplicitPerronLog
+replaying DetPrimality.Bach.ExplicitPerron
+replaying DetPrimality.Bach.ExplicitMain
+replaying DetPrimality.Bach.ExplicitKernel
+replaying DetPrimality.Bach.ExplicitGamma
+replaying DetPrimality.Bach.ExplicitFormula
+replaying DetPrimality.Bach.ExplicitDigamma
+replaying DetPrimality.Bach.ConstPsiTheta
+replaying DetPrimality.Bach.ConstPsiOneSharp
+replaying DetPrimality.Bach.ConstPsiOneGrid
+replaying DetPrimality.Bach.ConstPsiOne
+replaying DetPrimality.Bach.ConstNoncoprimeOmega
+replaying DetPrimality.Bach.ConstNoncoprime
+replaying DetPrimality.Bach.ConstantTwo
+replaying DetPrimality.Bach.ConstantThree
+replaying DetPrimality.Bach.ConstantMid
+replaying DetPrimality.Bach.ConstantLow
+replaying DetPrimality.Bach.ConstantComposite
+replaying DetPrimality.Bach.Constant46
+replaying DetPrimality.Bach.Constant28
+replaying DetPrimality.Bach.Constant22
+replaying DetPrimality.Bach.Constant
+replaying DetPrimality.Bach.CompositeReduction
+replaying DetPrimality.Bach.ChebyshevThirty
+replaying DetPrimality.Bach.Blueprint
+replaying DetPrimality.Bach.Assembly
+	Command being timed: "./replay.sh sh stdbuf -oL -eL lake env leanchecker -v DetPrimality.Bach.Assembly DetPrimality.Bach.Blueprint DetPrimality.Bach.ChebyshevThirty DetPrimality.Bach.CompositeReducti [...]
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 13:30.29
+	Exit status: 0
+exit 0
+end 2026-12-16T06:19:05Z
+====================================================================================================
+run 3
+====================================================================================================
+start 2026-12-16T06:20:25Z THREADS=1 MEM=12G leanchecker -v DetPrimality.Bach.ConstPsiOneGrid2
+replaying DetPrimality.Bach.ConstPsiOneGrid2
+	Command being timed: "./replay.sh sh stdbuf -oL -eL lake env leanchecker -v DetPrimality.Bach.ConstPsiOneGrid2"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08.39
+	Exit status: 0
+exit 0
+end 2026-12-16T06:21:34Z

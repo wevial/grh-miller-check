@@ -1,0 +1,8 @@
+== sha_packed: start 2026-12-18T01:21:10Z: sh -c head -2 /work/home/x/expected.sha256 | sha256sum -c -; stat -c '%n %s bytes' solution.ndjson.zst challenge.ndjson.zst; grep -e ' solution.ndjson.zst' -e ' challenge.ndjson.zst' SHA256SUMS
+solution.ndjson.zst: OK
+challenge.ndjson.zst: OK
+solution.ndjson.zst 7699933588 bytes
+challenge.ndjson.zst 46881299 bytes
+61a8938ad5f5e57397c1c0e3b954916af546d9004ade01c3555744a681b05381  solution.ndjson.zst
+c24ef99dab3556a52c7fb886e03cf22a242f3b96f82ae4cc40539e5d2f678ac6  challenge.ndjson.zst
+== sha_packed: exit 0, 22 s, largest process 0.0 GB

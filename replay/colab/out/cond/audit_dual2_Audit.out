@@ -1,0 +1,6 @@
+== audit_dual2_Audit: start 2026-12-17T23:50:17Z: lake env lean DetPrimality/Barrier/dual2_Audit.lean
+'DetPrimality.Barrier.dual2Fn_fourier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.dual2_EP1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.dual2_C_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetPrimality.Barrier.dual2_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+== audit_dual2_Audit: exit 0, 5 s, largest process 6.4 GB

@@ -1,0 +1,4 @@
+== stub_leanchecker_tests: start 2026-12-18T01:35:25Z: sh -c cd /work/home/x/b2 && LEAN_PATH='/work/home/x/stub:/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib/lean:/work/rh/.lake/packages/L
+replaying UCheck
+replaying GRHBridge
+== stub_leanchecker_tests: exit 0, 122 s, largest process 7.4 GB

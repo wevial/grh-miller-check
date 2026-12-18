@@ -1,0 +1,9 @@
+start 2026-12-16T07:07:08Z exports of the project's own audit lists (lean4export 15f6055, sandbox, network off)
+== lean4export DetPrimality Check -- 130 names (audit)
+exit 0
+export: 997525343 bytes, 18486196 lines
+== lean4export DetPrimality Check -- 5 names (sorry)
+exit 0
+export: 487629746 bytes, 9051345 lines
+wall 1:22.17
+end 2026-12-16T07:08:30Z

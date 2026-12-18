@@ -1,0 +1,3 @@
+== ucheck: start 2026-12-18T01:06:23Z: sh -c cd /work/home/x && LEAN_PATH='/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib/lean:/work/rh/.lake/packages/LeanSearchClient/.lake
+UCheck.lean:1:0: error: failed to read file '/work/rh/.lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BaseFrameIntegralGramMatrix.olean'
+== ucheck: exit 1, 6 s, largest process 2.6 GB

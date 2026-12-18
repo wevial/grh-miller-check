@@ -1,0 +1,24 @@
+== show_challenge_tests: start 2026-12-18T01:51:31Z: python3 -I /content/k/export_show.py challenge_tests.ndjson Or And Add.rec Nat.pow.match_1 Int.natAbs DirichletLZerosOnLine Preorder Dvd Nat.zero_lt_of_ne_zero
+Traceback (most recent call last):
+  File "/content/k/export_show.py", line 97, in <module>
+    main(sys.argv[1], set(sys.argv[2:]))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/k/export_show.py", line 90, in main
+    print(f"{kind} {n} : {show(d['type'])[:4000]}")
+                          ~~~~^^^^^^^^^^^
+  File "/content/k/export_show.py", line 58, in show
+    r = json.loads(terms[i])
+                   ~~~~~^^^
+KeyError: 38
+== show_challenge_tests: exit 1, 75 s, largest process 0.3 GB
+== show_challenge_tests: start 2026-12-18T01:57:33Z: python3 -I /content/k/export_show.py challenge_tests.ndjson Or And Add.rec Nat.pow.match_1 Int.natAbs DirichletLZerosOnLine Preorder Dvd Nat.zero_lt_of_ne_zero
+types And : (Π [a:default] Sort(0) (Π [b:default] Sort(0) Sort(0)))
+types Dvd : (Π [α:default] Sort((succ u_1)) Sort((succ u_1)))
+recs Add.rec : (Π [α:implicit] Sort((succ u)) (Π [motive:implicit] (Π [t:default] (Add.{u} #0) Sort(u_1)) (Π [mk:default] (Π [add:default] (Π [a._@._internal._hyg.0:default] #1 (Π [x._@.Init.Prelude.3636866298._hygCtx._hyg.5:default] #2 #3)) (#1 ((Add.mk.{u} #2) #0))) (Π [t:default] (Add.{u} #2) (#2 #0)))))
+def Nat.pow.match_1 : (Π [motive:default] (Π [x._@.Init.Prelude.427477602._hygCtx.10.Init.Prelude.427477602._hygCtx._hyg.21:default] Nat Sort(u_1)) (Π [x._@.Init.Prelude.427477602._hygCtx.10.Init.Prelude.427477602._hygCtx._hyg.21:default] Nat (Π [h_1:default] (Π [_:default] Unit (#2 (((OfNat.ofNat.{0} Nat) {"natVal": "0"}) (instOfNatNat {"natVal": "0"})))) (Π [succ:default] (Π [n:default] Nat (#3 (Nat.succ #0))) (#3 #2)))))
+types Preorder : (Π [α:default] Sort((succ u_2)) Sort((succ u_2)))
+def Int.natAbs : (Π [m:default] Int Nat)
+types Or : (Π [a:default] Sort(0) (Π [b:default] Sort(0) Sort(0)))
+def DirichletLZerosOnLine : Sort(0)
+thm Nat.zero_lt_of_ne_zero : (Π [a:implicit] Nat (Π [h:default] (((Ne.{(succ 0)} Nat) #0) (((OfNat.ofNat.{0} Nat) {"natVal": "0"}) (instOfNatNat {"natVal": "0"}))) ((((LT.lt.{0} Nat) instLTNat) (((OfNat.ofNat.{0} Nat) {"natVal": "0"}) (instOfNatNat {"natVal": "0"}))) #1)))
+== show_challenge_tests: exit 0, 172 s, largest process 2.6 GB

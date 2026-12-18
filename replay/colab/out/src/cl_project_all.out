@@ -1,0 +1,36 @@
+== cl_project_all: start 2026-12-18T00:40:01Z: /work/cl/master/.lake/build/bin/con-leche --jobs=24 --progress=10% --olean --search-path=/work/repo/lean/.lake/packages/Cli/.lake/build/lib/lean:/work/repo/lean/.lake/packages/batteries/.lake/build/lib/lean:/work/repo/lean/.lake/packages/Qq/.lake/build/lib/lean:/work/repo/lean/.lake/packages/aesop/.lake/build/lib/lean:/work/repo/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/repo/lean
+con-leche: reading DetPrimality
+con-leche: read: tracing the import closure t=0.0s RSS=0.01G
+con-leche: read: loading 10674 modules t=1.7s RSS=0.02G
+con-leche: read: loaded 1068 modules (10%), 109185 constants t=2.2s RSS=1.14G
+con-leche: read: loaded 2135 modules (20%), 198665 constants t=2.4s RSS=1.16G
+con-leche: read: loaded 3203 modules (30%), 300857 constants t=2.8s RSS=1.37G
+con-leche: read: loaded 4270 modules (40%), 400198 constants t=3.3s RSS=1.73G
+con-leche: read: loaded 5337 modules (50%), 474529 constants t=3.7s RSS=2.03G
+con-leche: read: loaded 6405 modules (60%), 555090 constants t=4.3s RSS=2.33G
+con-leche: read: loaded 7472 modules (70%), 619519 constants t=4.8s RSS=2.61G
+con-leche: read: loaded 8540 modules (80%), 675022 constants t=5.2s RSS=2.68G
+con-leche: read: loaded 9607 modules (90%), 728543 constants t=5.6s RSS=2.88G
+con-leche: read: loaded 10674 modules (100%), 783371 constants t=6.9s RSS=3.62G
+con-leche: read: merging the constants of 10674 modules t=6.9s RSS=3.62G
+con-leche: read: checking the blocks of 782361 constants t=7.2s RSS=3.49G
+con-leche: read: emitting records from 782361 constants t=7.4s RSS=2.86G
+con-leche: parse done: 761387 fold records — the file's 761387, 0 built-in prelude records synthesised t=13.0s (parse 13.0s)
+con-leche: checking: 761387 declarations on 24 workers t=13.7s
+con-leche: check 76139 (10%) t=18.8s busy=23/24
+con-leche: check 152278 (20%) t=20.9s busy=23/24
+con-leche: check 228417 (30%) t=23.2s busy=23/24
+con-leche: check 304555 (40%) t=27.4s busy=23/24
+con-leche: check 380694 (50%) t=35.5s busy=23/24
+con-leche: check 456833 (60%) t=44.0s busy=23/24
+con-leche: check 532971 (70%) t=52.6s busy=23/24
+con-leche: check 609110 (80%) t=65.3s busy=23/24
+con-leche: check 685249 (90%) t=74.4s busy=23/24
+con-leche: check failed at fold position 750261 t=84.9s (check 71.9s)
+con-leche: done: parse 13.0s, check 71.9s, 24 workers t=84.9s
+con-leche: stats: phases: parse 13.0s (index 1.5s), check 71.9s
+con-leche: stats: check pool: 71.160s wall, 24 workers, 750269 records, busy 1702.447s (99.6%); tail 0.086s after the last start, 23 busy then, 0.268s worker-time in it (12.9%)
+con-leche: stats: slowest checks: 1.447s def QuadraticModuleCat.instMonoidalCategoryStruct (#699552); 1.329s theorem QuadraticModuleCat.hom_hom_associator (#699554); 1.316s theorem QuadraticModuleCat.hom_inv_associator (#699558); 1.284s def QuadraticForm.tensorAssoc (#699526); 1.154s theorem alternatingGroup.normalClosure_swap_mul_swap_five (#694894)
+con-leche: stats: peak RSS 4.33 GiB
+con-leche: not implemented yet: use of the sorryAx axiom in value of DetPrimality.Bach.summable_zeroOrd_div_normSq [at theorem DetPrimality.Bach.summable_zeroOrd_div_normSq, fold position 750261] (--verified) t=84.9s
+== cl_project_all: exit 2, 85 s, largest process 4.3 GB

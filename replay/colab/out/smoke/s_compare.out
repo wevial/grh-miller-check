@@ -1,0 +1,5 @@
+== s_compare: start 2026-12-17T23:16:29Z: lean --run /content/k/CompareOleans.lean /opt/lean/lib/lean /opt/lean/lib/lean /work/home/x/list.txt
+modules compared: 30; constants compared: 3082
+constants equal up to bound-variable names and binder annotations, but not letter for letter: 0
+modules that differ: 0
+== s_compare: exit 0, 3 s, largest process 1.6 GB

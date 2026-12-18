@@ -1,0 +1,7 @@
+rh at f28a764e76a18f68680446bf09682c24d1a8b5c4; detprim at 06b967aa93bd631fcca4d02b411e4459b2375a16
+restart with THREADS=4 MEM=12G at 2026-12-18T03:13:36Z (the first build_intree was stopped by me to give it more threads)
+bridge step stopped by me at 2026-12-18T04:21:42Z after 35 minutes and 347 GB of reads (323 GiB), before its first axiom report: GRHBridge.lean asks for twelve, and each walks every proof term of the proof of GRH (94 GB on a 27 GB machine)
+chain exit 0 at 2026-12-18T05:03:35Z
+gm at e3e573a104d39b2f211a68dd5f1b64829942fa6b; z23 at 16a5ce41304fcdaea4e0be7c132e1c361dc26da5
+chain exit 0 at 2026-12-18T07:01:46Z
+gm chain: Lean on DirectGm.lean with the real Main, exit 0 after 5084 s (the same step for Direct.lean took 2409 s); 1,444,405,312 512-byte blocks read. Why it took twice as long was not looked into.

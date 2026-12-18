@@ -1,0 +1,8 @@
+2026-12-17T22:40:47Z start at commit 8ee74cc2, load 3.33 4.99 4.04
+2026-12-17T22:41:43Z test_miller_grh exit 0 in 56 s
+2026-12-17T22:42:12Z cross_check exit 0 in 29 s
+2026-12-17T22:43:05Z lenstra_table exit 0 in 53 s
+2026-12-17T22:43:06Z compare_lean exit 0 in 1 s
+2026-12-17T22:48:59Z measure exit 0 in 353 s
+2026-12-17T23:08:54Z compare_flint exit 0 in 1195 s
+2026-12-17T23:08:54Z done, load 2.97 4.47 4.83

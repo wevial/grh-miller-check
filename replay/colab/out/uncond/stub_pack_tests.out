@@ -1,0 +1,4 @@
+== stub_pack_tests: start 2026-12-18T01:47:39Z: sh -c xz -T8 -3 -c /work/home/x/b2/challenge_tests.ndjson > /work/out/challenge_tests.ndjson.xz.part && mv /work/out/challenge_tests.ndjson.xz.part /work/out/challenge_tests.ndjson.xz && ls -l /work/out/challenge_tests.ndjson.xz && sha256sum /work/out/challenge_tests.ndjson.xz
+-rw-r--r-- 1 nobody nogroup 111179640 Dec 18 01:48 /work/out/challenge_tests.ndjson.xz
+d49d7f2cc8753e29fbb119457583d080940fa5bf3748d8d42e896108278a3d51  /work/out/challenge_tests.ndjson.xz
+== stub_pack_tests: exit 0, 71 s, largest process 0.4 GB

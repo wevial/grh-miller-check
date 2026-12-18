@@ -1,0 +1,3 @@
+== cmp_bytes_Cli: start 2026-12-18T00:13:02Z: python3 -I /content/k/cmp_bytes.py /work/ref/Cli/lib/lean .lake/packages/Cli/.lake/build/lib/lean /work/out/differ_Cli.txt
+modules with a .olean part that differs: 0; compiled here with no .olean in the cache: 0
+== cmp_bytes_Cli: exit 0, 0 s, largest process 0.0 GB

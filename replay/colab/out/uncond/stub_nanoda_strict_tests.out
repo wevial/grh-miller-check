@@ -1,0 +1,5 @@
+== stub_nanoda_strict_tests: start 2026-12-18T01:39:31Z: /work/home/nanoda_bin /work/home/x/b2/challenge_tests.strict.cfg.json
+Error: export file declares unpermitted axiom "LFunction_eq_zero_re"
+
+run with `-h` or `--help` for help
+== stub_nanoda_strict_tests: exit 1, 16 s, largest process 0.6 GB

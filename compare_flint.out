@@ -1,0 +1,18 @@
+python-flint 0.9.0, FLINT 3.6.0, GMP 6.3.0, Python 3.14.4; one core
+ bits  prime                               FLINT is_prime  Baillie-PSW    bases           Miller, lls, GMP  Miller / FLINT
+   64  published (vectors.py)                      0.5 us       0.5 us      297        468.5 us (measured)         1038.90
+   64  random 1: 0xab89cf6a1f...1f6ab2df           0.4 us       0.4 us      294        354.0 us (measured)          842.81
+   64  random 2: 0xdb1d4da488...88cba0df           0.4 us       0.4 us      297        360.1 us (measured)          835.57
+   64  random 3: 0xa9108803f7...f7466a8b           0.4 us       0.4 us      294        354.4 us (measured)          864.47
+  256  published (vectors.py)                    15.39 ms      28.2 us    3,388        26.30 ms (measured)            1.71
+  256  random 1: 0x9702a61177...2bbc0eef         15.47 ms      28.6 us    3,373        24.27 ms (measured)            1.57
+  256  random 2: 0x8b7faca2b6...19875e3b         17.90 ms      28.2 us    3,372        23.84 ms (measured)            1.33
+  256  random 3: 0xec3634de22...95064309         19.58 ms      27.5 us    3,385        29.44 ms (measured)            1.50
+ 1024  published (vectors.py)                      1.26 s     806.9 us   41,816         10.53 s (measured)            8.34
+ 1024  random 1: 0xedbfa4a066...59daee1f           1.28 s     812.3 us   41,808         10.48 s (measured)            8.21
+ 1024  random 2: 0x96829eaad6...adc3f747           1.25 s     816.4 us   41,760         10.40 s (measured)            8.31
+ 1024  random 3: 0xb6433e589b...80f6c7b5           1.30 s     838.6 us   41,779         10.52 s (measured)            8.11
+ 4096  published (vectors.py)                    4.39 min     38.60 ms  543,589      126.72 min  (extrap.)           28.87
+ 4096  random 1: 0xc9a654663a...86e16817         4.38 min     38.40 ms  543,509      128.52 min  (extrap.)           29.35
+ 4096  random 2: 0xb203b1a2a3...2d91dead         4.40 min     38.54 ms  543,465      125.96 min  (extrap.)           28.65
+ 4096  random 3: 0xc3a3563ef1...42074afb         4.38 min     38.77 ms  543,494      127.95 min  (extrap.)           29.20

@@ -1,0 +1,15 @@
+== stub_bridge: start 2026-12-18T01:34:50Z: sh -c cd /work/home/x/b2 && sha256sum GRHBridge.lean && LEAN_PATH='/work/home/x/stub:/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib/le
+bd4a67309949669cf5c7f4b63c87983bb1ff9a438d3dc4cdc8cc49af9b6d7cac  GRHBridge.lean
+'millerDet_correct' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'millerDetBits_correct' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'sqrtModDet_correct' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'sqrtModDet_isSome_iff' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'charBound_table' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'charBound_eventually' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'subgroupBound_eventually' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'millerDet_70_correct' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'millerDetBest_correct' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'charBound_record' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'charBound_record076' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'charBound_record_tight' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+== stub_bridge: exit 0, 24 s, largest process 6.6 GB

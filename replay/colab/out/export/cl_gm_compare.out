@@ -1,0 +1,41 @@
+== cl_gm_compare: start 2026-12-18T03:21:23Z: /work/cl/compare/.lake/build/bin/con-leche --jobs=12 --progress=5% --compare challenge_gm.ndjson solution.ndjson
+con-leche: reading challenge_gm.ndjson
+con-leche: reading solution.ndjson
+con-leche: checking: 1468418 declarations on 12 workers t=382.8s
+con-leche: check 73421 (5%) t=394.2s busy=11/12
+con-leche: check 146842 (10%) t=426.2s busy=11/12
+con-leche: check 220263 (15%) t=487.1s busy=11/12
+con-leche: check 293684 (20%) t=588.2s busy=11/12
+con-leche: check 367105 (25%) t=694.1s busy=11/12
+con-leche: check 440526 (30%) t=781.7s busy=11/12
+con-leche: check 513947 (35%) t=951.5s busy=11/12
+con-leche: check 587368 (40%) t=1083.4s busy=11/12, oldest theorem GlobalTheory.PrimeRecip.table_ok._proof_1_1 (#570391) 30.325s
+con-leche: check 660789 (45%) t=1223.4s busy=11/12
+con-leche: check 734209 (50%) t=1304.3s busy=11/12
+con-leche: check 807630 (55%) t=1425.0s busy=11/12
+con-leche: check 881051 (60%) t=1608.5s busy=11/12
+con-leche: check 954472 (65%) t=1714.8s busy=11/12
+con-leche: check 1027893 (70%) t=1804.6s busy=11/12
+con-leche: check 1101314 (75%) t=1901.0s busy=11/12
+con-leche: check 1174735 (80%) t=2011.9s busy=11/12
+con-leche: check 1248156 (85%) t=2186.0s busy=11/12
+con-leche: check 1321577 (90%) t=2283.8s busy=11/12
+con-leche: check 1394998 (95%) t=2380.8s busy=11/12
+con-leche: check 1468418 (100%) t=2505.3s busy=0/12
+con-leche: check done: 1468418 declarations t=2505.5s (check 2122.7s)
+con-leche: done: parse 382.8s, check 2122.7s, 12 workers t=2505.5s
+con-leche: stats: phases: parse 382.8s (index 4.8s), check 2122.7s
+con-leche: stats: check pool: 2122.750s wall, 12 workers, 1468418 records, busy 25461.778s (99.9%); tail 0.403s after the last start, 12 busy then, 0.817s worker-time in it (16.8%)
+con-leche: stats: slowest checks: 90.769s theorem GlobalTheory.HeightCounting.SideCopy.LamCopy.lam_copy (#829554); 71.858s theorem PI.PC.loop_run._proof_1_1 (#571290); 67.189s theorem GlobalTheory.HeightCounting.SideCopy.sigSpan_copy (#829660); 45.773s theorem Formalism.IrreducibleCountingLemmas.GaloisIrreducibility.PrimeCountingLemmas.factorial_ladder_one_forty_one._proof_1_1 (#226690); 37.023s theorem GlobalTheory.Poinc.TestAtPt.exists_uTest_isBC (#1209894)
+con-leche: stats: peak RSS 44.17 GiB
+con-leche: checking: 108119 declarations on 12 workers t=2515.3s
+con-leche: check 5406 (5%) t=2515.6s busy=11/12
+con-leche: check 10812 (10%) t=2515.9s busy=11/12
+con-leche: check 16218 (15%) t=2516.3s busy=10/12
+con-leche: check 21624 (20%) t=2516.7s busy=11/12
+con-leche: check 27030 (25%) t=2517.2s busy=11/12
+con-leche: check 32436 (30%) t=2517.7s busy=11/12
+con-leche: check 37842 (35%) t=2518.5s busy=11/12
+con-leche: check 43248 (40%) t=2519.4s busy=11/12
+con-leche: check 48654 (45%) t=2520.3s busy=11/12
+== cl_gm_compare: exit -9, 2553 s, largest process 50.5 GB

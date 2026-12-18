@@ -1,0 +1,2 @@
+== fresh: start 2026-12-18T02:59:59Z: stdbuf -oL -eL lake env leanchecker --fresh -v DetPrimality
+replaying DetPrimality with --fresh

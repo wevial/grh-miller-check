@@ -1,0 +1,62 @@
+1. axioms
+  ok    replay_bound: [propext, Classical.choice, Quot.sound]
+  ok    replay_bound_ge: [propext, Classical.choice, Quot.sound]
+  ok    replay_bases: [propext, Classical.choice, Quot.sound]
+  ok    replay_sprp: [propext, Classical.choice, Quot.sound]
+  ok    replay_miller_one: [propext, Classical.choice, Quot.sound]
+  ok    replay_miller_70: [propext, Classical.choice, Quot.sound]
+  ok    replay_miller_65: [propext, Classical.choice, Quot.sound]
+  ok    DetPrimality.millerDetBest_correct_of_GRH: [propext, Classical.choice, Quot.sound]
+  ok    DetPrimality.charBound_table_of_GRH: [propext, Classical.choice, Quot.sound]
+  ok    DetPrimality.charBound_record_tight_of_GRH: [propext, Classical.choice, Quot.sound]
+  ok    DetPrimality.subgroupBound_table_of_GRH: [propext, Classical.choice, Quot.sound]
+  ok    DetPrimality.subgroupBound_eventually_of_GRH: [propext, Classical.choice, Quot.sound]
+  ok    control DetPrimality.Bach.grh_implies_bach: [propext, sorryAx, Classical.choice, Quot.sound]
+  ok    six #eval results found (6)
+2. against Mathlib's Nat.Prime
+  ok    millerDet 1 n differs from Nat.Prime for n < 3000 at: []
+  ok    millerDet (7/10) n differs from Nat.Prime for n < 20000 at: []
+3. the limit
+  ok    64 bits: Lean 1968 and 1378, exact 1968 and 1378
+  ok    256 bits: Lean 31488 and 22041, exact 31488 and 22041
+  ok    1024 bits: Lean 503793 and 352655, exact 503793 and 352655
+  ok    4096 bits: Lean 8060681 and 5642477, exact 8060681 and 5642477
+  ok    bases for a 64-bit input: 1966
+4. verdicts
+  ok    9: Lean False and False, miller_grh False
+  ok    15: Lean False and False, miller_grh False
+  ok    25: Lean False and False, miller_grh False
+  ok    49: Lean False and False, miller_grh False
+  ok    561: Lean False and False, miller_grh False
+  ok    1105: Lean False and False, miller_grh False
+  ok    2047: Lean False and False, miller_grh False
+  ok    41041: Lean False and False, miller_grh False
+  ok    3215031751: Lean False and False, miller_grh False
+  ok    341550071728321: Lean False and False, miller_grh False
+  ok    3825123056546413051: Lean False and False, miller_grh False
+  ok    318665857834031151167461: Lean False and False, miller_grh False
+  ok    2305843009213693953: Lean False and False, miller_grh False
+  ok    18446744073709551559: Lean False and False, miller_grh False
+  ok    2: Lean True and True, miller_grh True
+  ok    3: Lean True and True, miller_grh True
+  ok    5: Lean True and True, miller_grh True
+  ok    7: Lean True and True, miller_grh True
+  ok    1000003: Lean True and True, miller_grh True
+  ok    1000000007: Lean True and True, miller_grh True
+  ok    2305843009213693951: Lean True and True, miller_grh True
+  ok    18446744073709551557: Lean True and True, miller_grh True
+  ok    618970019642690137449562111: Lean True and True, miller_grh True
+  ok    170141183460469231731687303715884105727: Lean True and True, miller_grh True
+  ok    the first list is all composite and the second all prime
+5. the Lean limit is never below this folder's
+  ok    64 bits: Lean 1968, this folder 1967
+  ok    256 bits: Lean 31488, this folder 31486
+  ok    1024 bits: Lean 503793, this folder 503791
+  ok    4096 bits: Lean 8060681, this folder 8060663
+The Lean program's loop against the `lls` rule of this folder, at n = 2^bits - 1:
+  bits   Lean limit   integer bases   (ln n)^2 floor   prime bases   ratio
+    64        1,968           1,966            1,967           297     6.6
+   256       31,488          31,486           31,486         3,388     9.3
+  1024      503,793         503,791          503,791        41,816    12.0
+  4096    8,060,681       8,060,679        8,060,663       543,589    14.8
+all agree

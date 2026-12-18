@@ -1,0 +1,15 @@
+{
+ "use_stdin": false,
+ "export_file_path": "/work/home/x/sorry.export",
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ],
+ "unpermitted_axiom_hard_error": true,
+ "nat_extension": true,
+ "string_extension": true,
+ "pp_declars": [],
+ "pp_to_stdout": true,
+ "print_success_message": true
+}

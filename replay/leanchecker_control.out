@@ -1,0 +1,20 @@
+start 2026-12-16T06:51:02Z control for leanchecker (Lean v4.33.1 toolchain, in the sandbox, network off)
+== lean -o CtlBad.olean CtlBad.lean
+'ctl_false' does not depend on any axioms
+exit 0
+== lean -o CtlGood.olean CtlGood.lean
+'ctl_true' does not depend on any axioms
+exit 0
+== leanchecker -v CtlGood
+replaying CtlGood
+exit 0
+== leanchecker -v CtlBad
+leanchecker found a problem in CtlBad
+replaying CtlBad
+uncaught exception: while replaying declaration 'ctl_false':
+(kernel) declaration type mismatch, 'ctl_false' has type
+  True
+but it is expected to have type
+  False
+exit 1
+end 2026-12-16T06:51:05Z

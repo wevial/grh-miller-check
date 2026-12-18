@@ -1,0 +1,4 @@
+== env_export: start 2026-12-18T01:58:32Z: sh -c cd /work/home/x && LEAN_PATH='/work/repo/lean/.lake/packages/Cli/.lake/build/lib/lean:/work/repo/lean/.lake/packages/batteries/.lake/build/lib/lean:/work/repo/lean/.lake/packages/Qq/.lake/build/lib/lean:/work/repo/lean/.lake/packages/aesop/.lake/build/lib/lean:/work/repo/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/repo/lean/.lake/packages/importGraph/.lake/build/lib/lean:/wor
+1f09e8f118e9a1f29fa20260376d3dd202a090d02ca5344f75cfa67a8ba43c86  env.export
+6782788518 bytes
+== env_export: exit 0, 1241 s, largest process 15.1 GB

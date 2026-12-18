@@ -1,0 +1,41 @@
+== allnames: start 2026-12-18T01:19:42Z: sh -c cd /work/home/x && cp /content/k/AllNames.lean . && LEAN_PATH='/work/repo/lean/.lake/packages/Cli/.lake/build/lib/lean:/work/repo/lean/.lake/packages/batteries/.lake/build/lib/lean:/work/repo/lean/.lake/packages/Qq/.lake/build/lib/lean:/work/repo/lean/.lake/packages/aesop/.lake/build/lib/lean:/work/repo/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/repo/lean/.lake/packages/impo
+modules loaded: 10675; constants in them: 782365
+dependency edges (with repeats): 30877716
+axiom isScalarObj (declared in Init.Prelude): 1 constants depend on it or are it, of them the project's: 0 #[]
+axiom lcAny (declared in Init.Prelude): 1 constants depend on it or are it, of them the project's: 0 #[]
+axiom lcCast (declared in Init.Prelude): 1 constants depend on it or are it, of them the project's: 0 #[]
+axiom lcErased (declared in Init.Prelude): 1 constants depend on it or are it, of them the project's: 0 #[]
+axiom lcProof (declared in Init.Prelude): 1 constants depend on it or are it, of them the project's: 0 #[]
+axiom lcUnreachable (declared in Init.Prelude): 1 constants depend on it or are it, of them the project's: 0 #[]
+axiom lcVoid (declared in Init.Prelude): 1 constants depend on it or are it, of them the project's: 0 #[]
+axiom sorryAx (declared in Init.Prelude): 12 constants depend on it or are it, of them the project's: 11 #[DetPrimality.Bach.bachBoundChar_of_GRH, DetPrimality.Bach.blueprintInputs, DetPrimality.Bach.explicit_formula_bound, DetPrimality.Bach.grh_implies_bach, DetPrimality.Bach.norm_logDeriv_LFunction_two_le, DetPrimality.Bach.norm_smoothPsi_le, DetPrimality.Bach.re_logDeriv_eq_tsum, DetPrimality.Bach.summable_zeroOrd_div_normSq, DetPrimality.Bach.summable_zeroSum, DetPrimality.Bach.tsum_vonMangoldt_term_two_le, DetPrimality.Bach.zeroSum_le]
+axiom Lean.ofReduceBool (declared in Init.Core): 1 constants depend on it or are it, of them the project's: 0 #[]
+axiom Lean.ofReduceNat (declared in Init.Core): 1 constants depend on it or are it, of them the project's: 0 #[]
+axiom Lean.trustCompiler (declared in Init.Core): 5 constants depend on it or are it, of them the project's: 0 #[]
+axiom Quot.lcInv (declared in Init.Prelude): 1 constants depend on it or are it, of them the project's: 0 #[]
+marked unsafe, left out as lean4export leaves them out: 714, of them the project's: 0
+marked partial, left out because no theorem may use them and nanoda refuses to read them: 3757, of them the project's: 50
+names that cannot be written in the list form: #[]
+constants left out because they depend on an axiom outside the three: 25
+the project's constants that depend on sorryAx (11): #[DetPrimality.Bach.bachBoundChar_of_GRH, DetPrimality.Bach.blueprintInputs, DetPrimality.Bach.explicit_formula_bound, DetPrimality.Bach.grh_implies_bach, DetPrimality.Bach.norm_logDeriv_LFunction_two_le, DetPrimality.Bach.norm_smoothPsi_le, DetPrimality.Bach.re_logDeriv_eq_tsum, DetPrimality.Bach.summable_zeroOrd_div_normSq, DetPrimality.Bach.summable_zeroSum, DetPrimality.Bach.tsum_vonMangoldt_term_two_le, DetPrimality.Bach.zeroSum_le]
+the project's constants that depend on another axiom outside the three (0): #[]
+constants the project's modules declare: 11226; in names_project_ok.tsv: 11165
+in names_env_ok.tsv: 777877
+==== names_project_ok.tsv: 11165 names
+constants in the closure: 86398; names not found: #[]
+by kind: #[(axiom, 3), (constructor, 1370), (def, 15111), (inductive type, 1242), (opaque, 54), (quot, 4), (recursor, 1244), (thm, 67370)]
+axioms: #[Classical.choice, Quot.sound, propext]
+by library: #[(Mathlib, 66876), (project, 11165), (Init, 8163), (Batteries, 189), (Aesop, 3), (Std, 2)]
+==== names_env_ok.tsv: 777877 names
+constants in the closure: 777877; names not found: #[]
+by kind: #[(axiom, 3), (constructor, 9568), (def, 208326), (inductive type, 6790), (opaque, 3044), (quot, 4), (recursor, 6902), (thm, 543240)]
+axioms: #[Classical.choice, Quot.sound, propext]
+by library: #[(Mathlib, 568061), (Init, 65390), (Lean, 63682), (Std, 50758), (project, 11165), (Batteries, 9827), (Aesop, 6321), (ProofWidgets, 1168), (Plausible, 605), (Qq, 594), (LeanSearchClient, 202), (ImportGraph, 88), (Check, 10), (Lake, 6)]
+  777877 names_env_ok.tsv
+   11165 names_project_ok.tsv
+      11 names_project_sorry.tsv
+  789053 total
+e9d9bb7c7a5c70c70437998dc83b134cf0e17be17605fb3e783dae28a2ff7bad  names_env_ok.tsv
+163eb52683ab320b26d3a4b2dcd199b6f7994c8dd09ac72752b53a659a29ba61  names_project_ok.tsv
+564924ea07f3bbe5126c4df30041ed03c0e1104c4cbd4a68509cea543dec5f1e  names_project_sorry.tsv
+== allnames: exit 0, 559 s, largest process 8.0 GB

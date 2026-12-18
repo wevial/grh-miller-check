@@ -1,0 +1,270 @@
+[
+ {
+  "bits": 64,
+  "rule": "bach",
+  "ln_n": 44.3614195558365,
+  "limit": 3935,
+  "integer_bases": 3934,
+  "prime_bases": 546,
+  "python": {
+   "seconds": 0.003920557996025309,
+   "how": "measured",
+   "ms_per_base": 0.007180509150229504
+  },
+  "gmp": {
+   "seconds": 0.0009431240032427013,
+   "how": "measured",
+   "ms_per_base": 0.0017273333392723467
+  }
+ },
+ {
+  "bits": 64,
+  "rule": "lls",
+  "ln_n": 44.3614195558365,
+  "limit": 1967,
+  "integer_bases": 1966,
+  "prime_bases": 297,
+  "python": {
+   "seconds": 0.0021127650106791407,
+   "how": "measured",
+   "ms_per_base": 0.007113686904643571
+  },
+  "gmp": {
+   "seconds": 0.0005023080157116055,
+   "how": "measured",
+   "ms_per_base": 0.001691272780173756
+  }
+ },
+ {
+  "bits": 64,
+  "rule": "claimed",
+  "ln_n": 44.3614195558365,
+  "limit": 531,
+  "integer_bases": 530,
+  "prime_bases": 99,
+  "python": {
+   "seconds": 0.0006721419922541827,
+   "how": "measured",
+   "ms_per_base": 0.006789313053072552
+  },
+  "gmp": {
+   "seconds": 0.000163362012244761,
+   "how": "measured",
+   "ms_per_base": 0.0016501213358056665
+  }
+ },
+ {
+  "bits": 64,
+  "rule": "random-base Miller-Rabin, 40 rounds",
+  "mr_seconds": {
+   "python": 0.00030308999703265727,
+   "gmp": 0.00011469199671410024
+  },
+  "gmp_probab_prime_p_50_seconds": 1.4797988114878535e-05,
+  "composite_n_plus_2": {
+   "first_witness": 2,
+   "seconds": 0.00011760697816498578
+  }
+ },
+ {
+  "bits": 256,
+  "rule": "bach",
+  "ln_n": 177.445678223346,
+  "limit": 62973,
+  "integer_bases": 62972,
+  "prime_bases": 6316,
+  "python": {
+   "seconds": 0.4368594010011293,
+   "how": "measured",
+   "ms_per_base": 0.06916709958852585
+  },
+  "gmp": {
+   "seconds": 0.048250924999592826,
+   "how": "measured",
+   "ms_per_base": 0.007639475142430783
+  }
+ },
+ {
+  "bits": 256,
+  "rule": "lls",
+  "ln_n": 177.445678223346,
+  "limit": 31486,
+  "integer_bases": 31485,
+  "prime_bases": 3388,
+  "python": {
+   "seconds": 0.23002541600726545,
+   "how": "measured",
+   "ms_per_base": 0.06789416056885049
+  },
+  "gmp": {
+   "seconds": 0.025916207989212126,
+   "how": "measured",
+   "ms_per_base": 0.007649412039318809
+  }
+ },
+ {
+  "bits": 256,
+  "rule": "claimed",
+  "ln_n": 177.445678223346,
+  "limit": 8503,
+  "integer_bases": 8502,
+  "prime_bases": 1060,
+  "python": {
+   "seconds": 0.07267053599935025,
+   "how": "measured",
+   "ms_per_base": 0.06855710943334929
+  },
+  "gmp": {
+   "seconds": 0.008117566001601517,
+   "how": "measured",
+   "ms_per_base": 0.007658081133586337
+  }
+ },
+ {
+  "bits": 256,
+  "rule": "random-base Miller-Rabin, 40 rounds",
+  "mr_seconds": {
+   "python": 0.002858683990780264,
+   "gmp": 0.0002938730176538229
+  },
+  "gmp_probab_prime_p_50_seconds": 0.00018997100414708257,
+  "composite_n_plus_2": {
+   "first_witness": 2,
+   "seconds": 0.001078733999747783
+  }
+ },
+ {
+  "bits": 1024,
+  "rule": "bach",
+  "ln_n": 709.782712893384,
+  "limit": 1007582,
+  "integer_bases": 1007581,
+  "prime_bases": 79060,
+  "python": {
+   "seconds": 150.81259212599252,
+   "how": "measured",
+   "ms_per_base": 1.907571365115008
+  },
+  "gmp": {
+   "seconds": 19.569227302010404,
+   "how": "measured",
+   "ms_per_base": 0.24752374528219584
+  }
+ },
+ {
+  "bits": 1024,
+  "rule": "lls",
+  "ln_n": 709.782712893384,
+  "limit": 503791,
+  "integer_bases": 503790,
+  "prime_bases": 41816,
+  "python": {
+   "seconds": 79.74402930799988,
+   "how": "measured",
+   "ms_per_base": 1.9070219367706114
+  },
+  "gmp": {
+   "seconds": 10.463377261010464,
+   "how": "measured",
+   "ms_per_base": 0.25022425055027897
+  }
+ },
+ {
+  "bits": 1024,
+  "rule": "claimed",
+  "ln_n": 709.782712893384,
+  "limit": 136054,
+  "integer_bases": 136053,
+  "prime_bases": 12669,
+  "python": {
+   "seconds": 24.009138732013525,
+   "how": "measured",
+   "ms_per_base": 1.8951092218812475
+  },
+  "gmp": {
+   "seconds": 3.138676258997293,
+   "how": "measured",
+   "ms_per_base": 0.2477445938114526
+  }
+ },
+ {
+  "bits": 1024,
+  "rule": "random-base Miller-Rabin, 40 rounds",
+  "mr_seconds": {
+   "python": 0.08656354699633084,
+   "gmp": 0.010071583994431421
+  },
+  "gmp_probab_prime_p_50_seconds": 0.007366250996710733,
+  "composite_n_plus_2": {
+   "first_witness": 2,
+   "seconds": 0.0190828469931148
+  }
+ },
+ {
+  "bits": 4096,
+  "rule": "bach",
+  "ln_n": 2839.130851573536,
+  "limit": 16121327,
+  "integer_bases": 16121326,
+  "prime_bases": 1038400,
+  "python": {
+   "seconds": 96464.15831822746,
+   "how": "extrapolated from 60 bases",
+   "ms_per_base": 92.89691671632075
+  },
+  "gmp": {
+   "seconds": 14247.400545612676,
+   "how": "extrapolated from 400 bases",
+   "ms_per_base": 13.720532112492947
+  }
+ },
+ {
+  "bits": 4096,
+  "rule": "lls",
+  "ln_n": 2839.130851573536,
+  "limit": 8060663,
+  "integer_bases": 8060662,
+  "prime_bases": 543589,
+  "python": {
+   "seconds": 49939.49601720806,
+   "how": "extrapolated from 60 bases",
+   "ms_per_base": 91.86995324998861
+  },
+  "gmp": {
+   "seconds": 7460.756656338775,
+   "how": "extrapolated from 400 bases",
+   "ms_per_base": 13.724995642551221
+  }
+ },
+ {
+  "bits": 4096,
+  "rule": "claimed",
+  "ln_n": 2839.130851573536,
+  "limit": 2176873,
+  "integer_bases": 2176872,
+  "prime_bases": 161109,
+  "python": {
+   "seconds": 14630.483001921335,
+   "how": "extrapolated from 60 bases",
+   "ms_per_base": 90.8110844330319
+  },
+  "gmp": {
+   "seconds": 2206.590240816888,
+   "how": "extrapolated from 400 bases",
+   "ms_per_base": 13.696256824987358
+  }
+ },
+ {
+  "bits": 4096,
+  "rule": "random-base Miller-Rabin, 40 rounds",
+  "mr_seconds": {
+   "python": 4.241896255000029,
+   "gmp": 0.5475559559999965
+  },
+  "gmp_probab_prime_p_50_seconds": 0.3936400969978422,
+  "composite_n_plus_2": {
+   "first_witness": 2,
+   "seconds": 0.3793573070142884
+  }
+ }
+]

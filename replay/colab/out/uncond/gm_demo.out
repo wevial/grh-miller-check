@@ -1,0 +1,5 @@
+== gm_demo: start 2026-12-18T02:24:46Z: lake env lean /work/gm/examples/MillerDemo.lean
+true
+[false, false, false, false]
+true
+== gm_demo: exit 0, 9 s, largest process 6.5 GB

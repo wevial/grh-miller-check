@@ -1,0 +1,4 @@
+== restored_untouched: start 2026-12-18T05:03:25Z, THREADS=1 MEM=16G: sh -c echo 'files under .lake/build/lib/lean newer than the start of the work, outside DetPrimality and GardenProbe:'; find .lake/build/lib/lean -type f -newer /work/home/marker | grep -v -e '^.lake/build/lib/lean/DetPrimality' -e '^.lake/build/lib/lean/GardenProbe' | wc -l
+files under .lake/build/lib/lean newer than the start of the work, outside DetPrimality and GardenProbe:
+0
+== restored_untouched: exit 0, 10 s

@@ -1,0 +1,12 @@
+== stub_gm: start 2026-12-18T02:48:09Z: sh -c LEAN_PATH='/work/home/x/stub:/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib/lean:/work/rh/.lake/packages/LeanSearchClient/.lake/
+'dirichletLZerosOnLine' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'bach' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'exists_miller_witness_lt' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'prime_iff_no_miller_witness_lt' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'small_ne_one' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'small_nonresidue' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'prime_iff_no_small_miller_witness' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'prime_iff_no_miller_witness_le_cutoff' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'millerPrime_iff' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+'abelian_dedekindZeta_RH' depends on axioms: [LFunction_eq_zero_re, propext, Classical.choice, Quot.sound]
+== stub_gm: exit 0, 10 s, largest process 6.8 GB

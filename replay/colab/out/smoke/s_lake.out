@@ -1,0 +1,7 @@
+== s_lake: start 2026-12-17T23:16:34Z: sh -c mkdir -p /work/home/lk && cd /work/home/lk && printf "name = \"t\"\n[[lean_lib]]\nname = \"T\"\n" > lakefile.toml && echo "leanprover/lean4:v4.33.1" > lean-toolchain && echo "def x := 1" > T.lean && lake build T && lake env printenv LEAN_PATH
+info: t: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/3] Built T (318ms)
+Build completed successfully (3 jobs).
+/work/home/lk/.lake/build/lib/lean:/opt/garden/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean
+== s_lake: exit 0, 1 s, largest process 0.5 GB

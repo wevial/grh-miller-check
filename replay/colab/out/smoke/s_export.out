@@ -1,0 +1,4 @@
+== s_export: start 2026-12-17T23:16:27Z: sh -c cd /work/home/x && /opt/l4e/.lake/build/bin/lean4export-file one.tsv Init > one.export && /opt/l4e/.lake/build/bin/lean4export Init -- Nat.add_comm > one2.export && cmp one.export one2.export && echo same && wc -c one.export
+same
+60699 one.export
+== s_export: exit 0, 2 s, largest process 0.7 GB

@@ -1,0 +1,190 @@
+== on gembox, 2026-12-18T02:26:27Z: python3 -I export_fingerprint.py diff fp_challenge.tsv (Sutherland's challenge.ndjson) fp_main.tsv (main.export of machine cond, byte for byte the export of 16 December) 40
+first: 53722 constants; second: 77070; in both: 53707; only in the first: 15; only in the second: 23363
+the constants come in the same order: no
+in both and identical in every field: 48666; in both and not identical: 5041
+  of those, different beyond bound-variable names and binder annotations: 0
+  of those, with a different kind, universe parameters or type (beyond bound-variable names): 0
+differ in [value]: 3560
+    Add.rec
+    HAdd.rec
+    HPow.rec
+    HMod.rec
+    Mod.rec
+    HSub.rec
+    Sub.rec
+    HMul.rec
+    Mul.rec
+    HDiv.rec
+    Div.rec
+    HSMul.rec
+    PSigma.casesOn
+    Exists.casesOn
+    Nat.modCore_eq
+    Nat.div_eq
+    Nat.mod_add_div
+    Min.rec
+    Max.rec
+    SemilatticeInf.rec
+    SemilatticeSup.rec
+    Lattice.rec
+    max_def'
+    Pi.instAdd
+    Classical.indefiniteDescription.match_1
+    Classical.em
+    inv_mul_cancel_left₀
+    mul_inv_cancel_left₀
+    GroupWithZero.toDivisionMonoid._proof_2
+    posMulReflectLT_iff_contravariant_pos
+    add_sub_add_comm
+    contravariant_flip_iff
+    covariant_flip_iff
+    add_div
+    _private.Init.PropLemmas.0.Exists.imp.match_1_1
+    Nat.div_le_self
+    Nat.div_lt_self
+    List.get?Internal.match_1
+    List.getElem?_eq_none_iff._f
+    _private.Init.PropLemmas.0.exists_prop_congr.match_1_1
+    ... and 3520 more
+differ in [type; value]: 1143
+    Nat.pow.match_1
+    Nat.mul.match_1
+    Nat.add.match_1
+    Nat.ble.match_1
+    Nat.beq.match_1
+    Nat.mod.match_1
+    Int.neg.match_1
+    Int.natAbs
+    Int.add.match_1
+    Int.negOfNat.match_1
+    _private.Init.Data.Nat.Dvd.0.Nat.le_of_dvd.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.mul_le_mul_left.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.le.dest.match_1_1
+    _private.Init.Data.Nat.Dvd.0.Nat.dvd_add.match_1_1
+    _private.Init.Data.Nat.Dvd.0.Nat.dvd_add_iff_right.match_1_3
+    _private.Init.Data.Nat.Basic.0.Nat.sub_eq_zero_of_le.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.add_le_add_left.match_1_1
+    _private.Init.Classical.0.Classical.em.match_1_1
+    instDecidableIff._proof_1
+    DFunLike.rec
+    Nat.shiftLeft.match_1
+    iff_of_true
+    _private.Init.PropLemmas.0.forall_and.match_1_1
+    forall_congr
+    forall_congr'
+    Pi.instSMul
+    _private.Mathlib.GroupTheory.GroupAction.Ring.0.NonUnitalNonAssocRing.int_isScalarTower.match_1
+    Pi.addSemigroup._proof_1
+    Pi.addZeroClass._proof_1
+    Pi.addZeroClass._proof_2
+    Pi.addMonoid._proof_1
+    Pi.addMonoid._proof_2
+    Pi.subNegMonoid._proof_1
+    Pi.subNegMonoid._proof_2
+    Pi.subNegMonoid._proof_3
+    Pi.subNegMonoid._proof_4
+    Pi.addGroup._proof_1
+    npowRec._f
+    Pi.distrib._proof_1
+    Pi.distrib._proof_2
+    ... and 1103 more
+differ in [type]: 338
+    Or
+    And
+    Not
+    WellFounded.Nat.fix
+    Nat.zero_lt_of_ne_zero
+    Int.NonNeg
+    Int.le
+    Int.lt
+    Dvd
+    Iff
+    NNRatCast
+    Preorder
+    PartialOrder
+    LinearOrder
+    AddMonoidWithOne
+    AddCommMonoidWithOne
+    Distrib
+    DivisionSemiring
+    Semifield
+    DistribLattice
+    DivisionRing
+    Nat.pos_of_ne_zero
+    MulOne
+    InvOneClass
+    DivInvOneMonoid
+    InvolutiveInv
+    AddZero
+    RightDistribClass
+    LeftDistribClass
+    NegZeroClass
+    SubNegZeroMonoid
+    InvolutiveNeg
+    DFunLike.coe
+    NonUnitalRing
+    NonAssocRing
+    CommMonoidWithZero
+    Bot
+    Pi.addMonoid._proof_3
+    Pi.addMonoid._proof_4
+    Pi.addCommSemigroup._proof_1
+    ... and 298 more
+only in the first: 15
+    thm RiemannHypothesis._proof_1
+    def RiemannHypothesis
+    axiom sorryAx
+    thm riemannHypothesis
+    def RiemannZetaZerosOnLine
+    thm riemannZeta_eq_zero_re
+    def DirichletLNonvanishingRightOfHalf
+    thm LFunction_ne_zero_of_half_lt_re
+    thm LFunction_eq_zero_re
+    def PrimitiveDirichletLZerosOnLine
+    thm LFunction_eq_zero_re_of_isPrimitive
+    def Nat.lor
+    def Nat.xor
+    thm String.mk._proof_1
+    def String.mk
+only in the second: 23363
+    def List.any.match_1
+    def List.all._f
+    def List.all
+    def DetPrimality.log2SqUpper
+    def DetPrimality.Miller.millerBound
+    thm DetPrimality.Miller.oddDecomp._proof_1
+    def DetPrimality.Miller.oddDecomp
+    def DetPrimality.Miller.twoVal
+    def DetPrimality.Miller.oddPart
+    thm DetPrimality.Miller.powMod._unary._proof_1
+    def DetPrimality.Miller.powMod._unary
+    def DetPrimality.Miller.powMod
+    def List.any._f
+    def List.any
+    def DetPrimality.Miller.sprp
+    def DetPrimality.Miller.millerDet
+    induct Irreducible
+    ctor Irreducible.mk
+    rec Irreducible.rec
+    def Nat.Prime
+    thm DetPrimality.Bach.LLSZetaLower._proof_1
+    thm DetPrimality.Bach.LLSZetaLower._proof_2
+    def ArithmeticFunction
+    def ArithmeticFunction.instFunLikeNat._aux_1
+    thm ArithmeticFunction.instFunLikeNat._proof_3
+    def ArithmeticFunction.instFunLikeNat
+    def Prime
+    def IsPrimePow
+    def Nat.log.go.match_3
+    def Nat.log.go.match_1
+    def Nat.log.go._f
+    def Nat.log.go
+    def Nat.log
+    def _private.Init.Data.Nat.Basic.0.Nat.sub_lt_sub_right.match_1_1
+    def Nat.sub_lt_sub_right._f
+    thm Nat.sub_lt_sub_right
+    thm Nat.lt_add_of_pos_right
+    thm Nat.minFac_lemma
+    thm Nat.minFacAux._proof_1
+    def Nat.minFacAux
+    ... and 23323 more

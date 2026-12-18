@@ -1,0 +1,203 @@
+2026-12-17 23:13:45 launched smoke ()
+2026-12-17 23:14:35 launched smoke ()
+2026-12-17 23:18:56 launched uncond (--high-mem)
+2026-12-17 23:23:13 launched src (--tpu V5E1)
+2026-12-17 23:23:21 collector started, pid 3544085, for: uncond:20 src:10
+2026-12-17 23:23:25 src: setup  ; out: tarfile.ReadError: empty file; last step: 
+2026-12-17 23:23:34 uncond: fetch  ; out: 0 files; last step: 
+2026-12-17 23:24:37 launched cond (--high-mem, by hand after two silent europe-west4 machines)
+2026-12-17 23:24:37 collector started, pid 3547549, for: cond:23
+2026-12-17 23:24:58 cond: setup  ; out: tarfile.ReadError: empty file; last step: 
+2026-12-17 23:28:40 src: work  ; out: 4 files; last step: ref_sizes 0 0
+2026-12-17 23:29:28 uncond: fetch  ; out: 0 files; last step: 
+2026-12-17 23:34:32 src: work  ; out: 4 files; last step: ref_sizes 0 0
+2026-12-17 23:34:44 uncond: fetch  ; out: 0 files; last step: 
+2026-12-17 23:36:58 cond: no answer (1)
+2026-12-17 23:39:48 src: work  ; out: 4 files; last step: ref_sizes 0 0
+2026-12-17 23:40:05 uncond: fetch  ; out: 0 files; last step: 
+2026-12-17 23:42:04 cond: work  ; out: 1 files; last step: 
+2026-12-17 23:45:19 src: work  ; out: 4 files; last step: ref_sizes 0 0
+2026-12-17 23:45:26 uncond: fetch  ; out: 0 files; last step: 
+2026-12-17 23:47:12 cond: work  ; out: 1 files; last step: 
+2026-12-17 23:50:30 src: work  ; out: 4 files; last step: ref_sizes 0 0
+2026-12-17 23:50:39 uncond: fetch  ; out: 0 files; last step: 
+2026-12-17 23:55:43 src: work  ; out: 4 files; last step: ref_sizes 0 0
+2026-12-17 23:56:00 uncond: fetch  ; out: 0 files; last step: 
+2026-12-17 23:59:12 cond: no answer (1)
+2026-12-18 00:01:04 src: work  ; out: 4 files; last step: ref_sizes 0 0
+2026-12-18 00:01:17 uncond: fetch  ; out: 0 files; last step: 
+2026-12-18 00:04:18 cond: work  ; out: 16 files; last step: export2 132 0
+2026-12-18 00:06:29 src: work  ; out: 4 files; last step: ref_sizes 0 0
+2026-12-18 00:06:36 uncond: work  ; out: 3 files; last step: restored_files 14 0
+2026-12-18 00:09:59 cond: work  ; out: 17 files; last step: export2 132 0
+2026-12-18 00:11:50 src: work  ; out: 5 files; last step: mathlib_from_source 2515 0
+2026-12-18 00:11:57 uncond: work  ; out: 3 files; last step: restored_files 14 0
+2026-12-18 00:15:05 cond: work  ; out: 17 files; last step: export2 132 0
+2026-12-18 00:17:00 src: work  ; out: 22 files; last step: cmp_consts_mathlib 2 1
+2026-12-18 00:21:10 cond: work  ; out: 17 files; last step: export2 132 0
+2026-12-18 00:24:00 uncond: no answer (1)
+2026-12-18 00:26:18 cond: work  ; out: 17 files; last step: export2 132 0
+2026-12-18 00:29:04 src: work  ; out: 27 files; last step: cmp_detail_all_mathlib 38 1
+2026-12-18 00:31:34 cond: work  ; out: 17 files; last step: export2 132 0
+2026-12-18 00:36:04 uncond: no answer (2)
+2026-12-18 00:37:12 cond: work  ; out: 17 files; last step: export2 132 0
+2026-12-18 00:41:07 src: work  ; out: 40 files; last step: cl_cond 53 0
+2026-12-18 00:42:18 cond: work  ; out: 18 files; last step: leanchecker2 1922 0
+2026-12-18 00:47:25 cond: work  ; out: 18 files; last step: leanchecker2 1922 0
+2026-12-18 00:48:07 uncond: no answer (3)
+2026-12-18 00:52:34 cond: work  ; out: 22 files; last step: fp_main 96 0
+2026-12-18 00:53:12 src: done 0 ; out: 44 files; last step: fp_sha 1 0
+[colab] Stopping session 'grh-src'...
+[colab] Session terminated.
+2026-12-18 00:53:13 stopped src (done 0 )
+2026-12-18 00:53:20 uncond: work  ; out: 6 files; last step: probe 19 0
+2026-12-18 00:55:44 launched export (--gpu L4)
+2026-12-18 00:55:49 collector started, pid 4151662, for: export:9
+2026-12-18 00:55:57 export: setup  ; out: tarfile.ReadError: empty file; last step: 
+2026-12-18 00:57:43 cond: work  ; out: 26 files; last step: fp_sha 1 0
+2026-12-18 01:02:15 export: fetch  ; out: 0 files; last step: 
+2026-12-18 01:03:39 cond: work  ; out: 26 files; last step: fp_sha 1 0
+2026-12-18 01:04:01 the three collectors restarted with three tries per poll
+2026-12-18 01:04:01 collector started, pid 26919, for: uncond:18
+2026-12-18 01:04:01 collector started, pid 26922, for: cond:21
+2026-12-18 01:04:01 collector started, pid 26930, for: export:9
+2026-12-18 01:04:07 uncond: work  ; out: 6 files; last step: probe 19 0
+2026-12-18 01:04:12 cond: work  ; out: 26 files; last step: fp_sha 1 0
+2026-12-18 01:04:41 export: fetch  ; out: 0 files; last step: 
+2026-12-18 01:09:26 uncond: work  ; out: 11 files; last step: leanchecker_bridge 67 1
+2026-12-18 01:09:34 cond: work  ; out: 26 files; last step: fp_sha 1 0
+2026-12-18 01:09:48 export: fetch  ; out: 0 files; last step: 
+2026-12-18 01:14:34 uncond: work  ; out: 11 files; last step: leanchecker_bridge 67 1
+2026-12-18 01:14:56 cond: work  ; out: 26 files; last step: fp_sha 1 0
+2026-12-18 01:16:13 export: fetch  ; out: 0 files; last step: 
+2026-12-18 01:19:41 uncond: work  ; out: 11 files; last step: leanchecker_bridge 67 1
+2026-12-18 01:20:07 cond: work  ; out: 31 files; last step: origins 65 0
+2026-12-18 01:21:20 export: work  ; out: 1 files; last step: 
+2026-12-18 01:24:48 uncond: work  ; out: 13 files; last step: dbg_missing 69 0
+2026-12-18 01:25:17 cond: work  ; out: 31 files; last step: origins 65 0
+2026-12-18 01:27:07 export: work  ; out: 4 files; last step: unpack 173 0
+2026-12-18 01:29:55 uncond: work  ; out: 14 files; last step: dbg_maps 10 0
+2026-12-18 01:30:48 cond: work  ; out: 32 files; last step: allnames 559 0
+2026-12-18 01:35:20 export: work  ; out: 8 files; last step: cl_build_master 306 0
+2026-12-18 01:35:21 uncond: work  ; out: 16 files; last step: stub_main 18 0
+2026-12-18 01:35:21 relay: started
+2026-12-18 01:35:59 cond: work  ; out: 33 files; last step: full_export 204 0
+2026-12-18 01:40:28 export: work  ; out: 14 files; last step: fp_challenge 61 0
+2026-12-18 01:40:28 uncond: work  ; out: 21 files; last step: stub_nanoda_strict_tests 16 1
+2026-12-18 01:44:34 cond: work  ; out: 33 files; last step: full_export 204 0
+2026-12-18 01:45:48 uncond: work  ; out: 23 files; last step: stub_nanoda_tests 325 0
+2026-12-18 01:46:18 export: work  ; out: 14 files; last step: fp_challenge 61 0
+2026-12-18 01:50:17 cond: work  ; out: 33 files; last step: full_export 204 0
+2026-12-18 01:51:33 relay: sent fp_challenge_tests.tsv (11712940 bytes)
+2026-12-18 01:51:50 export: work  ; out: 14 files; last step: fp_challenge 61 0
+2026-12-18 01:51:52 uncond: work  ; out: 26 files; last step: stub_pack_tests 71 0
+2026-12-18 01:53:58 relay: sent challenge_tests.ndjson.xz (111179640 bytes)
+2026-12-18 01:55:43 cond: work  ; out: 33 files; last step: full_export 204 0
+2026-12-18 01:57:02 export: work  ; out: 15 files; last step: show_challenge 61 1
+2026-12-18 01:57:26 uncond: work  ; out: 27 files; last step: show_challenge_tests 75 1
+2026-12-18 02:01:08 cond: work  ; out: 37 files; last step: nanoda_sorryfull 9 1
+2026-12-18 02:02:24 export: work  ; out: 15 files; last step: show_challenge 45 0
+2026-12-18 02:06:17 uncond: work  ; out: 30 files; last step: show_challenge_tests 172 0
+2026-12-18 02:07:13 cond: work  ; out: 37 files; last step: nanoda_sorryfull 9 1
+2026-12-18 02:08:17 export: work  ; out: 15 files; last step: show_challenge 45 0
+2026-12-18 02:12:06 uncond: work  ; out: 30 files; last step: show_challenge_tests 172 0
+2026-12-18 02:12:36 cond: work  ; out: 37 files; last step: nanoda_sorryfull 9 1
+2026-12-18 02:13:29 export: work  ; out: 15 files; last step: show_challenge 45 0
+2026-12-18 02:17:37 uncond: work  ; out: 30 files; last step: show_challenge_tests 172 0
+2026-12-18 02:17:59 cond: work  ; out: 37 files; last step: nanoda_sorryfull 9 1
+2026-12-18 02:18:40 export: work  ; out: 15 files; last step: show_challenge 45 0
+2026-12-18 02:23:05 uncond: work  ; out: 30 files; last step: show_challenge_tests 172 0
+2026-12-18 02:23:18 cond: work  ; out: 38 files; last step: env_export 1241 0
+2026-12-18 02:23:49 export: work  ; out: 19 files; last step: cl_tests_alone 29 2
+2026-12-18 02:28:38 cond: work  ; out: 38 files; last step: env_export 1241 0
+2026-12-18 02:28:45 uncond: work  ; out: 34 files; last step: gm_unconditional 39 1
+2026-12-18 02:29:35 export: work  ; out: 19 files; last step: cl_tests_alone 29 2
+2026-12-18 02:33:49 cond: work  ; out: 38 files; last step: env_export 1241 0
+2026-12-18 02:34:13 uncond: work  ; out: 34 files; last step: gm_unconditional 39 1
+2026-12-18 02:34:44 export: work  ; out: 19 files; last step: cl_tests_alone 29 2
+2026-12-18 02:39:53 cond: work  ; out: 38 files; last step: env_export 1241 0
+2026-12-18 02:39:55 uncond: work  ; out: 34 files; last step: gm_unconditional 39 1
+2026-12-18 02:40:14 export: work  ; out: 19 files; last step: cl_tests_alone 29 2
+2026-12-18 02:45:48 uncond: work  ; out: 34 files; last step: gm_unconditional 39 1
+2026-12-18 02:48:10 cond: work  ; out: 38 files; last step: env_export 1241 0
+2026-12-18 02:48:27 export: work  ; out: 19 files; last step: cl_tests_alone 29 2
+2026-12-18 02:51:43 uncond: work  ; out: 37 files; last step: stub_leanchecker_gm 51 0
+2026-12-18 02:53:31 cond: work  ; out: 38 files; last step: env_export 1241 0
+2026-12-18 02:56:54 export: work  ; out: 19 files; last step: cl_tests_alone 29 2
+2026-12-18 02:57:28 uncond: work  ; out: 39 files; last step: stub_nanoda_strict_gm 9 1
+2026-12-18 02:58:41 cond: work  ; out: 39 files; last step: nanoda_env 2229 0
+2026-12-18 03:02:33 export: work  ; out: 19 files; last step: cl_tests_alone 29 2
+2026-12-18 03:04:09 uncond: work  ; out: 44 files; last step: stub_pack_gm 68 0
+2026-12-18 03:04:11 relay: sent fp_challenge_gm.tsv (16954113 bytes)
+2026-12-18 03:04:18 cond: work  ; out: 41 files; last step: packages_untouched 5 0
+2026-12-18 03:07:42 export: work  ; out: 19 files; last step: cl_tests_compare 2636 0
+2026-12-18 03:08:30 relay: sent challenge_gm.ndjson.xz (136257108 bytes)
+2026-12-18 03:08:30 relay: done
+2026-12-18 03:09:34 cond: work  ; out: 41 files; last step: packages_untouched 5 0
+2026-12-18 03:10:01 uncond: work  ; out: 46 files; last step: cl_help 0 0
+2026-12-18 03:12:51 export: work  ; out: 19 files; last step: cl_tests_compare 2636 0
+2026-12-18 03:15:47 cond: work  ; out: 41 files; last step: packages_untouched 5 0
+2026-12-18 03:16:02 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 03:18:01 export: work  ; out: 19 files; last step: cl_tests_compare 2636 0
+2026-12-18 03:20:44 relay (by hand): the first send of challenge_gm.ndjson.xz had not arrived (upload timed out; the cell's error text matched the word the script looked for); sent again in five parts, joined and hash-checked on the machine
+2026-12-18 03:21:19 cond: work  ; out: 41 files; last step: packages_untouched 5 0
+2026-12-18 03:21:38 relay: sent relaytest.bin (65000000 bytes)
+2026-12-18 03:22:01 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 03:23:25 export: work  ; out: 22 files; last step: cl_gm_alone 9 2
+2026-12-18 03:28:09 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 03:28:42 export: work  ; out: 22 files; last step: cl_gm_alone 9 2
+2026-12-18 03:30:38 cond: work  ; out: 41 files; last step: packages_untouched 5 0
+2026-12-18 03:33:52 export: work  ; out: 22 files; last step: cl_gm_alone 9 2
+2026-12-18 03:34:18 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 03:36:07 cond: work  ; out: 41 files; last step: packages_untouched 5 0
+2026-12-18 03:39:45 export: work  ; out: 22 files; last step: cl_gm_alone 9 2
+2026-12-18 03:41:49 cond: work  ; out: 41 files; last step: packages_untouched 5 0
+2026-12-18 03:41:52 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 03:45:38 export: work  ; out: 22 files; last step: cl_gm_alone 9 2
+2026-12-18 03:47:07 cond: work  ; out: 41 files; last step: packages_untouched 5 0
+2026-12-18 03:47:52 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 03:50:56 export: work  ; out: 22 files; last step: cl_gm_alone 9 2
+2026-12-18 03:52:26 cond: work  ; out: 41 files; last step: packages_untouched 5 0
+2026-12-18 03:54:19 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 03:56:05 export: work  ; out: 22 files; last step: cl_gm_alone 9 2
+2026-12-18 03:57:38 cond: work  ; out: 41 files; last step: packages_untouched 5 0
+2026-12-18 04:00:26 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 04:01:15 export: work  ; out: 22 files; last step: cl_gm_alone 9 2
+2026-12-18 04:02:51 cond: work  ; out: 41 files; last step: packages_untouched 5 0
+2026-12-18 04:06:54 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 04:06:57 export: work  ; out: 23 files; last step: cl_gm_compare 2553 -9
+2026-12-18 04:08:39 cond: work  ; out: 41 files; last step: packages_untouched 5 0
+2026-12-18 04:08:45 export: stopped by hand after cl_gm_compare was killed for memory (50.5 GB on a 53 GB machine); fp_solution_late and cl_plain_late not run, to free the session for other garden work that was waiting
+2026-12-18 04:09:40 cond: stopped by hand. Its last step, leanchecker --fresh -v DetPrimality (started 02:59:59Z, one thread, 10.6 GB), had run 70 minutes and printed only 'replaying DetPrimality with --fresh'; given up to free the session for other garden work that was waiting
+2026-12-18 04:13:02 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 04:19:23 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 04:25:21 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 04:31:45 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 04:38:01 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 04:44:48 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 04:50:55 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 04:57:35 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 05:03:57 uncond: work  ; out: 48 files; last step: cl_cond 158 0
+2026-12-18 05:09:54 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 05:15:56 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 05:21:14 correction to the note of 04:08 above: fp_solution_late had started at 04:03:56Z and was stopped five minutes in; cl_plain_late never started. And the memory figures in this log are in units of 2^30 bytes.
+2026-12-18 05:25:07 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 05:31:32 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 05:37:34 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 05:43:51 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 05:50:24 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 05:57:16 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 06:06:40 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 06:13:06 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 06:19:16 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 06:25:45 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 06:32:02 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 06:38:40 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 06:45:15 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 06:52:08 uncond: work  ; out: 49 files; last step: cl_real 6750 0
+2026-12-18 06:58:13 uncond: done 0 ; out: 50 files; last step: mem 0 0
+[colab] Stopping session 'grh-uncond'...
+[colab] Session terminated.
+2026-12-18 06:58:14 stopped uncond (done 0 )
+2026-12-18 06:58:14 collector finished
+2026-12-18 07:02:54 by hand: uncond's last step cl_real_gm ended 06:56:46Z, exit 0, 'accepted 1469295 declarations (--verified)'; the collector stopped the machine at 06:58:14. No session of this work is left (colab sessions shows only the other job's lift0); balance 2472.50 units at 07:02Z, from 2490.25 at the start.

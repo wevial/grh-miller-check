@@ -1,0 +1,8 @@
+== s_cmpbytes: start 2026-12-17T23:16:32Z: python3 -I /content/k/cmp_bytes.py /opt/lean/lib/lean/Init/Data/Nat /opt/lean/lib/lean/Init/Data/Nat /work/out/differ_smoke.txt
+.ilean: {'same': 30, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.ir: {'same': 30, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.olean: {'same': 30, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.olean.private: {'same': 30, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+.olean.server: {'same': 30, 'different': 0, 'only in the cache': 0, 'only compiled here': 0}
+modules with a .olean part that differs: 0; compiled here with no .olean in the cache: 0
+== s_cmpbytes: exit 0, 0 s, largest process 0.0 GB

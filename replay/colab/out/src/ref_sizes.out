@@ -1,0 +1,18 @@
+== ref_sizes: start 2026-12-17T23:26:09Z: sh -c du -sh /work/ref/*; for p in mathlib batteries aesop Qq plausible LeanSearchClient importGraph Cli; do echo "$p: $(find /work/ref/$p -name '*.olean' | wc -l) .olean files in the cache"; done
+5.0M	/work/ref/LeanSearchClient
+21M	/work/ref/Qq
+134M	/work/ref/aesop
+139M	/work/ref/batteries
+5.6M	/work/ref/importGraph
+6.6G	/work/ref/mathlib
+14M	/work/ref/plausible
+mathlib: 8322 .olean files in the cache
+batteries: 192 .olean files in the cache
+aesop: 132 .olean files in the cache
+Qq: 14 .olean files in the cache
+plausible: 13 .olean files in the cache
+LeanSearchClient: 4 .olean files in the cache
+importGraph: 10 .olean files in the cache
+find: ‘/work/ref/Cli’: No such file or directory
+Cli: 0 .olean files in the cache
+== ref_sizes: exit 0, 0 s, largest process 0.0 GB

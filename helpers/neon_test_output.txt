@@ -1,0 +1,60 @@
+=== 1. Exhaustive verification against sieve for 0 <= n <= 100,000 ===
+PASS: all 3 modes match sieve on 0..100000 (5.53s)
+
+=== 2. Known primes (all 3 modes) ===
+Prime                  bits   bach_int bach_prime  lls_prime
+2                         2          0          0          0
+3                         2          0          0          0
+5                         3          2          2          1
+7                         3          4          3          2
+2999                     12        127         31         18
+3001                     12        127         31         18
+M_31 = 2^31 - 1          31        922        157         89
+M_61 = 2^61 - 1          61       3574        500        277
+M_89 = 2^89 - 1          89       7610        967        529
+M_107 = 2^107 - 1       107      11000       1335        725
+M_127 = 2^127 - 1       127      15497       1810        982
+2^64 - 59                64       3934        546        297
+2^256 - 189             256      62972       6316       3388
+
+=== 3. Carmichael numbers (Fermat liars for every coprime base) ===
+Carmichael                         bits witness(lls) bases(lls)  fermat(2)
+561 = 3*11*17                        10            2          1       True
+1105 = 5*13*17                       11            2          1       True
+1729 = 7*13*19                       11            2          1       True
+2465 = 5*17*29                       12            2          1       True
+2821 = 7*13*31                       12            2          1       True
+6601 = 7*23*41                       13            2          1       True
+8911 = 7*19*67                       14            2          1       True
+29341 = 13*37*61 (also spsp(2))      15            3          2       True
+41041 = 7*11*13*41                   16            2          1       True
+56052361 = 211*421*631               26            2          1       True
+Chernick 64-bit (k=211140)           64            2          1       True
+
+=== 4. Record strong pseudoprimes psi_1 .. psi_13 ===
+Record spsp                      bits wit(lls) bases(lls) limit(lls) limit(bach)
+psi_1 (spsp base 2)                11        3          2         58         116
+psi_2 (spsp bases 2..3)            21        5          3        199         399
+psi_3 (spsp bases 2..5)            25        7          4        290         581
+psi_4 (spsp bases 2..7)            32       11          5        479         958
+psi_5 (spsp bases 2..11)           41       13          6        806        1612
+psi_6 (spsp bases 2..13)           42       17          7        833        1667
+psi_7..8 (spsp bases 2..19)        49       23          9       1119        2239
+psi_9..11 (spsp bases 2..31)       62       37         12       1830        3661
+psi_12 (spsp bases 2..37, SW15)    79       41         13       2928        5857
+psi_13 (spsp bases 2..41, SW15)    82       43         14       3187        6375
+
+=== 5. Prime powers (including Wieferich prime squares) ===
+Prime power                    bits  spsp(2) wit(lls) bases(lls)
+3^2                               4    False        2          1
+5^2                               5    False        2          1
+11^2                              7    False        2          1
+1093^2 (Wieferich spsp(2))       21     True        3          2
+3511^2 (Wieferich spsp(2))       24     True        3          2
+(2^31 - 1)^2                     62    False        2          1
+(2^61 - 1)^2                    122    False        2          1
+
+=== 6. Large composites (1024-bit and 4096-bit semiprimes) ===
+1024-bit semiprime     bits=1024 witness=2 bases=1 time=11.73 ms
+4096-bit composite     bits=4096 witness=2 bases=1 time=251.51 ms
+

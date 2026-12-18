@@ -1,0 +1,444 @@
+== gm_build: start 2026-12-18T01:57:11Z: lake build GRHMiller GRHMiller.AbelianDedekindRH
+✔ [8705/8734] Built Zeta23.FromPNTPlus.Mathlib.Analysis.SpecialFunctions.Log.Basic (5.5s)
+✔ [8706/8754] Built Zeta23.FromPNTPlus.Tactic.AdditiveCombination (7.2s)
+✔ [8707/8756] Built Zeta23.Prelude.InstancePriorities (5.9s)
+✔ [8708/8756] Built Zeta23.FromPNTPlus.Auxiliary (7.7s)
+✔ [8709/8769] Built Zeta23.FromPNTPlus.EulerMaclaurin (7.8s)
+✔ [8710/8773] Built Zeta23.Defs (9.6s)
+✔ [8711/8773] Built Zeta23.FromPNTPlus.Rectangle (10s)
+✔ [8712/8773] Built Zeta23.Tail.Basic (6.5s)
+✔ [8713/8773] Built Zeta23.RvM.BacklundDefs (7.7s)
+✔ [8714/8773] Built Zeta23.LinAlg.PosIndex (9.0s)
+✔ [8715/8773] Built Zeta23.PrimeSideTemp (8.0s)
+✔ [8716/8773] Built GRHMiller.Hypothesis (14s)
+✔ [8717/8776] Built Zeta23.Poisson.PaperFT (9.0s)
+✔ [8718/8776] Built Zeta23.Defs.Counting (7.7s)
+✔ [8719/8776] Built Zeta23.FromPNTPlus.Sobolev (23s)
+⚠ [8720/8776] Built Zeta23.FromPNTPlus.StrongPNTPrefix (16s)
+warning: src/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:61:71: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:202:9: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+warning: src/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:343:10: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+warning: src/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:368:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:390:10: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+warning: src/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:432:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8721/8776] Built Zeta23.GammaFacts (10s)
+✔ [8722/8776] Built Zeta23.Hypotheses (10s)
+✔ [8723/8776] Built Zeta23.LinAlg.HermitianPosPart (13s)
+✔ [8724/8776] Built Zeta23.LinAlg.VonNeumann (14s)
+✔ [8725/8776] Built Zeta23.TracesBoundsE (13s)
+✔ [8726/8776] Built Zeta23.ExplicitFormula (25s)
+⚠ [8727/8776] Built Zeta23.RvM.Halving (13s)
+warning: src/Zeta23/RvM/Halving.lean:52:55: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/RvM/Halving.lean:62:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/RvM/Halving.lean:70:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8728/8776] Built Zeta23.Tail.Grid (17s)
+✔ [8729/8778] Built Zeta23.Tail.Count (24s)
+✔ [8730/8778] Built Zeta23.Hypotheses.GzGp (10s)
+✔ [8731/8778] Built Zeta23.ThmE.Hypotheses (11s)
+✔ [8732/8778] Built Zeta23.FromPNTPlus.Fourier (13s)
+⚠ [8733/8778] Built Zeta23.Statement (10s)
+warning: src/Zeta23/Statement.lean:148:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8734/8778] Built Zeta23.LinAlg.Sylvester (12s)
+✔ [8735/8778] Built Zeta23.GammaFacts.Series (15s)
+✔ [8736/8778] Built Zeta23.FromPNTPlus.ResidueCalcOnRectangles (35s)
+✔ [8737/8778] Built Zeta23.ThmE.TracesHypChi (6.8s)
+✔ [8738/8778] Built Zeta23.LinAlg.RankTrace (15s)
+✔ [8739/8778] Built Zeta23.ThmE.Statement (9.5s)
+⚠ [8740/8778] Built Zeta23.Statement.Seam (8.4s)
+warning: src/Zeta23/Statement/Seam.lean:59:13: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+⚠ [8741/8778] Built Zeta23.ZetaReflect (9.9s)
+warning: src/Zeta23/ZetaReflect.lean:91:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8742/8778] Built Zeta23.WeilEF.XiLogDeriv (9.1s)
+✔ [8743/8778] Built Zeta23.LinAlg.Weyl (7.3s)
+✔ [8744/8778] Built Zeta23.PrimeSideA.Defs (15s)
+✔ [8745/8782] Built Zeta23.ExplicitFormula.Bridge (18s)
+✔ [8746/8782] Built Zeta23.LinAlg.Inertia (8.5s)
+✔ [8747/8784] Built Zeta23.WeilEF.GammaRBracket (8.7s)
+✔ [8748/8784] Built Zeta23.Tail.RankOne (10s)
+✔ [8749/8784] Built Zeta23.Statement.SeamClosed (8.1s)
+✔ [8750/8784] Built Zeta23.LinAlg (7.8s)
+✔ [8751/8794] Built Zeta23.Analytic.RectangleLogDeriv (14s)
+⚠ [8752/8797] Built Zeta23.ThmE.SeamL (12s)
+warning: src/Zeta23/ThmE/SeamL.lean:337:13: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+✔ [8753/8797] Built Zeta23.FromPNTPlus.Mertens (13s)
+✔ [8754/8797] Built Zeta23.Analytic.Stirling (23s)
+✔ [8755/8797] Built Zeta23.Assembly.Inputs (10s)
+✔ [8756/8798] Built Zeta23.RvM.CountByIntegral (16s)
+✔ [8757/8801] Built Zeta23.ThmE.CountByIntegralChi (20s)
+✔ [8758/8801] Built Zeta23.Defs.LeafIntegrals (47s)
+✔ [8759/8803] Built Zeta23.RvM.Defs (27s)
+⚠ [8760/8817] Built Zeta23.Tail (41s)
+warning: src/Zeta23/Tail.lean:290:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/Tail.lean:399:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8761/8817] Built Zeta23.FromPNTPlus.ZetaConj (16s)
+ℹ [8762/8817] Built Zeta23.GammaFacts.Mu (59s)
+info: src/Zeta23/GammaFacts/Mu.lean:137:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8763/8818] Built Zeta23.XiPrime.Defs (15s)
+✔ [8764/8822] Built Zeta23.RvM.Fold (16s)
+✔ [8765/8822] Built Zeta23.RvM.GammaSide (29s)
+✔ [8766/8822] Built Zeta23.Chebyshev (74s)
+✔ [8767/8822] Built Zeta23.PrimeSideA.Basic (94s)
+⚠ [8768/8822] Built Zeta23.XiPrime.Statement (12s)
+warning: src/Zeta23/XiPrime/Statement.lean:365:69: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8769/8839] Built Zeta23.RvM.NcountWindow (9.8s)
+warning: src/Zeta23/RvM/NcountWindow.lean:23:22: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8770/8839] Built Zeta23.ThmE.FoldChi (13s)
+⚠ [8771/8839] Built Zeta23.FromPNTPlus.ZetaBounds (109s)
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:859:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:952:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1092:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1099:32: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1105:56: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1115:56: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1119:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1135:54: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1157:22: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1169:15: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1169:59: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1185:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1835:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1837:45: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1840:28: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1844:28: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1900:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:1906:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:2091:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:2884:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/FromPNTPlus/ZetaBounds.lean:2940:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8772/8839] Built Zeta23.ThmE.GammaSideChi (12s)
+✔ [8773/8839] Built Zeta23.Taper.Basic (8.7s)
+ℹ [8774/8839] Built Zeta23.GammaFacts.StirlingVert (23s)
+info: src/Zeta23/GammaFacts/StirlingVert.lean:452:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8775/8839] Built Zeta23.Taper.Strip (10s)
+✔ [8776/8839] Built Zeta23.RvM.ZetaGrowth (14s)
+⚠ [8777/8839] Built GRHMiller.Bach.Small (21s)
+warning: src/GRHMiller/Bach/Small.lean:68:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/GRHMiller/Bach/Small.lean:73:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/GRHMiller/Bach/Small.lean:94:23: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8778/8839] Built Zeta23.Assembly (114s)
+warning: src/Zeta23/Assembly.lean:885:47: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/Assembly.lean:958:34: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/Assembly.lean:962:90: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8779/8839] Built Zeta23.ThmE.LGrowth (17s)
+✔ [8780/8839] Built Zeta23.Taper.Norms (33s)
+⚠ [8781/8839] Built GRHMiller.Bach.Cheb (48s)
+warning: src/GRHMiller/Bach/Cheb.lean:25:21: This simp argument is unused:
+  Nat.lt_succ_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8782/8839] Built Zeta23.WeilEF.VerticalLine (43s)
+✔ [8783/8839] Built Zeta23.PiFacts (84s)
+✔ [8784/8846] Built GRHMiller.Bach.Prime (22s)
+✔ [8804/8885] Built Zeta23.Taper.Decay (34s)
+✔ [8887/8972] Built Zeta23.RvM.LocalCount (58s)
+⚠ [9191/9244] Built Zeta23.WeilEF.Landau (54s)
+warning: src/Zeta23/WeilEF/Landau.lean:341:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/Zeta23/WeilEF/Landau.lean:437:64: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9192/9244] Built Zeta23.WeilEF.ZeroSummability (16s)
+warning: src/Zeta23/WeilEF/ZeroSummability.lean:189:4: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [9193/9244] Built Zeta23.ThmE.AssemblyQ (65s)
+✔ [9194/9244] Built GRHMiller.AbelianDedekindRH (23s)
+✔ [9195/9244] Built Zeta23.PrimeSideA.EndsCore (30s)
+✔ [9196/9244] Built Zeta23.WeilEF.ZeroSummabilityGen (5.5s)
+✔ [9197/9244] Built Zeta23.ThmE.GzGpChi (6.0s)
+✔ [9198/9244] Built Zeta23.ThmE.LandauChi (25s)
+✔ [9199/9244] Built Zeta23.PrimeSideA.EndsWeighted (21s)
+✔ [9200/9244] Built Zeta23.ThmE.VerticalLineChi (13s)
+✔ [9201/9244] Built Zeta23.WeilEF.GoodHeights (53s)
+⚠ [9202/9244] Built Zeta23.ThmE.ContourChi (11s)
+warning: src/Zeta23/ThmE/ContourChi.lean:74:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9203/9244] Built Zeta23.WeilEF.Contour (15s)
+warning: src/Zeta23/WeilEF/Contour.lean:69:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [9204/9244] Built Zeta23.WeilEF.ZeroSumLimit (9.9s)
+✔ [9205/9244] Built Zeta23.PrimeSideA.EndsNu (44s)
+⚠ [9206/9244] Built Zeta23.RvM.ReZeroCount (94s)
+warning: src/Zeta23/RvM/ReZeroCount.lean:272:15: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+✔ [9207/9244] Built Zeta23.WeilEF.FullLine (30s)
+⚠ [9208/9244] Built Zeta23.PrimeSideA.EndsE1 (76s)
+warning: src/Zeta23/PrimeSideA/EndsE1.lean:326:41: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [9209/9244] Built Zeta23.RvM.Backlund (15s)
+✔ [9210/9244] Built Zeta23.PrimeSideA.EndsE2 (25s)
+✔ [9211/9244] Built Zeta23.WeilEF.Horizontal (26s)
+✔ [9212/9244] Built Zeta23.PrimeSideA.Ends (15s)
+✔ [9213/9244] Built Zeta23.WeilEF.FullLineAssembly (6.4s)
+✔ [9214/9244] Built Zeta23.ThmE.LocalCountChi (46s)
+ℹ [9215/9244] Built Zeta23.WeilEF.Main (16s)
+info: src/Zeta23/WeilEF/Main.lean:38:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9216/9244] Built Zeta23.RvM.MainTerm (50s)
+✔ [9217/9244] Built Zeta23.RvM.Statement (5.8s)
+✔ [9218/9244] Built Zeta23.GammaFacts.IntMu (286s)
+✔ [9219/9244] Built Zeta23.GammaFacts.Complete (4.9s)
+✔ [9220/9244] Built Zeta23.ThmE.FullLineChi (60s)
+✔ [9221/9244] Built Zeta23.ThmE.FullLineChiFold (21s)
+✔ [9222/9244] Built Zeta23.ThmE.IntMuChi (188s)
+ℹ [9223/9244] Built Zeta23.ThmE.GammaFactsChiProof (9.3s)
+info: src/Zeta23/ThmE/GammaFactsChiProof.lean:208:47: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/Zeta23/ThmE/GammaFactsChiProof.lean:272:17: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9224/9244] Built Zeta23.ThmE.FullLineChiProof (26s)
+✔ [9225/9244] Built Zeta23.ThmE.HorizontalChi (18s)
+⚠ [9226/9244] Built Zeta23.WeilEF.Effective (46s)
+warning: src/Zeta23/WeilEF/Effective.lean:624:30: This simp argument is unused:
+  Complex.div_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.neg_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Zeta23/WeilEF/Effective.lean:669:14: This simp argument is unused:
+  Complex.norm_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Zeta23/WeilEF/Effective.lean:717:23: Unused tactic linter: `first
+| assumption
+| positivity` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Zeta23/WeilEF/Effective.lean:759:23: Unused tactic linter: `first
+| assumption
+| positivity` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Zeta23/WeilEF/Effective.lean:717:23: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Zeta23/WeilEF/Effective.lean:759:23: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Zeta23/WeilEF/Effective.lean:912:17: Unused tactic linter: `linarith` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Zeta23/WeilEF/Effective.lean:912:17: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+✔ [9227/9244] Built Zeta23.ThmE.FullLineChiAssembly (6.9s)
+⚠ [9228/9244] Built Zeta23.XiPrime.Seam (7.1s)
+warning: src/Zeta23/XiPrime/Seam.lean:172:8: `ENat.coe_toNat` has been deprecated: Use `ENat.natCast_toNat` instead
+✔ [9229/9244] Built Zeta23.XiPrime.ExplicitFormula (3.0s)
+✔ [9230/9244] Built Zeta23.XiPrime.ExplicitFormula.ZeroFree (25s)
+✔ [9231/9244] Built Zeta23.ThmE.PrimeSideChi (422s)
+⚠ [9232/9244] Built Zeta23.ThmE.EFLitChi (14s)
+warning: src/Zeta23/ThmE/EFLitChi.lean:130:24: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9233/9244] Built Zeta23.ThmE.MainChi (11s)
+⚠ [9234/9244] Built GRHMiller.Ankeny (39s)
+warning: src/GRHMiller/Ankeny.lean:543:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/GRHMiller/Ankeny.lean:548:19: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: src/GRHMiller/Ankeny.lean:1083:4: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/GRHMiller/Ankeny.lean:1409:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/GRHMiller/Ankeny.lean:1409:8: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9235/9244] Built GRHMiller.Bach.Arch (75s)
+warning: src/GRHMiller/Bach/Arch.lean:19:44: This simp argument is unused:
+  neg_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.ofReal_zero, mul_zero, add_zero, Complex.exp_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/GRHMiller/Bach/Arch.lean:19:54: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.ofReal_zero, mul_zero, neg_zero, Complex.exp_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/GRHMiller/Bach/Arch.lean:19:82: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.ofReal_zero, mul_zero, neg_zero, add_zero, Complex.exp_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/GRHMiller/Bach/Arch.lean:202:38: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/GRHMiller/Bach/Arch.lean:284:8: This simp argument is unused:
+  ← Complex.ofReal_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/GRHMiller/Bach/Arch.lean:420:10: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: src/GRHMiller/Bach/Arch.lean:421:26: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: src/GRHMiller/Bach/Arch.lean:514:5: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/GRHMiller/Bach/Arch.lean:529:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: src/GRHMiller/Bach/Arch.lean:729:46: Variable name `hw1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/GRHMiller/Bach/Arch.lean:790:12: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: src/GRHMiller/Bach/Arch.lean:1021:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/GRHMiller/Bach/Arch.lean:1037:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9236/9244] Built GRHMiller.Bach.Assemble (11s)
+✔ [9237/9244] Built GRHMiller.Bach.SmallData (755s)
+⚠ [9238/9244] Built GRHMiller.Bach.Close (115s)
+warning: src/GRHMiller/Bach/Close.lean:200:51: Variable name `hy0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/GRHMiller/Bach/Close.lean:250:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9239/9244] Built GRHMiller.Bach.Theorem (8.2s)
+warning: src/GRHMiller/Bach/Theorem.lean:23:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/GRHMiller/Bach/Theorem.lean:37:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: src/GRHMiller/Bach/Theorem.lean:47:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9240/9244] Built GRHMiller.Bach.Miller (7.7s)
+warning: src/GRHMiller/Bach/Miller.lean:29:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/GRHMiller/Bach/Miller.lean:35:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: src/GRHMiller/Bach/Miller.lean:37:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/GRHMiller/Bach/Miller.lean:77:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9241/9244] Built GRHMiller.Explicit (723s)
+warning: src/GRHMiller/Explicit.lean:265:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: src/GRHMiller/Explicit.lean:270:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: src/GRHMiller/Explicit.lean:275:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [9242/9244] Built GRHMiller.MillerTest (9.5s)
+✔ [9243/9244] Built GRHMiller (6.5s)
+Build completed successfully (9244 jobs).
+== gm_build: exit 0, 1655 s, largest process 13.9 GB

@@ -1,0 +1,16 @@
+== gm_leanchecker: start 2026-12-18T02:26:24Z: sh -c for m in GRHMiller.Hypothesis GRHMiller.Ankeny GRHMiller.Explicit GRHMiller.Bach.Cheb GRHMiller.Bach.Prime GRHMiller.Bach.Arch GRHMiller.Bach.Assemble GRHMiller.Bach.Close GRHMiller.Bach.Small GRHMiller.Bach.SmallData GRHMiller.Bach.Theorem GRHMiller.Bach.Miller GRHMiller.MillerTest GRHMiller.AbelianDedekindRH; do lake env leanchecker "$m"; echo "leanchecker $m: exit $?"; done
+leanchecker GRHMiller.Hypothesis: exit 0
+leanchecker GRHMiller.Ankeny: exit 0
+leanchecker GRHMiller.Explicit: exit 0
+leanchecker GRHMiller.Bach.Cheb: exit 0
+leanchecker GRHMiller.Bach.Prime: exit 0
+leanchecker GRHMiller.Bach.Arch: exit 0
+leanchecker GRHMiller.Bach.Assemble: exit 0
+leanchecker GRHMiller.Bach.Close: exit 0
+leanchecker GRHMiller.Bach.Small: exit 0
+leanchecker GRHMiller.Bach.SmallData: exit 0
+leanchecker GRHMiller.Bach.Theorem: exit 0
+leanchecker GRHMiller.Bach.Miller: exit 0
+leanchecker GRHMiller.MillerTest: exit 0
+leanchecker GRHMiller.AbelianDedekindRH: exit 0
+== gm_leanchecker: exit 0, 1304 s, largest process 8.0 GB

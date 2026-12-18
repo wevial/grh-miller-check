@@ -1,0 +1,3 @@
+== audit_GrowthAudit: start 2026-12-17T23:50:07Z: lake env lean DetPrimality/Bach/GrowthAudit.lean
+'DetPrimality.Bach.growth_completedLFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+== audit_GrowthAudit: exit 0, 5 s, largest process 6.4 GB

@@ -1,0 +1,40 @@
+== direct_gm: start 2026-12-18T05:36:53Z, THREADS=1 MEM=16G: sh -c cd /work/home/x && LEAN_PATH='/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib/lean:/work/rh/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/rh/.lake/packages/plausible/.lake/build/lib/lean:/work/rh/.lake/packages/mathlib/.lake/build/lib/lean:/work/rh/.lake/build/lib/lean:/opt/lean/lib/lean' /usr/bin/time -v lean -o DirectGm.olean DirectGm.lean
+LFunction_eq_zero_re : DirichletLZerosOnLine
+dirichletLZerosOnLine : GRHMiller.DirichletLZerosOnLine
+'garden_direct_gm_bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+modules loaded: 175611; constants: 2647914
+modules under Mathlib: 8312
+modules under GRHMiller: 15
+modules under Zeta23: 120
+modules under DetPrimality: 0
+modules under Init: 631
+modules under Lean: 1208
+modules under Std: 483
+modules under Batteries: 192
+modules under Aesop: 132
+LFunction_eq_zero_re is a theorem, declared in module Main
+riemannHypothesis is a theorem, declared in module Main
+	Command being timed: "lean -o DirectGm.olean DirectGm.lean"
+	User time (seconds): 47.78
+	System time (seconds): 690.29
+	Percent of CPU this job got: 14%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:24:43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 12615032
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 7616655
+	Minor (reclaiming a frame) page faults: 2124151
+	Voluntary context switches: 7857050
+	Involuntary context switches: 70920
+	Swaps: 0
+	File system inputs: 1444405312
+	File system outputs: 136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+== direct_gm: exit 0, 5084 s

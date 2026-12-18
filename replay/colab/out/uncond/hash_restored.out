@@ -1,0 +1,4 @@
+== hash_restored: start 2026-12-18T00:06:26Z: python3 -I /content/k/hashtree.py .lake/build/lib/lean /work/home/x/restored.sha256
+822320 files, 94383919415 bytes; by extension: {'.ilean': 164464, '.ilean.hash': 164464, '.olean': 164464, '.olean.hash': 164464, '.trace': 164464}
+sha256 of the list: 4bd014c191e3a93cbd17a8b22cf6edb57203e2028f655ea7deb67630e0403344
+== hash_restored: exit 0, 1078 s, largest process 0.3 GB

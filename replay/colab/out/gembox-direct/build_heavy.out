@@ -1,0 +1,22 @@
+== build_heavy: start 2026-12-18T02:59:37Z, THREADS=1 MEM=12G: lake build DetPrimality.Bach.ConstPsiOneGrid2
+✔ [8707/8713] Built DetPrimality.GRHStatements (8.2s)
+✔ [8708/8713] Built DetPrimality.Interfaces (9.5s)
+⚠ [8709/8713] Built DetPrimality.Bach.Blueprint (6.4s)
+warning: src/DetPrimality/Bach/Blueprint.lean:48:8: declaration uses `sorry`
+warning: src/DetPrimality/Bach/Blueprint.lean:58:8: declaration uses `sorry`
+warning: src/DetPrimality/Bach/Blueprint.lean:70:8: declaration uses `sorry`
+warning: src/DetPrimality/Bach/Blueprint.lean:83:8: declaration uses `sorry`
+✔ [8710/8713] Built DetPrimality.Bach.ConstPsiOne (4.1s)
+✔ [8711/8713] Built DetPrimality.Bach.ConstPsiOneSharp (5.3s)
+✔ [8712/8713] Built DetPrimality.Bach.ConstPsiOneGrid (18s)
+✔ [8713/8713] Built DetPrimality.Bach.ConstPsiOneGrid2 (87s)
+Build completed successfully (8713 jobs).
+== build_heavy: exit 0, 150 s
+== build_heavy: start 2026-12-18T03:13:37Z, THREADS=1 MEM=12G: lake build DetPrimality.Bach.ConstPsiOneGrid2
+⚠ [8709/8713] Replayed DetPrimality.Bach.Blueprint
+warning: src/DetPrimality/Bach/Blueprint.lean:48:8: declaration uses `sorry`
+warning: src/DetPrimality/Bach/Blueprint.lean:58:8: declaration uses `sorry`
+warning: src/DetPrimality/Bach/Blueprint.lean:70:8: declaration uses `sorry`
+warning: src/DetPrimality/Bach/Blueprint.lean:83:8: declaration uses `sorry`
+Build completed successfully (8713 jobs).
+== build_heavy: exit 0, 11 s

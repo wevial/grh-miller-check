@@ -1,0 +1,10 @@
+== cmp_consts_all_mathlib: start 2026-12-18T00:13:05Z: lean --run /content/k/CompareOleans.lean /work/ref/mathlib/lib/lean .lake/packages/mathlib/.lake/build/lib/lean /work/home/x/all_mathlib.txt
+DIFFERENT Mathlib/Algebra/Homology/BifunctorHomotopy: 27 constants against 28
+DIFFERENT Mathlib/Algebra/MvPolynomial/Rename: 72 constants against 73
+DIFFERENT Mathlib/Combinatorics/SimpleGraph/Walk/Operations: SimpleGraph.Walk.take.eq_2
+DIFFERENT Mathlib/Computability/PartrecCode: 257 constants against 259
+DIFFERENT Mathlib/RingTheory/MvPolynomial/MonomialOrder: 232 constants against 234
+modules compared: 8312; constants compared: 569401
+constants equal up to bound-variable names and binder annotations, but not letter for letter: 13
+modules that differ: 5
+== cmp_consts_all_mathlib: exit 1, 274 s, largest process 11.5 GB

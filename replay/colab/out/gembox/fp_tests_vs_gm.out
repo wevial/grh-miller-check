@@ -1,0 +1,217 @@
+== on gembox, 2026-12-18T04:10:14Z: python3 -I export_fingerprint.py diff fp_challenge_tests.tsv fp_challenge_gm.tsv 40 (the two challenges made on machine uncond, set beside each other)
+first: 78297 constants; second: 111140; in both: 72259; only in the first: 6038; only in the second: 38881
+the constants come in the same order: no
+in both and identical in every field: 65147; in both and not identical: 7112
+  of those, different beyond bound-variable names and binder annotations: 0
+  of those, with a different kind, universe parameters or type (beyond bound-variable names): 0
+differ in [value]: 4707
+    Int.rec
+    HPow.rec
+    Bool.noConfusionType
+    _private.Init.Prelude.0.noConfusion_of_Nat.aux.match_1_1
+    _private.Init.Prelude.0.Nat.zero_le.match_1_1
+    HAdd.rec
+    _private.Init.Prelude.0.Nat.ble_self_eq_true.match_1_1
+    HMod.rec
+    HSub.rec
+    _private.Init.Prelude.0.Nat.not_succ_le_self.match_1_1
+    Nat.noConfusionType
+    _private.Init.Prelude.0.Nat.pred_le.match_1_1
+    _private.Init.Prelude.0.Nat.lt_or_ge.match_1_5
+    HMul.rec
+    HDiv.rec
+    String.Pos.Raw.rec
+    PSigma.rec
+    PSigma.casesOn
+    Int.casesOn
+    List.range'
+    HSMul.rec
+    Neg.rec
+    _private.Init.Data.Nat.Basic.0.Nat.eq_zero_or_pos.match_1_1
+    Exists.rec
+    _private.Init.Data.Nat.Basic.0.Nat.mul_comm.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.zero_mul.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.add_comm.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.zero_add.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.succ_add.match_1_1
+    _private.Init.Data.Nat.Div.Basic.0.Nat.div.go.fuel_congr._f
+    Nat.div_eq
+    _private.Init.Data.Nat.Div.Basic.0.Nat.modCore.go.fuel_congr._f
+    Nat.modCore_eq
+    Nat.mod_add_div
+    Exists.casesOn
+    _private.Init.Data.Nat.Div.Basic.0.Nat.add_mul_mod_self_left.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.le_add_right.match_1_1
+    _private.Init.Data.Nat.Gcd.0.Nat.gcd_rec.match_1_1
+    Nat.div_zero
+    _private.Init.Data.Nat.Basic.0.Nat.sub_self.match_1_1
+    ... and 4667 more
+differ in [type; value]: 1771
+    Nat.pow.match_1
+    Nat.mul.match_1
+    Nat.add.match_1
+    Nat.ble.match_1
+    Nat.beq.match_1
+    Add.rec
+    Mod.rec
+    Nat.mod.match_1
+    Sub.rec
+    Mul.rec
+    Div.rec
+    Int.neg.match_1
+    Int.natAbs
+    List.range'.match_1
+    List.range'._f
+    Min.rec
+    NSMul.rec
+    SMul.rec
+    NPow.rec
+    Max.rec
+    ZSMul.rec
+    Int.add.match_1
+    Int.negOfNat.match_1
+    _private.Init.Data.Nat.Div.Basic.0.Nat.div.go.fuel_congr.match_1_1
+    _private.Init.Data.Nat.Div.Basic.0.Nat.modCore.go.fuel_congr.match_1_1
+    _private.Init.Data.Nat.Dvd.0.Nat.mod_eq_zero_of_dvd.match_1_1
+    _private.Init.Data.Nat.Dvd.0.Nat.dvd_add.match_1_1
+    _private.Init.Data.Nat.Dvd.0.Nat.dvd_add_iff_right.match_1_3
+    _private.Init.Data.Nat.Basic.0.Nat.sub_eq_zero_of_le.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.le.dest.match_1_1
+    _private.Init.Data.Nat.Dvd.0.Nat.le_of_dvd.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.mul_le_mul_left.match_1_1
+    _private.Init.Data.Nat.Basic.0.Nat.add_le_add_left.match_1_1
+    _private.Init.Data.Int.DivMod.Lemmas.0.Int.dvd_sub.match_1_1
+    _private.Init.Data.Int.Lemmas.0.Int.mul_add.match_1_1
+    Int.subNatNat_elim
+    _private.Init.Data.Int.Lemmas.0.Int.add_comm.match_1_1
+    _private.Init.Data.Int.Lemmas.0.Int.add_zero.match_1_1
+    _private.Init.Data.Int.Lemmas.0.Int.add_assoc.match_1_1
+    _private.Init.Data.Int.Lemmas.0.Int.add_assoc.aux1.match_1
+    ... and 1731 more
+differ in [type]: 634
+    Iff
+    Or
+    And
+    Not
+    ite
+    Add.add
+    Mod.mod
+    Sub.sub
+    Mul.mul
+    Div.div
+    WellFounded.Nat.fix
+    Nat.zero_lt_of_ne_zero
+    Min.min
+    SMul.smul
+    NSMul.nsmul
+    NPow.npow
+    Preorder
+    PartialOrder
+    AddMonoidWithOne
+    AddCommMonoidWithOne
+    Max.max
+    LinearOrder
+    ZSMul.zsmul
+    Nat.pos_of_ne_zero
+    Dvd
+    Int.NonNeg
+    Int.le
+    Int.lt
+    Rat.divInt
+    Rat.ofInt
+    MulOne
+    SemilatticeInf.mk
+    SemilatticeSup.mk
+    Lattice.mk
+    Lattice.inf
+    SemilatticeInf.inf
+    SemilatticeSup.sup
+    DistribLattice
+    NegZeroClass
+    SubNegZeroMonoid
+    ... and 594 more
+only in the first: 6038
+    def DetPrimality.log2SqUpper
+    def DetPrimality.Miller.millerBound
+    thm DetPrimality.Miller.oddDecomp._proof_1
+    def DetPrimality.Miller.oddDecomp
+    def DetPrimality.Miller.twoVal
+    def DetPrimality.Miller.oddPart
+    thm DetPrimality.Miller.powMod._unary._proof_1
+    def DetPrimality.Miller.powMod._unary
+    def DetPrimality.Miller.powMod
+    def List.any._f
+    def List.any
+    def DetPrimality.Miller.sprp
+    def DetPrimality.Miller.millerDet
+    thm DetPrimality.Bach.LLSZetaLower._proof_1
+    thm DetPrimality.Bach.LLSZetaLower._proof_2
+    def DetPrimality.Bach.logPsiZeta
+    def DetPrimality.Bach.LLSZetaLower
+    thm DetPrimality.Bach.LLSChiUpper._proof_1
+    def DetPrimality.Bach.logPsi
+    def DetPrimality.Bach.zeroOrd
+    def DetPrimality.Bach.zeroSumSq
+    def DetPrimality.Bach.LLSChiUpper
+    def DetPrimality.Bach.weightedLogSum
+    thm DetPrimality.Bach.LLSZeroSumGain._proof_1
+    thm DetPrimality.Bach.LLSZeroSumGain._proof_2
+    def DetPrimality.Bach.LLSZeroSumGain
+    def DetPrimality.Bach.weightedLogSumZeta
+    def DetPrimality.Bach.LLSWeightedLower
+    def DetPrimality.Miller.llsElem_oddDecompF.match_1
+    def DetPrimality.Miller.llsElem_log2F._f
+    def DetPrimality.Miller.llsElem_log2F
+    def DetPrimality.Miller.llsElem_oddDecompF._f
+    def DetPrimality.Miller.llsElem_oddDecompF
+    def DetPrimality.Miller.llsElem_sprp
+    def DetPrimality.Miller.llsElem_millerDet
+    def DetPrimality.Miller.llsElem_primeB
+    thm DetPrimality.Miller.llsElem_table._proof_1_1
+    thm DetPrimality.Miller.llsElem_table
+    thm DetPrimality.Miller.powMod._unary.eq_def
+    thm DetPrimality.Miller.powMod.eq_def
+    ... and 5998 more
+only in the second: 38881
+    thm GRHMiller.DirichletLZerosOnLine._proof_1
+    def GRHMiller.DirichletLZerosOnLine
+    thm dirichletLZerosOnLine
+    thm ZMod.unitsEquivCoprime._proof_1
+    thm ZMod.unitsEquivCoprime._proof_2
+    def ZMod.unitsEquivCoprime.match_1
+    thm ZMod.unitsEquivCoprime._proof_3
+    thm ZMod.unitsEquivCoprime._proof_4
+    def ZMod.unitsEquivCoprime.match_3
+    thm ZMod.unitsEquivCoprime._proof_6
+    thm ZMod.unitsEquivCoprime._proof_5
+    def ZMod.unitsEquivCoprime
+    thm _private.Mathlib.Data.Nat.Totient.0.ZMod.card_units_eq_totient._simp_1_2
+    thm ZMod.card_units_eq_totient
+    thm Bach.eq_one_of_le_two
+    thm Bach.bach_char._proof_1_1
+    def Bach.Small.scan.match_1
+    def Bach.Small.small
+    def Bach.Small.scan._f
+    def Bach.Small.scan
+    def Bach.Small.primRoot
+    def Bach.Small.findW._f
+    def Bach.Small.findW
+    def Bach.Small.checkOne
+    thm Bach.Small.findW_sound._simp_1_4
+    thm Bach.Small.findW_sound._proof_1_5
+    thm Bach.Small.findW_sound
+    thm Bach.Small.checkOne_sound._proof_1_1
+    thm Bach.Small.small_sound
+    thm Bach.Small.checkOne_sound._proof_1_2
+    thm Bach.Small.checkOne_sound._proof_1_3
+    thm Bach.Small.primRoot_sound._simp_1_3
+    thm Bach.Small.primRoot_sound._proof_1_4
+    thm Bach.Small.zmod_pow_eq_one_iff._proof_1_1
+    thm Bach.Small.zmod_pow_eq_one_iff
+    thm Bach.Small.scan_sound._proof_1_4
+    thm Bach.Small.scan_sound._simp_1_5
+    thm Bach.Small.scan_sound._simp_1_6
+    thm Bach.Small.scan_sound
+    thm exists_eq_mul_left_of_dvd
+    ... and 38841 more
+== exit 0

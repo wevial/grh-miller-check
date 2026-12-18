@@ -1,0 +1,10 @@
+== on gembox: export_fingerprint.py diff fp_main.tsv of machine cond (Mathlib from its cache) against fp_main.tsv of machine src (Mathlib compiled from source) 40
+first: 77070 constants; second: 77070; in both: 77070; only in the first: 0; only in the second: 0
+the constants come in the same order: yes
+in both and identical in every field: 77068; in both and not identical: 2
+  of those, different beyond bound-variable names and binder annotations: 0
+  of those, with a different kind, universe parameters or type (beyond bound-variable names): 0
+differ in [type; value]: 1
+    _private.Mathlib.Analysis.Calculus.ContDiff.FaaDiBruno.0.faaDiBruno_aux2.match_1_1
+differ in [value]: 1
+    _private.Mathlib.Analysis.Calculus.ContDiff.FaaDiBruno.0.faaDiBruno_aux2

@@ -1,0 +1,23 @@
+machine: AMD Ryzen 7 H 255 w/ Radeon 780M Graphics; Python 3.14.4; GMP 6.3.0; one core
+
+ bits     rule      limit   integers    primes                pure Python                        GMP
+   64     bach      3,935      3,934       546         3.6 ms  (measured)         878 us  (measured)
+   64      lls      1,967      1,966       297         1.9 ms  (measured)         485 us  (measured)
+   64  claimed        531        530        99         631 us  (measured)         159 us  (measured)
+  256     bach     62,973     62,972     6,316       439.4 ms  (measured)        48.7 ms  (measured)
+  256      lls     31,486     31,485     3,388       235.6 ms  (measured)        26.1 ms  (measured)
+  256  claimed      8,503      8,502     1,060        73.4 ms  (measured)         8.2 ms  (measured)
+ 1024     bach  1,007,582  1,007,581    79,060        2.6 min  (measured)         20.3 s  (measured)
+ 1024      lls    503,791    503,790    41,816         82.0 s  (measured)         10.6 s  (measured)
+ 1024  claimed    136,054    136,053    12,669         24.3 s  (measured)          3.2 s  (measured)
+ 4096     bach 16,121,327 16,121,326 1,038,400         27.2 h  (extrap.)           4.0 h  (extrap.) 
+ 4096      lls  8,060,663  8,060,662   543,589         14.0 h  (extrap.)           2.1 h  (extrap.) 
+ 4096  claimed  2,176,873  2,176,872   161,109          4.1 h  (extrap.)        37.4 min  (extrap.) 
+
+Each cell: the best run, and in brackets the slowest of the five when there were five.
+ bits           ms per base                          40 random-base rounds    mpz_probab_prime_p(n, 50)   n+2, a composite
+           Python       GMP                  Python                    GMP                                first witness; reference test, sieve included; GMP, that one base
+   64      0.0066    0.0016      282 us (to 300 us)       70 us (to 81 us)            11 us (to 331 us)   2; 93 us (to 112 us); 1 us (to 3 us)
+  256      0.0696    0.0077      2.9 ms (to 2.9 ms)     299 us (to 345 us)           195 us (to 234 us)   2; 1.3 ms (to 1.4 ms); 8 us (to 12 us)
+ 1024      1.9487    0.2562    87.8 ms (to 87.9 ms)   10.1 ms (to 10.1 ms)           7.3 ms (to 7.4 ms)   2; 19.3 ms (to 21.0 ms); 269 us (to 287 us)
+ 4096     94.2649   14.0329                   4.3 s 556.7 ms (to 559.4 ms)       400.6 ms (to 409.1 ms)   2; 394.9 ms (to 405.7 ms); 12.1 ms (to 12.2 ms)

@@ -1,0 +1,5 @@
+== nanoda_sorryfull: start 2026-12-18T01:58:24Z: /content/k/nanoda_bin /work/home/x/sorryfull.cfg.json
+Error: export file declares unpermitted axiom "sorryAx"
+
+run with `-h` or `--help` for help
+== nanoda_sorryfull: exit 1, 9 s, largest process 0.3 GB

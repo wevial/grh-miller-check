@@ -1,0 +1,8 @@
+== export_sha: start 2026-12-18T01:17:18Z: sh -c cd /work/home/x && sha256sum main.export audit.export sorry.export && stat -c '%n %s bytes' main.export audit.export sorry.export
+56912ea9a0dc3ad25c03c06e38583a198440c926c629833797ce694cfbcfd47f  main.export
+a862c4861a9d6f6bead7cf07aeaa55c074592bcd0d0b4cedc7d646695eb93303  audit.export
+cd9ecb6dac5ead58f57cd760d3726404d71fda1f73dc2da81ea3b43e7dc33ec7  sorry.export
+main.export 814019659 bytes
+audit.export 997525343 bytes
+sorry.export 487629746 bytes
+== export_sha: exit 0, 6 s, largest process 0.0 GB
