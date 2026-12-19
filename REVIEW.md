@@ -419,6 +419,13 @@ None of this says that `DirichletLZerosOnLine` means what a number theorist mean
 
 Why the machines were stopped when they were: at most three could run at once, and other work on the same account had been waiting an hour and a half for one. The steps given up were the ones whose answer was least in doubt.
 
+**Will not be run again (decided 18 December).** The study is closed, and none of these steps will be run again. Other checks here already cover most of the same ground:
+
+- The compare run: con-leche accepted the second project's two main theorems on the compiled files, with all of the proof of GRH they rest on, and Lean compiled all ten with the whole proof loaded (section 4.7, parts e and f). What the compare run would have added is con-leche's own tie from that project's file (all ten theorems) to Sutherland's export. As it stands, the first project has that tie from con-leche, while the second is tied to Sutherland's export only through my hash tables (section 4.7, under C5) and to the community's cache through parts (e) and (f). Running it needs more memory than the largest machine available here (53 GB).
+- The fresh replay of Mathlib: its ground is covered by the compile from source and the two other kernels, as above.
+- The hash table and the plain run: the plain run would re-check the published export with con-leche's released build, where the `compare` build already accepted all 1,468,418 declarations of it (section 4.6). The hash table would compare my own exports directly with the published export; my tables already compare them with Sutherland's challenge, which section 4.6 matched to the export (and section 4.7, part d, matched the first project's file to it directly).
+- `GRHBridge.lean` as it is: `Direct.lean` begins with `GRHBridge.lean` less its twelve `#print axioms` lines, byte for byte, and appends `replay/DirectTail.lean`, which runs one axiom report on a term that uses all twelve of its theorems and my three restatements (section 4.7, part f).
+
 ## 5. Not checked, and questions for a reviewer
 
 Not done here:
@@ -426,7 +433,7 @@ Not done here:
 - **Lean's own kernel and nanoda on the whole proof of GRH.** Each needs about 100 GB by Sutherland's page; no machine here has that. They are taken from his record. Here the proof was checked by con-leche only: all of his export (section 4.6, and again at the start of each compare run), and, as far as the test's theorems rest on it, the community cache's compiled files (section 4.7, part e).
 - **Compiling the proof of GRH from source.** By the bridge project's README that is about a day on 192 cores and 1.1 TB of output. So whether Sutherland's export, or the community cache, is what the public source produces was not tested. 90,480 of the cache's compiled files differ in bytes from the hashes Sutherland lists for the original archive's build, `Main.olean` among them; the cache is of the shortened edition and was compiled elsewhere, his page says such hashes depend on the directory the build ran in, and I did not look further into why.
 - **The other theorems under con-leche with the real proof.** The runs of part (e) named three of the twelve theorems of `GRHBridge.lean` and two of the ten of `Unconditional.lean`. Lean's reports in part (f) cover all of them; con-leche's runs do not.
-- **con-leche's compare run of the second project's file against the published export**: killed for memory (section 4.8).
+- **con-leche's compare run of the second project's file against the published export**: killed for memory and will not be run again (section 4.8).
 - **C8.** `PseudoPrimeLean`'s limit `0.27 (ln n)²` was not built or checked.
 - **`leanchecker --fresh`**, and the two steps on the published export listed in section 4.8.
 - **Any reading by a mathematician** of the proof of GRH or of the project's argument for the constant 0.7. I know of none.

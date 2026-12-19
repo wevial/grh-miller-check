@@ -21,7 +21,7 @@ In November 2026 a Lean proof of the generalized Riemann hypothesis (GRH) for Di
 - That the proof of GRH is right. It has passed machine checks only; this repository adds a second party's run of one checker and no reading of the mathematics.
 - That the Lean statement of GRH means what a number theorist means, or that the Lean definition of the test is the test. Those rest on reading (`REVIEW.md`, sections 2.4 to 2.7).
 - That the proof compiles from source. That takes about a day on 192 cores by one project's account; the checks here start from compiled files and from a published export. 90,480 of the cache's compiled files differ in bytes from the hashes Sutherland lists for the original build; the cache is of a different edition compiled elsewhere, and why they differ was not looked into further.
-- Some checks did not finish: con-leche's comparison of the second project's file against the published export was killed for memory, and a full replay of Mathlib through Lean's kernel was stopped after 70 minutes. `REVIEW.md`, sections 4.8 and 5, lists everything stopped or not done.
+- Some checks did not finish: con-leche's comparison of the second project's file against the published export was killed for memory, and a full replay of Mathlib through Lean's kernel was stopped after 70 minutes. Neither will be run again: other checks here cover most of the same ground (the second project was checked on the cached proof, and Mathlib was compiled from source and checked by two other kernels). `REVIEW.md`, sections 4.8 and 5, lists everything stopped or not done, and why the unfinished checks were dropped.
 
 ## Reproduce
 
