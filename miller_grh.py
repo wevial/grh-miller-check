@@ -48,7 +48,7 @@ def base_limit(n, rule="bach"):
     Too high a limit is harmless (a few bases too many); too low would not
     be. So the product is nudged up by one part in 2^40 before the floor.
     That keeps the result at or above the true floor as long as math.log is
-    right to one part in 10^12, and C libraries are right to about one part
+    right to four parts in 10^13 (squaring doubles its error), and C libraries are right to about one part
     in 10^15. It can therefore be above the true floor: by at most 1 while
     the limit is below 10^12 (n up to about a million bits), and beyond that
     by about a 10^12th of the limit. test_miller_grh.py compares it with an
